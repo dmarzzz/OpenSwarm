@@ -1,0 +1,22 @@
+{
+ "agents": 12,
+ "budget": {
+  "actions": 80,
+  "burst": 4,
+  "perSecond": 2
+ },
+ "durationS": 20,
+ "params": {
+  "answerS": 6,
+  "facts": 24,
+  "memory": "summary",
+  "minAgeS": 2,
+  "queryEveryS": 3,
+  "queryFromS": 5,
+  "revealS": 8,
+  "seeForS": 4,
+  "summaryEveryS": 4
+ },
+ "seed": "fixture-recall-v1",
+ "task": "recall"
+}

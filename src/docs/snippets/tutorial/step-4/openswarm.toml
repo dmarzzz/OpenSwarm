@@ -1,0 +1,24 @@
+# pot: a public-goods game. The game is world/world.py; `openswarm play` runs it with scripted agents,
+# `openswarm params` lists its knobs.
+name = "pot"
+
+[world]
+name = "world/world.py:Pot"
+seed = 1
+duration_s = 120
+teams = "1x4"
+params = {endowment = 10, roundS = 15, cap = 10}
+
+[agents]
+count = 4
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "openai"
+models = ["gpt-6-luna"]

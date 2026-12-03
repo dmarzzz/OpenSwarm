@@ -1,0 +1,4 @@
+{"k":"open","seq":1,"t":1791946976346}
+{"k":"act","seq":2,"t":1791946979038,"agent":"agent-1","a":"ping"}
+{"k":"act","seq":3,"t":1791946980523,"agent":"agent-1","a":"ping"}
+{"k":"close","seq":4,"t":1791946980879,"why":"all agents done"}

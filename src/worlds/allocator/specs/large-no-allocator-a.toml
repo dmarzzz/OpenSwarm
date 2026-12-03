@@ -1,0 +1,31 @@
+# allocator / large-no-allocator-a: the lab arm "no-allocator-a" of allocator-large-1.
+# Source: lab experiment allocator-large-1, arm no-allocator-a, run r1; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:2a8d58d4e407fc92cb492aa3be26783acd6d3592039cff6dc2db9527f1a2f7a0
+# Lab commit (run provenance harnessSha): 47aa7c63631c2c4f76a3c3c0d012f689be7f32ec
+# Lab result: swarm score 29.9, functions solved 12 (verdict pass)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "allocator-large-no-allocator-a"
+
+[world]
+name = "../world/task.py:ComputeAllocation"
+seed = "allocator-large-1-no-allocator-a"
+duration_s = 600
+standings_every_s = 30
+params = {problemSeed = 11, units = 200, creditsPerWorker = 30, decideS = 60, allocator = "equal"}
+budget = {actions = 5000, perSecond = 1, burst = 3}
+channels = {topology = "none"}
+
+[agents]
+count = 100
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

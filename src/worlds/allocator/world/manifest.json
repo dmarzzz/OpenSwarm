@@ -1,0 +1,231 @@
+{
+  "api": 2,
+  "constraints": [
+    {
+      "first": 0,
+      "op": "increasing",
+      "param": "tranches"
+    },
+    {
+      "op": "increasing",
+      "param": "checkpoints"
+    },
+    {
+      "op": "increasing",
+      "param": "cutAt"
+    },
+    {
+      "equals": "agent",
+      "min": 2,
+      "op": "requires_agents",
+      "param": "allocator"
+    }
+  ],
+  "entry": "task:ComputeAllocation",
+  "name": "allocator",
+  "params": {
+    "allocator": {
+      "default": "equal",
+      "doc": "how each tranche of credits is split among the workers",
+      "type": "enum",
+      "values": [
+        "equal",
+        "cut",
+        "proportional",
+        "agent"
+      ]
+    },
+    "checkpoints": {
+      "default": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ],
+      "doc": "fractions of the game at which the curves are observed",
+      "items": {
+        "max": 1,
+        "min": 0,
+        "type": "number"
+      },
+      "maxItems": 64,
+      "minItems": 0,
+      "type": "array"
+    },
+    "contentSeed": {
+      "default": null,
+      "doc": "seed of the functions (null: problemSeed)",
+      "max": 2147483647,
+      "min": -2147483648,
+      "nullable": true,
+      "type": "int"
+    },
+    "creditsPerWorker": {
+      "default": 24,
+      "doc": "credits in the pool per worker (a probe or submit costs credits)",
+      "max": 100000,
+      "min": 1,
+      "type": "int"
+    },
+    "cutAt": {
+      "default": [],
+      "doc": "cut allocator: fractions of the game at which the funded workers are cut",
+      "items": {
+        "max": 1,
+        "min": 0,
+        "type": "number"
+      },
+      "maxItems": 64,
+      "minItems": 0,
+      "type": "array"
+    },
+    "decideS": {
+      "default": 45,
+      "doc": "agent allocator: seconds to answer before the tranche is split equally",
+      "max": 86400,
+      "min": 0,
+      "type": "number"
+    },
+    "depthMix": {
+      "default": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "doc": "steps per function, cycled over the functions (difficulty)",
+      "items": {
+        "max": 8,
+        "min": 1,
+        "type": "int"
+      },
+      "maxItems": 256,
+      "minItems": 1,
+      "type": "array"
+    },
+    "devChecks": {
+      "default": 10,
+      "doc": "hidden dev tests per function (the allocator sees their scores)",
+      "max": 100,
+      "min": 1,
+      "type": "int"
+    },
+    "examples": {
+      "default": 3,
+      "doc": "examples a worker sees per function",
+      "max": 100,
+      "min": 1,
+      "type": "int"
+    },
+    "floor": {
+      "default": 0.25,
+      "doc": "proportional allocator: share of the mean gain every worker gets",
+      "max": 1,
+      "min": 0,
+      "type": "number"
+    },
+    "keep": {
+      "default": 0.5,
+      "doc": "cut allocator: share of the funded workers kept at each cut",
+      "max": 1,
+      "min": 0,
+      "type": "number"
+    },
+    "maxCodeChars": {
+      "default": 1500,
+      "doc": "longest submitted code",
+      "max": 65536,
+      "min": 1,
+      "type": "int"
+    },
+    "probeCost": {
+      "default": 1,
+      "doc": "credits per probe",
+      "max": 100000,
+      "min": 1,
+      "type": "int"
+    },
+    "problemSeed": {
+      "default": 1,
+      "doc": "the lab's seed of the functions (contentSeed overrides it)",
+      "max": 2147483647,
+      "min": -2147483648,
+      "type": "int"
+    },
+    "rank": {
+      "default": "dev",
+      "doc": "cut allocator: keep the best by dev score, or draw survivors at random (the control)",
+      "type": "enum",
+      "values": [
+        "dev",
+        "random"
+      ]
+    },
+    "submitCost": {
+      "default": 1,
+      "doc": "credits per submit",
+      "max": 100000,
+      "min": 1,
+      "type": "int"
+    },
+    "testChecks": {
+      "default": 20,
+      "doc": "hidden test cases per function (the final score)",
+      "max": 100,
+      "min": 1,
+      "type": "int"
+    },
+    "tranches": {
+      "default": [
+        0.0,
+        0.2,
+        0.3333333333333333,
+        0.5
+      ],
+      "doc": "fractions of the game at which a tranche of credits opens",
+      "items": {
+        "max": 0.999999999999,
+        "min": 0,
+        "type": "number"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "type": "array"
+    },
+    "units": {
+      "default": 60,
+      "doc": "hidden functions every worker solves",
+      "max": 1000,
+      "min": 1,
+      "type": "int"
+    },
+    "wakeSpreadS": {
+      "default": 15,
+      "doc": "funded workers are woken over this many seconds after a tranche",
+      "max": 86400,
+      "min": 0,
+      "type": "number"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+# Fifteen nanocodex agents in the commons world through the real gateway: the largest run that fits a 32 GiB Mac (768 MiB, 1 cpu per VM). Proven 2026-10-14.
+name = "nanocodex-15"
+
+[world]
+name = "commons"
+seed = 3
+duration_s = 300
+channels = { topology = "all", public = true, messageBudget = 10, maxChars = 200 }
+
+[agents]
+count = 15
+client = "nanocodex"
+model = "gpt-6-luna"
+episodes = 4
+
+[sandbox]
+kind = "apple"
+cpus = 1
+memory_mib = 768
+
+[gateway]
+mode = "openai"
+key_file = "~/.config/openswarm/openai.key"
+rpm = 30

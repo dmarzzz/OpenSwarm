@@ -1,0 +1,19 @@
+{
+  "agent.episode": 5,
+  "edge.request": 143,
+  "model.call": 111,
+  "probe": 76,
+  "run.phase": 8,
+  "run.plan": 1,
+  "run.sealed": 1,
+  "svc.state": 3,
+  "vm.state": 25,
+  "world.act": 25,
+  "world.closed": 1,
+  "world.msg": 5,
+  "world.open": 1,
+  "world.post": 20,
+  "world.round": 3,
+  "world.standings": 4,
+  "world.stats": 29
+}

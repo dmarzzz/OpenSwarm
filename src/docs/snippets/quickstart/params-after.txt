@@ -1,0 +1,1 @@
+inventedPenalty    int     0..100                   1      4 *        map-accuracy roads lost per invented road

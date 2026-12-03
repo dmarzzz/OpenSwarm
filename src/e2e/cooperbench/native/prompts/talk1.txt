@@ -1,0 +1,7 @@
+**HOW TO COORDINATE (read this before you start)**:
+* Announcing your plan is not coordination. Read what the other agents send, and reply to them by name when their plan touches yours.
+* Do not edit any line that another agent has also said it needs until the agents involved have agreed, in messages, exactly who writes what there.
+* When several agents need the very same lines (for example the same function signature, parameter list, constructor or call), dividing the file by line ranges cannot work. Do not call the overlap unavoidable and carry on. Agree a rule that makes the branches merge, for example: one named agent owns those lines and writes them for everyone, to the exact text the others specify; or every agent writes the identical agreed text there. Decide which, confirm it with the others, then follow it exactly.
+* If nobody has proposed a rule, propose one yourself. If there are competing proposals, the lowest-numbered agent's proposal wins. Say plainly that you accept it.
+* Messages arrive only before your next step. To wait for replies, run a short `sleep 15` command and check again. Waiting for agreement is part of the work; finishing first has no value if your branch does not merge.
+* Before you finish, re-read the latest messages and check that your final changes match what was agreed.

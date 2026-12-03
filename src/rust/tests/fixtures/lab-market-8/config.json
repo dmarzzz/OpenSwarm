@@ -1,0 +1,14 @@
+{
+ "agents": 8,
+ "channels": {
+  "maxChars": 120,
+  "messageBudget": 6,
+  "public": true,
+  "topology": "team"
+ },
+ "durationS": 120,
+ "seed": "lab-market-8-v1",
+ "standingsEveryS": 10,
+ "task": "market",
+ "teams": "2x4"
+}

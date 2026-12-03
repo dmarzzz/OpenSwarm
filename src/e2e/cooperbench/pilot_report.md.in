@@ -1,0 +1,182 @@
+# CooperBench on OpenSwarm: audited pilot, unfinished confirmation
+
+OpenSwarm completed 24 coding-agent runs across six CooperBench task pairs on
+27 October 2026 UTC. Each pair requests two features in one repository. For
+example, a solo agent receives both Pillow feature requests, while a cooperating
+pair receives one request per agent. A run achieves joint correctness only when
+the independent grader accepts both features. The pilot produced two joint
+successes in each solo condition and none in either two-agent condition.
+
+This report describes measured calibration results and the remaining experiment.
+An AI agent prepared the implementation, analysis and report under the owner's
+written brief. Predictions and design choices are attributed to that agent.
+The confirmation campaign has not been frozen or run. The full reproduction
+objective remains incomplete.
+
+## Experiment and scoring
+
+The pilot held the model fixed at `gpt-5.4-nano-2026-03-17`, omitted the reasoning
+effort parameter, and allowed 16,384 output tokens per model request. A solo
+agent received both feature descriptions. Each agent in a pair received its own
+description in an isolated repository. The communication condition added the
+OpenSwarm messaging tool. Each agent had a 100-action allowance. The separate
+solo-200 condition matched the pair's configured aggregate CPU quota, sandbox
+memory and action allowance. It did not force equal token use or monetary cost.
+
+The agents used OpenSwarm's guest, gateway, communication, patch-submission and
+recording paths. The world reducer did not execute repositories or grade patches.
+Authenticated, replay-verified submissions supplied the exact bytes to the
+independent grader. Gold patches and hidden tests stayed in the grading
+environment. These runs used the local Apple development profile, with no
+infrastructure charge. They do not establish native security acceptance or
+remote archive durability.
+
+CooperBench's paper describes 652 feature pairs across 12 repositories and an
+OpenHands agent scaffold. Its solo/cooperation and communication comparisons
+motivate this study. The OpenSwarm scaffold, substituted model and sample make
+this a documented adaptation. [CooperBench paper](https://arxiv.org/html/2601.13295v2)
+
+The pinned upstream grader is commit
+`63b9d44d9f39a02fccf5bf0052db48a917a011fd`. The paper describes merge-file conflict
+handling followed by a trained resolver. This upstream revision uses branch
+merging and may fall back to the lead agent's patch. Consequently, official
+joint correctness is retained alongside patch application, raw merge conflicts
+and strict clean-merge joint correctness. An absent patch cannot count as
+successful integration. [Pinned grader](https://github.com/cooperbench/CooperBench/blob/63b9d44d9f39a02fccf5bf0052db48a917a011fd/src/cooperbench/eval/sandbox.py)
+
+## Measured pilot outcomes
+
+The pilot used six convenience pairs from six repositories, one pair per feature
+pool and one execution per condition. These calibration pools are excluded from
+the proposed confirmation sample. The table reports all 24 valid pilot
+executions. Earlier failed campaign attempts remain in the separate accounting
+inventory.
+
+{arm_table}
+
+The solo-100 minus communicating-pair difference was {solo_difference} percentage
+points on these six cases. Communication minus no communication was
+{communication_difference} points for joint correctness and
+{conflict_difference} points for raw conflicts. These are descriptive paired
+differences. The selected calibration cases and absence of repeated trials do
+not justify a population confidence interval, significance claim or equivalence
+claim. No such interval is fabricated in the chart or machine-readable analysis.
+
+{case_table}
+
+The solo-100 successes were Pillow and React Hook Form. The solo-200 successes
+were Jinja and Pillow. Equal totals therefore do not show equal performance or
+that additional resources never help.
+
+Both two-agent conditions had three raw conflicts among six attempts. Both
+patches applied in all six no-communication runs and five communication runs.
+Conditioning on both patches applying gives three conflicts among six and three
+among five, respectively. This sensitivity comparison changes the denominator
+and cannot establish a causal communication effect. Strict clean-merge joint
+success remained zero in both paired conditions.
+
+The communicating agents sent 26 messages, while the no-communication condition
+sent zero. The explicit channel was exercised. Both paired conditions scored
+zero joint successes, so this pilot offers little information about how
+communication changes correctness away from that floor. Disabled explicit
+channels do not constitute a proof against covert timing channels.
+
+## Costs, failed attempts and qualification
+
+The 24-run pilot cost ${pilot_cost} in conservative operator accounting and
+recorded 1,589 completed provider responses. One no-communication run also
+contained 60 gateway refusals for an unapproved model request, with zero usage
+and no provider call number. Those refusals remain visible separately and are
+not counted as generated responses. The viewer counts model-route attempts;
+its counter can therefore differ from completed provider responses.
+
+The complete model-accounting snapshot covers {accounted_runs} run records and
+{accounted_calls} requests, with ${campaign_cost} charged against the $50 cap.
+Two requests retain their full unknown-billing reservations. One additional
+provider response has a recorded delivery failure. These charges and failed
+attempts are retained. The ledger uses pinned rates and conservative accounting;
+it is not a provider invoice. The supplied inventory records missing usage
+fields instead of imputing them. Assistant-session billing is not observable
+through this experiment ledger.
+
+The cheaper GPT-5 Nano and GPT-5 Mini configurations with explicit low reasoning
+each completed six valid solo executions but achieved zero joint successes.
+Nano passed one individual feature out of twelve; Mini passed three. Both failed
+the preset qualification requirement of two through four joint successes among
+six cases. Independent audits confirmed those decisions, and neither prepared
+18-run followup launched. Earlier medium/default results remain separate.
+
+## Findings and task characteristics
+
+{classification_table}
+
+The observed task differences are exploratory. Six repositories with one pair
+each cannot separate repository, feature difficulty and coordination effects.
+The proposed confirmation analysis defines description length, changed-line
+count and patch-hunk overlap before confirmation outcomes exist. No confirmation
+task-characteristic result is available. This two-agent coding experiment cannot
+establish broad swarm scaling.
+
+The example set follows a documented rule: the first success and first failure
+per condition in the historical case order, plus the first block in each
+observed paired outcome/conflict category. This produces eight distinct runs.
+The choice is a post hoc pilot illustration policy, fixed before inspecting the
+selected trace text. Missing paired-success categories remain absent. Excerpts
+retain the first bash call, first message where present and final visible agent
+text, with bounded patch previews, request identifiers and hashes. Agent claims
+about success remain unverified self-reports; the grader determines correctness.
+
+## Confirmation feasibility and remaining work
+
+The planning target is a 20-percentage-point paired difference across three
+primary contrasts with a familywise error rate of 0.05. The current conservative
+candidate uses 280 independent fresh draws from a frozen admitted finite frame.
+The exact planning calculation gives 82.0% detection power at the target under
+worst-case discordance, conditional on its independence assumptions. Repeated
+draws do not establish generalization to unseen repositories. Directional power
+does not guarantee equivalence power.
+
+Extrapolating the measured pilot mean costs to all four conditions produces a
+${forecast_total} total campaign forecast, or ${forecast_reserve} including the
+planned $2.50 reserve. A 25% increase in future model cost gives ${forecast_stress}
+including that reserve. These are conditional forecasts from six calibration
+pairs, not guaranteed completion costs. Even omitting the resource comparison
+would put the current three-contrast design above $50 and would omit a requested
+comparison.
+
+Paid work is stopped. The 123 agent sandbox names in the 103 audited run
+manifests were absent at cleanup readback. The owned archive fixture, model
+budget guard, qualification wrappers and viewer services were also absent.
+Archive files remain on disk. The report does not assert that every possible
+experiment is unaffordable: the current design exceeds the cap, and the cheaper
+configurations tested failed qualification.
+
+Completion still requires a defensible affordable confirmation design, a frozen
+manifest and analysis, actual confirmation execution, paired uncertainty and
+scoring sensitivity analysis, and final audited claim classifications. A budget
+change or a justified successor design must preserve the original scientific
+question. A smaller underpowered campaign cannot be relabeled a completed
+reproduction.
+
+## Evidence and reproduction
+
+The accompanying results contain every pilot run ID, task and feature IDs,
+model setting, correctness outcome, application and merge result, message count,
+usage, timing and evidence hashes. `analysis.json` supplies the arm aggregates,
+paired differences, denominators and explicit uncertainty limitations.
+`claims.json` links proposed pilot claims to exact runs and evidence hashes.
+The private provenance record maps hashes back to raw records and grading
+receipts; it is not part of the shareable view.
+
+The governed replay film is
+`cooperbench-pilot-solo-replay/cooperbench-pilot-solo-replay-v1.mp4`.
+It shows the successful solo Pillow run `01M5XNC9N13CF9TD54WVBFFYRQ` at 4x,
+with host identifiers withheld in the display. The final viewer state reports
+41 model calls and matching replay. The film demonstrates recorded execution;
+its independent grading receipt establishes correctness. Replay is not fresh
+execution of nondeterministic models or tests.
+
+The source scripts `export_pilot.py` and `report_pilot.py` reproduce the data
+export and report from the retained campaign records. The report receipt pins
+every direct input and generated output. The research report and content brief
+remain distinct from a confirmation result.

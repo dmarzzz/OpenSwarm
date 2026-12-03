@@ -1,0 +1,31 @@
+# spinup / box-nanocodex: the lab arm "nanocodex" of spinup-harness-b1.
+# Source: lab experiment spinup-harness-b1, arm nanocodex, run r1; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:c58d3f758de48b253b50bed57f95ca795ce4445a14ac1845977e4e222d520124
+# Lab commit (run provenance harnessSha): 1e4e3c5c33eeab74f242c215880acfc900375284
+# Same game also ran in: spinup-harness-b2..b6 (same declaration on other boxes; b2 and b4 failed)
+# Lab result: both tasks solved 100, solve time p50 10.368 (verdict pass)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "spinup-box-nanocodex"
+
+[world]
+name = "../world/task.py:Spinup"
+seed = "spinup-harness-b1-nanocodex"
+duration_s = 150
+standings_every_s = 10
+budget = {actions = 10, perSecond = 1, burst = 3}
+channels = {topology = "none"}
+
+[agents]
+count = 50
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 2048
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

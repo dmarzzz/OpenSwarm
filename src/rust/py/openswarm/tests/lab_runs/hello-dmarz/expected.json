@@ -1,0 +1,34 @@
+{
+ "scores": {
+  "agent-1": 0
+ },
+ "source": {
+  "attempt": "experiments/hello-dmarz/runs/main/r1/a1",
+  "dropped": "say actions (messages never reach the world)",
+  "inputsDropped": 0,
+  "inputsKept": 5,
+  "labBundle": null,
+  "sha256": {
+   "arena-config.json": "b9af71b3c33789257be54be4a49aff152d55d2dae36253ce8ea31ba33947938b",
+   "arena-final.json": "7a44c04584ddd28a393b6779df719f765c9dd2bde2d182696e51b9b2d286961b",
+   "arena-inputs.jsonl": "f097ba393615fd14041d2c2b35f4a26e3f7857c4eaecbbb5825d601236b9b13b"
+  }
+ },
+ "taskFinal": {
+  "buyers": 1,
+  "clearingPrice": null,
+  "efficiencyPct": null,
+  "lastPrices": [],
+  "meanPrice": null,
+  "profitMax": 0,
+  "profitTotal": 0,
+  "roles": {
+   "agent-1": "buyer"
+  },
+  "trades": 0,
+  "tradesAtMax": 0,
+  "unitsReleased": 6,
+  "unitsUnsold": 6
+ },
+ "world": "market"
+}

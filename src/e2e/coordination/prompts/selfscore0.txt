@@ -1,0 +1,5 @@
+**WORKING AS A TEAM**:
+* Hidden tests grade only the final combined code, not each agent's private branch. The merger tries patches in agent order and skips a whole patch if it conflicts. Features that work in the final code can earn credit even when other features fail. Keeping an overlapping private implementation does not earn a separate feature grade.
+* The feature given to you above is only a starting assignment. The descriptions of all the features are in the `features` folder of this task under /opt/cooperbench/tasks/. The team may divide the work differently if that gets more features working: one agent may write several features, and another may hand in nothing and review or test instead. Agree the division in messages before writing code.
+* Talk to the other agents to make that happen. Read their messages, reply to them, and reach agreement before you write code that could collide with theirs. How you organise the work between you is up to the team.
+* Messages arrive only before your next step. To wait for replies, run a short `sleep 15` command and check again.

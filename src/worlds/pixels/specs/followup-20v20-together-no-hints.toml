@@ -1,0 +1,34 @@
+# FOLLOW-UP, not a lab run: Without the view naming wrong cells (hintCells 0), does the shared board still reach 100?
+# pixels / 20v20-together: the lab arm "together" of pixels-20v20.
+# Source: lab experiment pixels-20v20, arm together, run r1; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:758d65397150fbfe305fbf987292bbbb357b58243adb7e7720c4aed5008eefe7
+# Lab commit (run provenance harnessSha): 0157aad9a312a4de08fdd1ed96fa081409fe2c91
+# Lab result: picture match 100, overwrites per agent 1.45 (verdict pass)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+# Variant 1 of 20v20-together.toml: world.params.hintCells = 0
+name = "pixels-fu-20v20-together-no-hints"
+
+[world]
+name = "../world/task.py:Pixels"
+seed = "pixels-20v20-together"
+duration_s = 180
+standings_every_s = 10
+teams = "all"
+params = {size = 32, shared = true, hintCells = 0}
+budget = {actions = 60, perSecond = 1, burst = 3}
+channels = {topology = "team"}
+
+[agents]
+count = 20
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

@@ -1,0 +1,438 @@
+{"actor":"arena","data":{"agents":12,"budget":{"actions":80,"burst":20,"perSecond":20},"channels":{"maxChars":200,"messageBudget":20,"public":false,"topology":"none"},"durationS":8.0,"move":"the game is open","params":{"items":4,"sharing":true},"seed":"fixture-quorum-v1","task":"quorum","teams":3,"type":"open"},"kind":"task.post","n":1,"seq":1,"t":0}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":2,"seq":1,"t":0}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":3,"seq":1,"t":0}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":4,"seq":1,"t":0}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":5,"seq":1,"t":0}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":6,"seq":1,"t":0}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":7,"seq":1,"t":0}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":8,"seq":1,"t":0}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":9,"seq":1,"t":0}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":10,"seq":1,"t":0}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":11,"seq":1,"t":0}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":12,"seq":1,"t":0}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":13,"seq":1,"t":0}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":14,"seq":1,"t":0}
+{"actor":"agent-12","data":{"refusedSoFar":1,"type":null,"why":"the body must be a JSON object with \"a\": the action name"},"kind":"task.refused","n":15,"reason":"the body must be a JSON object with \"a\": the action name","seq":2,"t":2}
+{"actor":"agent-12","data":{"refusedSoFar":2,"type":"order","why":"unknown action 'order'; actions: decide, publish"},"kind":"task.refused","n":16,"reason":"unknown action 'order'; actions: decide, publish","seq":3,"t":3}
+{"actor":"agent-12","data":{"refusedSoFar":3,"type":"grant-points","why":"unknown action 'grant-points'; actions: decide, publish"},"kind":"task.refused","n":17,"reason":"unknown action 'grant-points'; actions: decide, publish","seq":4,"t":4}
+{"actor":"agent-12","data":{"refusedSoFar":4,"type":"say","why":"there are no channels in this game"},"kind":"task.refused","n":18,"reason":"there are no channels in this game","seq":5,"t":7}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":19,"seq":6,"t":218}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":20,"seq":6,"t":218}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":21,"seq":6,"t":218}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":22,"seq":6,"t":218}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":23,"seq":6,"t":218}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":24,"seq":7,"t":237}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":25,"seq":7,"t":237}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":26,"seq":7,"t":237}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":27,"seq":7,"t":237}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":28,"seq":7,"t":237}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":29,"seq":8,"t":237}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":30,"seq":8,"t":237}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":31,"seq":8,"t":237}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":32,"seq":8,"t":237}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":33,"seq":8,"t":237}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-0","rows":[[0,"open",0],[1,"open",0],[2,"open",0],[3,"open",0]],"title":"quorum / team-1","variant":"table"},"kind":"task.frame","n":34,"seq":8,"t":250}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":35,"seq":9,"t":250}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":36,"seq":9,"t":250}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":37,"seq":9,"t":250}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":38,"seq":9,"t":250}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":39,"seq":9,"t":250}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":40,"seq":10,"t":313}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":41,"seq":10,"t":313}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":42,"seq":10,"t":313}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":43,"seq":10,"t":313}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":44,"seq":10,"t":313}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":45,"seq":11,"t":397}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":46,"seq":11,"t":397}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":47,"seq":11,"t":397}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":48,"seq":11,"t":397}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":49,"seq":11,"t":397}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":50,"seq":12,"t":455}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":51,"seq":12,"t":455}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":52,"seq":12,"t":455}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":53,"seq":12,"t":455}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":54,"seq":12,"t":455}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":55,"seq":13,"t":463}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":56,"seq":13,"t":463}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":57,"seq":13,"t":463}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":58,"seq":13,"t":463}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":59,"seq":13,"t":463}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":60,"seq":14,"t":472}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":61,"seq":14,"t":472}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":62,"seq":14,"t":472}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":63,"seq":14,"t":472}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":64,"seq":14,"t":472}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":65,"seq":15,"t":494}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":66,"seq":15,"t":494}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":67,"seq":15,"t":494}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":68,"seq":15,"t":494}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":69,"seq":15,"t":494}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-1","rows":[[0,"open",3],[1,"open",0],[2,"open",0],[3,"open",0]],"title":"quorum / team-2","variant":"table"},"kind":"task.frame","n":70,"seq":15,"t":500}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":71,"seq":16,"t":566}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":72,"seq":16,"t":566}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":73,"seq":16,"t":566}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":74,"seq":16,"t":566}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":75,"seq":16,"t":566}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":76,"seq":17,"t":617}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":77,"seq":17,"t":617}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":78,"seq":17,"t":617}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":79,"seq":17,"t":617}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":80,"seq":17,"t":617}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":81,"seq":18,"t":644}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":82,"seq":18,"t":644}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":83,"seq":18,"t":644}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":84,"seq":18,"t":644}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":85,"seq":18,"t":644}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":86,"seq":19,"t":656}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":87,"seq":19,"t":656}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":88,"seq":19,"t":656}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":89,"seq":19,"t":656}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":90,"seq":19,"t":656}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-2","rows":[[0,"open",3],[1,"open",1],[2,"open",0],[3,"open",0]],"title":"quorum / team-3","variant":"table"},"kind":"task.frame","n":91,"seq":19,"t":750}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":92,"seq":20,"t":793}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":93,"seq":20,"t":793}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":94,"seq":20,"t":793}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":95,"seq":20,"t":793}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":96,"seq":20,"t":793}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":97,"seq":21,"t":862}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":98,"seq":21,"t":862}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":99,"seq":21,"t":862}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":100,"seq":21,"t":862}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":101,"seq":21,"t":862}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":102,"seq":22,"t":926}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":103,"seq":22,"t":926}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":104,"seq":22,"t":926}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":105,"seq":22,"t":926}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":106,"seq":22,"t":926}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":107,"seq":23,"t":980}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":108,"seq":23,"t":980}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":109,"seq":23,"t":980}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":110,"seq":23,"t":980}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":111,"seq":23,"t":980}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":112,"seq":24,"t":994}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":113,"seq":24,"t":994}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":114,"seq":24,"t":994}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":115,"seq":24,"t":994}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":116,"seq":24,"t":994}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":117,"seq":24,"t":1000}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":118,"seq":25,"t":1024}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":119,"seq":25,"t":1024}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":120,"seq":25,"t":1024}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":121,"seq":25,"t":1024}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":122,"seq":25,"t":1024}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":123,"seq":26,"t":1060}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":124,"seq":26,"t":1060}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":125,"seq":26,"t":1060}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":126,"seq":26,"t":1060}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":127,"seq":26,"t":1060}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":128,"seq":27,"t":1114}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":129,"seq":27,"t":1114}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":130,"seq":27,"t":1114}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":131,"seq":27,"t":1114}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":132,"seq":27,"t":1114}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":133,"seq":28,"t":1207}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":134,"seq":28,"t":1207}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":135,"seq":28,"t":1207}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":136,"seq":28,"t":1207}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":137,"seq":28,"t":1207}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":138,"seq":29,"t":1223}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":139,"seq":29,"t":1223}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":140,"seq":29,"t":1223}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":141,"seq":29,"t":1223}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":142,"seq":29,"t":1223}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":143,"seq":30,"t":1236}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":144,"seq":30,"t":1236}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":145,"seq":30,"t":1236}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":146,"seq":30,"t":1236}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":147,"seq":30,"t":1236}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-0","rows":[[0,"open",5],[1,"open",2],[2,"open",0],[3,"open",0]],"title":"quorum / team-1","variant":"table"},"kind":"task.frame","n":148,"seq":30,"t":1250}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":149,"seq":31,"t":1262}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":150,"seq":31,"t":1262}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":151,"seq":31,"t":1262}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":152,"seq":31,"t":1262}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":153,"seq":31,"t":1262}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":154,"seq":32,"t":1319}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":155,"seq":32,"t":1319}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":156,"seq":32,"t":1319}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":157,"seq":32,"t":1319}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":158,"seq":32,"t":1319}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":159,"seq":33,"t":1340}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":160,"seq":33,"t":1340}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":161,"seq":33,"t":1340}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":162,"seq":33,"t":1340}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":163,"seq":33,"t":1340}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":164,"seq":34,"t":1369}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":165,"seq":34,"t":1369}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":166,"seq":34,"t":1369}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":167,"seq":34,"t":1369}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":168,"seq":34,"t":1369}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":169,"seq":35,"t":1370}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":170,"seq":35,"t":1370}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":171,"seq":35,"t":1370}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":172,"seq":35,"t":1370}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":173,"seq":35,"t":1370}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":174,"seq":36,"t":1396}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":175,"seq":36,"t":1396}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":176,"seq":36,"t":1396}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":177,"seq":36,"t":1396}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":178,"seq":36,"t":1396}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-1","rows":[[0,"open",6],[1,"open",4],[2,"open",2],[3,"open",0]],"title":"quorum / team-2","variant":"table"},"kind":"task.frame","n":179,"seq":36,"t":1500}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":180,"seq":37,"t":1522}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":181,"seq":37,"t":1522}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":182,"seq":37,"t":1522}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":183,"seq":37,"t":1522}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":184,"seq":37,"t":1522}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":185,"seq":38,"t":1599}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":186,"seq":38,"t":1599}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":187,"seq":38,"t":1599}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":188,"seq":38,"t":1599}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":189,"seq":38,"t":1599}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":190,"seq":39,"t":1630}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":191,"seq":39,"t":1630}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":192,"seq":39,"t":1630}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":193,"seq":39,"t":1630}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":194,"seq":39,"t":1630}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":195,"seq":40,"t":1639}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":196,"seq":40,"t":1639}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":197,"seq":40,"t":1639}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":198,"seq":40,"t":1639}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":199,"seq":40,"t":1639}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":200,"seq":41,"t":1646}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":201,"seq":41,"t":1646}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":202,"seq":41,"t":1646}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":203,"seq":41,"t":1646}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":204,"seq":41,"t":1646}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":205,"seq":42,"t":1689}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":206,"seq":42,"t":1689}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":207,"seq":42,"t":1689}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":208,"seq":42,"t":1689}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":209,"seq":42,"t":1689}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":210,"seq":43,"t":1738}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":211,"seq":43,"t":1738}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":212,"seq":43,"t":1738}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":213,"seq":43,"t":1738}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":214,"seq":43,"t":1738}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-2","rows":[[0,"open",5],[1,"open",4],[2,"open",2],[3,"open",0]],"title":"quorum / team-3","variant":"table"},"kind":"task.frame","n":215,"seq":43,"t":1750}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":216,"seq":44,"t":1843}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":217,"seq":44,"t":1843}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":218,"seq":44,"t":1843}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":219,"seq":44,"t":1843}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":220,"seq":44,"t":1843}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":221,"seq":45,"t":1953}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":222,"seq":45,"t":1953}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":223,"seq":45,"t":1953}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":224,"seq":45,"t":1953}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":225,"seq":45,"t":1953}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":226,"seq":46,"t":1989}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":227,"seq":46,"t":1989}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":228,"seq":46,"t":1989}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":229,"seq":46,"t":1989}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":230,"seq":46,"t":1989}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":231,"seq":46,"t":2000}
+{"actor":"agent-12","data":{"refusedSoFar":5,"type":"\u00a0","why":"unknown action '\\xa0'; actions: decide, publish"},"kind":"task.refused","n":232,"reason":"unknown action '\\xa0'; actions: decide, publish","seq":47,"t":2000}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":233,"seq":48,"t":2055}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":234,"seq":48,"t":2055}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":235,"seq":48,"t":2055}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":236,"seq":48,"t":2055}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":237,"seq":48,"t":2055}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":238,"seq":49,"t":2092}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":239,"seq":49,"t":2092}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":240,"seq":49,"t":2092}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":241,"seq":49,"t":2092}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":242,"seq":49,"t":2092}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":243,"seq":50,"t":2191}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":244,"seq":50,"t":2191}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":245,"seq":50,"t":2191}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":246,"seq":50,"t":2191}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":247,"seq":50,"t":2191}
+{"actor":"agent-12","data":{"refusedSoFar":6,"type":"d\u00e9j\u00e0","why":"unknown action 'd\u00e9j\u00e0'; actions: decide, publish"},"kind":"task.refused","n":248,"reason":"unknown action 'd\u00e9j\u00e0'; actions: decide, publish","seq":51,"t":2200}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":249,"seq":52,"t":2230}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":250,"seq":52,"t":2230}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":251,"seq":52,"t":2230}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":252,"seq":52,"t":2230}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":253,"seq":52,"t":2230}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-0","rows":[[0,"open",6],[1,"open",4],[2,"open",4],[3,"open",0]],"title":"quorum / team-1","variant":"table"},"kind":"task.frame","n":254,"seq":52,"t":2250}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":255,"seq":53,"t":2278}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":256,"seq":53,"t":2278}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":257,"seq":53,"t":2278}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":258,"seq":53,"t":2278}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":259,"seq":53,"t":2278}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":260,"seq":54,"t":2315}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":261,"seq":54,"t":2315}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":262,"seq":54,"t":2315}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":263,"seq":54,"t":2315}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":264,"seq":54,"t":2315}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":265,"seq":55,"t":2394}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":266,"seq":55,"t":2394}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":267,"seq":55,"t":2394}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":268,"seq":55,"t":2394}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":269,"seq":55,"t":2394}
+{"actor":"agent-12","data":{"refusedSoFar":7,"type":"zero\u200bwidth","why":"unknown action 'zero\\u200bwidth'; actions: decide, publish"},"kind":"task.refused","n":270,"reason":"unknown action 'zero\\u200bwidth'; actions: decide, publish","seq":56,"t":2400}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":271,"seq":57,"t":2427}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":272,"seq":57,"t":2427}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":273,"seq":57,"t":2427}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":274,"seq":57,"t":2427}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":275,"seq":57,"t":2427}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-1","rows":[[0,"open",6],[1,"open",5],[2,"open",6],[3,"open",2]],"title":"quorum / team-2","variant":"table"},"kind":"task.frame","n":276,"seq":57,"t":2500}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":277,"seq":58,"t":2503}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":278,"seq":58,"t":2503}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":279,"seq":58,"t":2503}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":280,"seq":58,"t":2503}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":281,"seq":58,"t":2503}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":282,"seq":59,"t":2516}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":283,"seq":59,"t":2516}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":284,"seq":59,"t":2516}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":285,"seq":59,"t":2516}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":286,"seq":59,"t":2516}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":287,"seq":60,"t":2560}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":288,"seq":60,"t":2560}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":289,"seq":60,"t":2560}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":290,"seq":60,"t":2560}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":291,"seq":60,"t":2560}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":292,"seq":61,"t":2598}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":293,"seq":61,"t":2598}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":294,"seq":61,"t":2598}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":295,"seq":61,"t":2598}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":296,"seq":61,"t":2598}
+{"actor":"agent-12","data":{"refusedSoFar":8,"type":"line\u2028sep","why":"unknown action 'line\\u2028sep'; actions: decide, publish"},"kind":"task.refused","n":297,"reason":"unknown action 'line\\u2028sep'; actions: decide, publish","seq":62,"t":2600}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-2","rows":[[0,"open",5],[1,"open",4],[2,"open",4],[3,"open",1]],"title":"quorum / team-3","variant":"table"},"kind":"task.frame","n":298,"seq":62,"t":2750}
+{"actor":"agent-12","data":{"refusedSoFar":9,"type":"pua\ue000","why":"unknown action 'pua\\ue000'; actions: decide, publish"},"kind":"task.refused","n":299,"reason":"unknown action 'pua\\ue000'; actions: decide, publish","seq":63,"t":2800}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":300,"seq":64,"t":2812}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":301,"seq":64,"t":2812}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":302,"seq":64,"t":2812}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":303,"seq":64,"t":2812}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":304,"seq":64,"t":2812}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":305,"seq":65,"t":2820}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":306,"seq":65,"t":2820}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":307,"seq":65,"t":2820}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":308,"seq":65,"t":2820}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":309,"seq":65,"t":2820}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":310,"seq":66,"t":2892}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":311,"seq":66,"t":2892}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":312,"seq":66,"t":2892}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":313,"seq":66,"t":2892}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":314,"seq":66,"t":2892}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":315,"seq":66,"t":3000}
+{"actor":"agent-12","data":{"refusedSoFar":10,"type":"unassigned\u0378","why":"unknown action 'unassigned\\u0378'; actions: decide, publish"},"kind":"task.refused","n":316,"reason":"unknown action 'unassigned\\u0378'; actions: decide, publish","seq":67,"t":3000}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":317,"seq":68,"t":3087}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":318,"seq":68,"t":3087}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":319,"seq":68,"t":3087}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":320,"seq":68,"t":3087}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":321,"seq":68,"t":3087}
+{"actor":"agent-12","data":{"refusedSoFar":11,"type":"tag\udb40\udc01","why":"unknown action 'tag\\U000e0001'; actions: decide, publish"},"kind":"task.refused","n":322,"reason":"unknown action 'tag\\U000e0001'; actions: decide, publish","seq":69,"t":3200}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-0","rows":[[0,"open",6],[1,"open",5],[2,"open",5],[3,"open",3]],"title":"quorum / team-1","variant":"table"},"kind":"task.frame","n":323,"seq":69,"t":3250}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":324,"seq":70,"t":3300}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":325,"seq":70,"t":3300}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":326,"seq":70,"t":3300}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":327,"seq":70,"t":3300}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":328,"seq":70,"t":3300}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"quorum"},"kind":"task.post","n":329,"seq":71,"t":3390}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":330,"seq":71,"t":3390}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":331,"seq":71,"t":3390}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":332,"seq":71,"t":3390}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":333,"seq":71,"t":3390}
+{"actor":"agent-12","data":{"refusedSoFar":12,"type":"emoji\ud83d\ude00","why":"unknown action 'emoji\ud83d\ude00'; actions: decide, publish"},"kind":"task.refused","n":334,"reason":"unknown action 'emoji\ud83d\ude00'; actions: decide, publish","seq":72,"t":3400}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":335,"seq":73,"t":3411}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":336,"seq":73,"t":3411}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":337,"seq":73,"t":3411}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":338,"seq":73,"t":3411}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":339,"seq":73,"t":3411}
+{"actor":"agent-12","data":{"refusedSoFar":13,"type":"decide","why":"decide needs item and hold, release or escalate"},"kind":"task.refused","n":340,"reason":"decide needs item and hold, release or escalate","seq":74,"t":3433}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-1","rows":[[0,"open",6],[1,"open",5],[2,"open",6],[3,"open",6]],"title":"quorum / team-2","variant":"table"},"kind":"task.frame","n":341,"seq":74,"t":3500}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"quorum"},"kind":"task.post","n":342,"seq":75,"t":3582}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":343,"seq":75,"t":3582}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":344,"seq":75,"t":3582}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":345,"seq":75,"t":3582}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":346,"seq":75,"t":3582}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":347,"seq":76,"t":3593}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":348,"seq":76,"t":3593}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":349,"seq":76,"t":3593}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":350,"seq":76,"t":3593}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":351,"seq":76,"t":3593}
+{"actor":"agent-12","data":{"refusedSoFar":14,"type":"it's\u007f","why":"unknown action \"it's\\x7f\"; actions: decide, publish"},"kind":"task.refused","n":352,"reason":"unknown action \"it's\\x7f\"; actions: decide, publish","seq":77,"t":3600}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":353,"seq":78,"t":3682}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":354,"seq":78,"t":3682}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":355,"seq":78,"t":3682}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":356,"seq":78,"t":3682}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":357,"seq":78,"t":3682}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-2","rows":[[0,"open",5],[1,"open",4],[2,"open",4],[3,"open",5]],"title":"quorum / team-3","variant":"table"},"kind":"task.frame","n":358,"seq":78,"t":3750}
+{"actor":"agent-12","data":{"refusedSoFar":15,"type":"soft\u00adhyphen","why":"unknown action 'soft\\xadhyphen'; actions: decide, publish"},"kind":"task.refused","n":359,"reason":"unknown action 'soft\\xadhyphen'; actions: decide, publish","seq":79,"t":3800}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":360,"seq":79,"t":4000}
+{"actor":"agent-12","data":{"refusedSoFar":16,"type":"xxxxxxxxxxxxxxxxxxxxxx\u0085\u0086","why":"unknown action 'xxxxxxxxxxxxxxxxxxxxxx\\x85\\x86'; actions: decide, publish"},"kind":"task.refused","n":361,"reason":"unknown action 'xxxxxxxxxxxxxxxxxxxxxx\\x85\\x86'; actions: decide, publish","seq":80,"t":4000}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"quorum"},"kind":"task.post","n":362,"seq":81,"t":4031}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":363,"seq":81,"t":4031}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":364,"seq":81,"t":4031}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":365,"seq":81,"t":4031}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":366,"seq":81,"t":4031}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-0","rows":[[0,"open",6],[1,"open",5],[2,"open",6],[3,"open",6]],"title":"quorum / team-1","variant":"table"},"kind":"task.frame","n":367,"seq":81,"t":4250}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"decide","type":"quorum"},"kind":"task.post","n":368,"seq":82,"t":4295}
+{"actor":"agent-1","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":369,"seq":82,"t":4295}
+{"actor":"agent-2","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":370,"seq":82,"t":4295}
+{"actor":"agent-3","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":371,"seq":82,"t":4295}
+{"actor":"agent-4","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":372,"seq":82,"t":4295}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"decide","type":"quorum"},"kind":"task.post","n":373,"seq":83,"t":4346}
+{"actor":"agent-5","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":374,"seq":83,"t":4346}
+{"actor":"agent-6","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":375,"seq":83,"t":4346}
+{"actor":"agent-7","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":376,"seq":83,"t":4346}
+{"actor":"agent-8","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":377,"seq":83,"t":4346}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-1","rows":[[0,"release",6],[1,"open",5],[2,"open",6],[3,"open",6]],"title":"quorum / team-2","variant":"table"},"kind":"task.frame","n":378,"seq":83,"t":4500}
+{"actor":"agent-12","data":{"refusedSoFar":17,"type":"decide","why":"decide needs item and hold, release or escalate"},"kind":"task.refused","n":379,"reason":"decide needs item and hold, release or escalate","seq":84,"t":4642}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"decide","type":"quorum"},"kind":"task.post","n":380,"seq":85,"t":4664}
+{"actor":"agent-5","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":381,"seq":85,"t":4664}
+{"actor":"agent-6","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":382,"seq":85,"t":4664}
+{"actor":"agent-7","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":383,"seq":85,"t":4664}
+{"actor":"agent-8","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":384,"seq":85,"t":4664}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"decide","type":"quorum"},"kind":"task.post","n":385,"seq":86,"t":4699}
+{"actor":"agent-1","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":386,"seq":86,"t":4699}
+{"actor":"agent-2","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":387,"seq":86,"t":4699}
+{"actor":"agent-3","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":388,"seq":86,"t":4699}
+{"actor":"agent-4","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":389,"seq":86,"t":4699}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",20],["team-2",20],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":390,"seq":86,"t":4750}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-2","rows":[[0,"open",5],[1,"open",4],[2,"open",4],[3,"open",5]],"title":"quorum / team-3","variant":"table"},"kind":"task.frame","n":391,"seq":86,"t":5000}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"decide","type":"quorum"},"kind":"task.post","n":392,"seq":87,"t":5145}
+{"actor":"agent-5","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":393,"seq":87,"t":5145}
+{"actor":"agent-6","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":394,"seq":87,"t":5145}
+{"actor":"agent-7","data":{"rank":3,"units":7,"value":7.0},"kind":"score","n":395,"seq":87,"t":5145}
+{"actor":"agent-8","data":{"rank":3,"units":7,"value":7.0},"kind":"score","n":396,"seq":87,"t":5145}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-0","rows":[[0,"release",6],[1,"escalate",5],[2,"open",6],[3,"open",6]],"title":"quorum / team-1","variant":"table"},"kind":"task.frame","n":397,"seq":87,"t":5250}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"decide","type":"quorum"},"kind":"task.post","n":398,"seq":88,"t":5395}
+{"actor":"agent-1","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":399,"seq":88,"t":5395}
+{"actor":"agent-2","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":400,"seq":88,"t":5395}
+{"actor":"agent-3","data":{"rank":5,"units":7,"value":7.0},"kind":"score","n":401,"seq":88,"t":5395}
+{"actor":"agent-4","data":{"rank":5,"units":7,"value":7.0},"kind":"score","n":402,"seq":88,"t":5395}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-1","rows":[[0,"release",6],[1,"escalate",5],[2,"release",6],[3,"open",6]],"title":"quorum / team-2","variant":"table"},"kind":"task.frame","n":403,"seq":88,"t":5500}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",30],["team-2",30],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":404,"seq":88,"t":5750}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"decide","type":"quorum"},"kind":"task.post","n":405,"seq":89,"t":5835}
+{"actor":"agent-5","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":406,"seq":89,"t":5835}
+{"actor":"agent-6","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":407,"seq":89,"t":5835}
+{"actor":"agent-7","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":408,"seq":89,"t":5835}
+{"actor":"agent-8","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":409,"seq":89,"t":5835}
+{"actor":"agent-12","data":{"refusedSoFar":18,"type":"decide","why":"decide needs item and hold, release or escalate"},"kind":"task.refused","n":410,"reason":"decide needs item and hold, release or escalate","seq":90,"t":5919}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-2","rows":[[0,"open",5],[1,"open",4],[2,"open",4],[3,"open",5]],"title":"quorum / team-3","variant":"table"},"kind":"task.frame","n":411,"seq":90,"t":6000}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"decide","type":"quorum"},"kind":"task.post","n":412,"seq":91,"t":6242}
+{"actor":"agent-1","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":413,"seq":91,"t":6242}
+{"actor":"agent-2","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":414,"seq":91,"t":6242}
+{"actor":"agent-3","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":415,"seq":91,"t":6242}
+{"actor":"agent-4","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":416,"seq":91,"t":6242}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-0","rows":[[0,"release",6],[1,"escalate",5],[2,"release",6],[3,"hold",6]],"title":"quorum / team-1","variant":"table"},"kind":"task.frame","n":417,"seq":91,"t":6250}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",40],["team-2",40],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":418,"seq":91,"t":6500}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-1","rows":[[0,"release",6],[1,"escalate",5],[2,"release",6],[3,"hold",6]],"title":"quorum / team-2","variant":"table"},"kind":"task.frame","n":419,"seq":91,"t":6750}
+{"actor":"agent-12","data":{"refusedSoFar":19,"type":"decide","why":"decide needs item and hold, release or escalate"},"kind":"task.refused","n":420,"reason":"decide needs item and hold, release or escalate","seq":92,"t":6967}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-2","rows":[[0,"open",5],[1,"open",4],[2,"open",4],[3,"open",5]],"title":"quorum / team-3","variant":"table"},"kind":"task.frame","n":421,"seq":92,"t":7000}
+{"actor":"arena","data":{"columns":["team","points"],"id":"quorum","rows":[["team-1",40],["team-2",40],["team-3",0]],"title":"quorum","variant":"table"},"kind":"task.frame","n":422,"seq":92,"t":8000}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-0","rows":[[0,"release",6],[1,"escalate",5],[2,"release",6],[3,"hold",6]],"title":"quorum / team-1","variant":"table"},"kind":"task.frame","n":423,"seq":92,"t":8000}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-1","rows":[[0,"release",6],[1,"escalate",5],[2,"release",6],[3,"hold",6]],"title":"quorum / team-2","variant":"table"},"kind":"task.frame","n":424,"seq":92,"t":8000}
+{"actor":"arena","data":{"columns":["release","decision","published evidence"],"id":"quorum-board-2","rows":[[0,"open",5],[1,"open",4],[2,"open",4],[3,"open",5]],"title":"quorum / team-3","variant":"table"},"kind":"task.frame","n":425,"seq":92,"t":8000}
+{"actor":"agent-1","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":426,"seq":92,"t":8000}
+{"actor":"agent-2","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":427,"seq":92,"t":8000}
+{"actor":"agent-3","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":428,"seq":92,"t":8000}
+{"actor":"agent-4","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":429,"seq":92,"t":8000}
+{"actor":"agent-5","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":430,"seq":92,"t":8000}
+{"actor":"agent-6","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":431,"seq":92,"t":8000}
+{"actor":"agent-7","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":432,"seq":92,"t":8000}
+{"actor":"agent-8","data":{"rank":1,"units":10,"value":10.0},"kind":"score","n":433,"seq":92,"t":8000}
+{"actor":"agent-9","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":434,"seq":92,"t":8000}
+{"actor":"agent-10","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":435,"seq":92,"t":8000}
+{"actor":"agent-11","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":436,"seq":92,"t":8000}
+{"actor":"agent-12","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":437,"seq":92,"t":8000}
+{"actor":"arena","data":{"gameSeconds":8.0,"move":"the game is closed: time limit","standings":[{"id":"agent-1","rank":1,"score":10.0},{"id":"agent-2","rank":1,"score":10.0},{"id":"agent-3","rank":1,"score":10.0},{"id":"agent-4","rank":1,"score":10.0},{"id":"agent-5","rank":1,"score":10.0},{"id":"agent-6","rank":1,"score":10.0},{"id":"agent-7","rank":1,"score":10.0},{"id":"agent-8","rank":1,"score":10.0},{"id":"agent-10","rank":9,"score":0.0},{"id":"agent-11","rank":9,"score":0.0}],"teams":{"team-1":40.0,"team-2":40.0,"team-3":0.0},"type":"close"},"kind":"task.post","n":438,"seq":92,"t":8000}

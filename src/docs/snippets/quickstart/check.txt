@@ -1,0 +1,1 @@
+{"ok":true,"name":"road-trust","world":"world/task.py:MapNet","agents":50,"sandbox":"firecracker","profile":"native","bundle_bytes":27628,"bundle_sha256":"4b9dd576a5f4ab6a40ff907883e17ce4172dcdcf9aea7f8b5d914122e103ba6d"}

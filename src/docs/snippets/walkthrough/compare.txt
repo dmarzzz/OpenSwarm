@@ -1,0 +1,31 @@
+compare: 2 records in 24 ms
+                                               v1                     v2      B - A
+label                                     derived                derived           
+model                                    scripted               scripted           
+sandbox                                   process                process           
+outcome ok                                   true                   true           
+closed                                 time limit             time limit           
+replay                                      match                  match           
+seed                                            7                      8           
+agents (acted)                              4 (4)                  4 (4)          0
+score: total                                  571                    942        371
+score: mean per agent                      142.75                 235.50      92.75
+score: top agent                              168                    272        104
+actions accepted                               38                     34         -4
+actions per agent: min                          8                      7         -1
+actions per agent: p50                          9                      7         -2
+actions per agent: max                         11                     10         -1
+world refusals                                  1                      2          1
+edge 429s                                       0                      0          0
+model calls                                     0                      0          0
+model calls refused                             0                      0          0
+tokens in                                       0                      0          0
+tokens out                                      0                      0          0
+tokens cached                                   0                      0          0
+think_ms p50                                    1                      1          0
+think_ms p95                                    2                      2          0
+edge request_ms p50                             6                      7          1
+edge request_ms p95                          2592                   1969       -623
+
+v1: derived from hello-dmarz, hello-2 arm main: agents.count 4 (lab 1); world.duration_s 30.0 (lab 60.0); world.seed 7 (lab "hello")
+v2: derived from hello-dmarz, hello-2 arm main: agents.count 4 (lab 1); world.duration_s 30.0 (lab 60.0); world.seed 8 (lab "hello")

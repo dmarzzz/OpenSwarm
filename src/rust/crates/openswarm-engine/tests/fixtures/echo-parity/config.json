@@ -1,0 +1,1 @@
+{"task": "echo", "seed": "echo-parity-v1", "agents": 6, "teams": "2x3", "durationS": 9.5, "standingsEveryS": 2, "params": {"tickMs": 1500, "frames": true}, "budget": {"actions": 6, "perSecond": 2, "burst": 2}, "channels": {"topology": "team", "public": true, "messageBudget": 4, "maxChars": 40, "inbox": 3}}

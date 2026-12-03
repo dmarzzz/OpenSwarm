@@ -1,0 +1,27 @@
+{
+  "api": 2,
+  "constraints": [],
+  "entry": "task:Pixels",
+  "name": "pixels",
+  "params": {
+    "hintCells": {
+      "default": 8,
+      "doc": "wrong cells each view lists; 0 leaves agents to compare target and board themselves",
+      "max": 4096,
+      "min": 0,
+      "type": "int"
+    },
+    "shared": {
+      "default": true,
+      "doc": "true: one board for every agent (together); false: a board each (alone)",
+      "type": "bool"
+    },
+    "size": {
+      "default": 32,
+      "doc": "the board is size x size cells",
+      "max": 64,
+      "min": 4,
+      "type": "int"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "agents": 12,
+ "budget": {
+  "actions": 80,
+  "burst": 20,
+  "perSecond": 20
+ },
+ "durationS": 8,
+ "params": {
+  "coupling": 0.5,
+  "items": 4,
+  "rate": 30
+ },
+ "seed": "fixture-wildfire-v1",
+ "task": "wildfire",
+ "teams": "3x4"
+}

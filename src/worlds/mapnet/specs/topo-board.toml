@@ -1,0 +1,33 @@
+# mapnet / topo-board: the lab arm "board" of mapnet-topo-board-m1.
+# Source: lab experiment mapnet-topo-board-m1, arm board, run r1; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:4ad6bb6233e34d9f4fb8672cfe136d1c7dc0bf2503410d6ad3132ce665f35f06
+# Lab commit (run provenance harnessSha): 25d77c8b70a1cdb3ee793690f8d0af4b91def8bd
+# Same game also ran in: mapnet-topo-board-m2 (seed map-2; lab bundle 1b5adf82..., same task.py)
+# Lab result: combined score 75.55, map accuracy 91.17, route accuracy 59.93 (verdict pass)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "mapnet-topo-board"
+
+[world]
+name = "../world/task.py:MapNet"
+seed = "map-1"
+duration_s = 420
+standings_every_s = 15
+teams = "1x50"
+params = {towns = 200, regions = 5, roads = 320, crossRoads = 12, packets = 50, overlap = 2, splitPct = 15, questions = 20}
+budget = {actions = 60, perSecond = 1, burst = 4}
+channels = {maxChars = 400, messageBudget = 100, public = true, topology = "none"}
+
+[agents]
+count = 50
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

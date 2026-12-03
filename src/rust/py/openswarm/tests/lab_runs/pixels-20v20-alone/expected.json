@@ -1,0 +1,47 @@
+{
+ "scores": {
+  "agent-1": 60,
+  "agent-10": 57,
+  "agent-11": 55,
+  "agent-12": 60,
+  "agent-13": 60,
+  "agent-14": 58,
+  "agent-15": 54,
+  "agent-16": 60,
+  "agent-17": 60,
+  "agent-18": 57,
+  "agent-19": 60,
+  "agent-2": 59,
+  "agent-20": 60,
+  "agent-3": 60,
+  "agent-4": 4,
+  "agent-5": 60,
+  "agent-6": 60,
+  "agent-7": 60,
+  "agent-8": 60,
+  "agent-9": 58
+ },
+ "source": {
+  "attempt": "experiments/pixels-20v20/runs/alone/r2/a1",
+  "dropped": "say actions (messages never reach the world)",
+  "inputsDropped": 0,
+  "inputsKept": 1250,
+  "labBundle": "758d65397150fbfe305fbf987292bbbb357b58243adb7e7720c4aed5008eefe7",
+  "sha256": {
+   "arena-config.json": "a638f4d1f4561d74c319c8c3c3ba9c4fd428b5417c760c321ffc43e5346f0925",
+   "arena-final.json": "19545261b54c96dca1d9628aab09d4ea2f9b5af46b15f1f42001f9d828794de0",
+   "arena-inputs.jsonl": "24b030623decfaf597a1694de98cafaf9a4c6db075af69fe4e1eb00abc1842c6"
+  }
+ },
+ "taskFinal": {
+  "boards": 20,
+  "matchPerPaintPct": 0.0046,
+  "overwritesPerAgent": 0.0,
+  "paints": 1200,
+  "paintsPerAgent": 60.0,
+  "pictureMatchPct": 5.48,
+  "shared": false,
+  "size": 32
+ },
+ "world": "pixels"
+}

@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""A starting point for an OpenSwarm target plugin: one DigitalOcean droplet per lease, from ./main.tf.
+
+Copy this directory outside the repository, rename this file `openswarm-target-<name>`, and allowlist it in
+`~/.config/openswarm/targets.toml` (README.md). OpenSwarm sends one JSON request on stdin and reads one JSON
+reply on stdout (protocol `openswarm.target/1`). Each lease gets its own Tofu directory under `leases/`.
+
+This file shows the protocol, not production practice: it has no watcher that destroys the droplet when the
+TTL passes while your machine is off (the author's own `openswarm-target-do` adds one, plus provider tags that a
+reaper deletes by expiry, and a power-off inside the droplet). It has not been applied.
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+LEASES = HERE / "leases"
+PROTOCOL = "openswarm.target/1"
+SIZES = [("g-16vcpu-64gb", 16, 64 * 1024), ("g-32vcpu-128gb", 32, 128 * 1024)]
+
+
+def size_for(need):
+    for name, vcpus, mib in SIZES:
+        if vcpus >= need.get("vcpus", 0) and mib >= need.get("memory_mib", 0):
+            return name
+    raise ValueError("no size is large enough")
+
+
+def tofu(lease_dir, *args, capture=False):
+    env = dict(os.environ, TF_IN_AUTOMATION="1")  # DIGITALOCEAN_TOKEN: allowlisted with pass_env
+    return subprocess.run(["tofu", f"-chdir={lease_dir}", *args], env=env, check=True,
+                          stdout=subprocess.PIPE if capture else sys.stderr, stderr=sys.stderr)
+
+
+def droplet_status(droplet_id):
+    request = urllib.request.Request(f"https://api.digitalocean.com/v2/droplets/{droplet_id}",
+                                     headers={"Authorization": "Bearer " + os.environ["DIGITALOCEAN_TOKEN"]})
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            return response.status
+    except urllib.error.HTTPError as error:
+        return error.code
+
+
+def lease_dir(lease):
+    if not isinstance(lease, str) or not re.fullmatch(r"[a-z][a-z0-9-]{1,30}", lease):
+        raise ValueError("bad lease id")
+    return LEASES / lease
+
+
+def up(req):
+    pub = req["root_public_key"]  # the public half only: OpenSwarm keeps the private key
+    d = lease_dir(req["lease"])
+    d.mkdir(parents=True, exist_ok=False, mode=0o700)
+    shutil.copy(HERE / "main.tf", d / "main.tf")
+    subprocess.run(["ssh-keygen", "-q", "-t", "ed25519", "-N", "", "-f", str(d / "host_ed25519")], check=True)
+    cidr = req.get("ssh_cidr", "auto")
+    if cidr == "auto":
+        cidr = urllib.request.urlopen("https://api.ipify.org", timeout=20).read().decode().strip() + "/32"
+    host_pub = (d / "host_ed25519.pub").read_text().strip()
+    (d / "terraform.tfvars.json").write_text(json.dumps({
+        "name": f"osw-{req['lease']}", "size": size_for(req.get("need", {})), "root_public_key": pub,
+        "host_key_private": (d / "host_ed25519").read_text(), "host_key_public": host_pub, "ssh_cidr": cidr}))
+    (d / "terraform.tfvars.json").chmod(0o600)
+    tofu(d, "init", "-input=false")
+    tofu(d, "apply", "-auto-approve", "-input=false")
+    outputs = json.loads(tofu(d, "output", "-json", capture=True).stdout)
+    expires = time.time() + int(req["ttl_s"])
+    (d / "lease.json").write_text(json.dumps({"expires_at": expires}))
+    return {"host": outputs["host"]["value"].split("@", 1)[1], "port": 22,
+            "host_key": " ".join(host_pub.split()[:2]), "expires_at": expires}
+
+
+def down(req):
+    d = lease_dir(req["lease"])
+    state = json.loads((d / "terraform.tfstate").read_text())
+    ids = [r["instances"][0]["attributes"]["id"] for r in state.get("resources", [])
+           if r["type"] == "digitalocean_droplet"]
+    tofu(d, "destroy", "-auto-approve", "-input=false")
+    readback = [{"resource": f"droplet/{i}", "http_status": droplet_status(i)} for i in ids]
+    return {"verified": all(r["http_status"] == 404 for r in readback), "readback": readback}
+
+
+def status(req):
+    d = lease_dir(req["lease"])
+    if not (d / "terraform.tfstate").exists():
+        return {"state": "unknown"}
+    state = json.loads((d / "terraform.tfstate").read_text())
+    ids = [r["instances"][0]["attributes"]["id"] for r in state.get("resources", [])
+           if r["type"] == "digitalocean_droplet" and r.get("instances")]
+    codes = [droplet_status(i) for i in ids]
+    return {"state": "up" if 200 in codes else "gone"}
+
+
+def main():
+    req = json.loads(sys.stdin.read())
+    try:
+        if req.get("protocol") != PROTOCOL:
+            raise ValueError("unknown protocol")
+        op = req.get("op")
+        if op == "plan":
+            reply = {"size": size_for(req.get("need", {})), "region": "sfo2"}
+        elif op == "up":
+            reply = up(req)
+        elif op == "down":
+            reply = down(req)
+        elif op == "status":
+            reply = status(req)
+        elif op == "list":
+            reply = {"leases": sorted(p.name for p in LEASES.glob("*"))} if LEASES.exists() else {"leases": []}
+        else:
+            raise ValueError(f"unknown op {op}")
+    except Exception as error:  # the reply is the only channel back
+        print(json.dumps({"ok": False, "error": f"{type(error).__name__}: {error}"[:500]}))
+        return 2
+    print(json.dumps(dict(reply, ok=True)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

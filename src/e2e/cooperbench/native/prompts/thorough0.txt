@@ -1,0 +1,4 @@
+**HOW THIS WORK IS JUDGED**:
+* Every feature is checked separately by tests you cannot see. A feature that is missing, half done, or that breaks another feature or an existing test counts as failed.
+* You have no time limit and a large action allowance. Finishing early earns nothing.
+* Do not hand in until you have checked each feature yourself and the project's existing tests still pass.

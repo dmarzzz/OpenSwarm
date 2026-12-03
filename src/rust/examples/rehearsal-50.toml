@@ -1,0 +1,16 @@
+# Fifty scripted agents as host processes: a rehearsal of the world, edge and records with no sandbox.
+name = "rehearsal-50"
+
+[world]
+name = "market"
+seed = 1
+duration_s = 60
+
+[agents]
+count = 50
+client = "scripted"
+policy = "greedy"
+
+[sandbox]
+kind = "process"
+reason = "rehearsal: scripted agents only, no untrusted code"

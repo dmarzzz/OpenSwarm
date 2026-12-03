@@ -1,0 +1,4 @@
+**WORKING AS A TEAM**:
+* Your work only counts if every agent's branch merges with all the others. A feature that works alone but does not merge is worth nothing.
+* Talk to the other agents to make that happen. Read their messages, reply to them, and reach agreement before you write code that could collide with theirs. How you organise the work between you is up to the team.
+* Messages arrive only before your next step. To wait for replies, run a short `sleep 15` command and check again.

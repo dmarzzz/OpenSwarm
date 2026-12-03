@@ -1,0 +1,32 @@
+# spinup / solo-omp: the lab arm "omp" of spinup-harness-solo.
+# Source: lab experiment spinup-harness-solo, arm omp, run r2; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:c58d3f758de48b253b50bed57f95ca795ce4445a14ac1845977e4e222d520124
+# Lab commit (run provenance harnessSha): 47df8cb27ed167b90903df4ffe5e025dce0cc954
+# Lab result: both tasks solved 100, solve time p50 11.134 (verdict pass)
+# The lab ran the oh-my-pi (omp) harness (run_swarm.py --client omp). OpenSwarm has no omp client; "pi" is the
+# nearest. Use client = "command" with the omp argv to reproduce the harness itself.
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "spinup-solo-omp"
+
+[world]
+name = "../world/task.py:Spinup"
+seed = "spinup-harness-solo-omp"
+duration_s = 150
+standings_every_s = 10
+budget = {actions = 10, perSecond = 1, burst = 3}
+channels = {topology = "none"}
+
+[agents]
+count = 4
+client = "pi"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 2048
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

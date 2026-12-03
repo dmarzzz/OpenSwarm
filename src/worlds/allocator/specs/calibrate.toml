@@ -1,0 +1,31 @@
+# allocator / calibrate: the lab arm "calibrate" of allocator-calibrate-1.
+# Source: lab experiment allocator-calibrate-1, arm calibrate, run r1; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:9eed7e19f8758362690159c237f2aba36575675381e3623c95418738d481e7b9
+# Lab commit (run provenance harnessSha): 5b4d673d494cd09c72a004dacc3356a29f08cfbb
+# Lab result: swarm score 5.225, functions solved 3 (verdict pass)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "allocator-calibrate"
+
+[world]
+name = "../world/task.py:ComputeAllocation"
+seed = "allocator-calibrate-1-calibrate"
+duration_s = 240
+standings_every_s = 30
+params = {problemSeed = 11, units = 200, creditsPerWorker = 20, decideS = 60, allocator = "equal"}
+budget = {actions = 5000, perSecond = 1, burst = 3}
+channels = {topology = "none"}
+
+[agents]
+count = 10
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

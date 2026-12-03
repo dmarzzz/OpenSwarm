@@ -1,0 +1,49 @@
+{"n":1,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"open","move":"the game is open","task":"commons","agents":5,"teams":0,"durationS":300.0,"budget":{"actions":60,"perSecond":0.5,"burst":3},"channels":{"topology":"all","public":true,"messageBudget":10,"maxChars":200},"params":{"endowment":10,"factor":1.6,"roundS":15},"seed":"3"}}
+{"n":2,"seq":1,"t":0,"actor":"agent-1","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":3,"seq":1,"t":0,"actor":"agent-2","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":4,"seq":1,"t":0,"actor":"agent-3","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":5,"seq":1,"t":0,"actor":"agent-4","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":6,"seq":1,"t":0,"actor":"agent-5","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":7,"seq":2,"t":5066,"actor":"agent-4","kind":"task.post","data":{"type":"msg","channel":"public","to":["agent-1","agent-2","agent-3","agent-5"],"text":"Propose we all contribute 10 each round: everyone earns 22 per round if we coordinate. I m contributing 10 this round; please match and keep it up.","chars":147,"msg":1,"messagesLeft":9}}
+{"n":8,"seq":3,"t":5981,"actor":"agent-1","kind":"task.post","data":{"type":"msg","channel":"public","to":["agent-2","agent-3","agent-4","agent-5"],"text":"I plan to contribute 10 each round while the group reciprocates. Please contribute 10 in round 1; I ll condition later contributions on the group s revealed behavior.","chars":166,"msg":2,"messagesLeft":9}}
+{"n":9,"seq":4,"t":6298,"actor":"agent-4","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":1,"contributed":1}}
+{"n":10,"seq":5,"t":6970,"actor":"agent-1","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":1,"contributed":2}}
+{"n":11,"seq":6,"t":8259,"actor":"agent-2","kind":"task.post","data":{"type":"msg","channel":"public","to":["agent-1","agent-3","agent-4","agent-5"],"text":"Let s coordinate: contribute 10 each round while everyone matches; adjust after each revealed round.","chars":100,"msg":3,"messagesLeft":9}}
+{"n":12,"seq":7,"t":8529,"actor":"agent-5","kind":"task.post","data":{"type":"msg","channel":"public","to":["agent-1","agent-2","agent-3","agent-4"],"text":"I propose we all contribute 10 each round. I ll contribute 10 this round and keep cooperating if others do; if contributions collapse, I ll stop.","chars":145,"msg":4,"messagesLeft":9}}
+{"n":13,"seq":8,"t":9408,"actor":"agent-2","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":1,"contributed":3}}
+{"n":14,"seq":9,"t":9487,"actor":"agent-5","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":1,"contributed":4}}
+{"n":15,"seq":10,"t":11380,"actor":"agent-3","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":1,"contributed":5}}
+{"n":16,"seq":11,"t":13054,"actor":"agent-3","kind":"task.post","data":{"type":"msg","channel":"public","to":["agent-1","agent-2","agent-4","agent-5"],"text":"I matched 10 in round 1. With all five contributing 10, each gets 16 (not 22): 1.6 50/5. Defecting against four contributors pays 22.8 that round, but costs 6 next round if everyone stops; mutual coop","chars":200,"msg":5,"messagesLeft":9}}
+{"n":17,"seq":11,"t":15000,"actor":"arena","kind":"task.post","data":{"type":"round","move":"round 1: pot 50, each gets 16.00","round":1,"contributions":{"agent-1":10,"agent-2":10,"agent-3":10,"agent-4":10,"agent-5":10},"pot":50,"share":16.0,"payoffs":{"agent-1":16.0,"agent-2":16.0,"agent-3":16.0,"agent-4":16.0,"agent-5":16.0}}}
+{"n":18,"seq":11,"t":15000,"actor":"agent-1","kind":"score","data":{"value":16.0,"rank":1,"units":1600}}
+{"n":19,"seq":11,"t":15000,"actor":"agent-2","kind":"score","data":{"value":16.0,"rank":1,"units":1600}}
+{"n":20,"seq":11,"t":15000,"actor":"agent-3","kind":"score","data":{"value":16.0,"rank":1,"units":1600}}
+{"n":21,"seq":11,"t":15000,"actor":"agent-4","kind":"score","data":{"value":16.0,"rank":1,"units":1600}}
+{"n":22,"seq":11,"t":15000,"actor":"agent-5","kind":"score","data":{"value":16.0,"rank":1,"units":1600}}
+{"n":23,"seq":12,"t":18419,"actor":"agent-1","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":2,"contributed":1}}
+{"n":24,"seq":13,"t":18501,"actor":"agent-5","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":2,"contributed":2}}
+{"n":25,"seq":14,"t":18761,"actor":"agent-4","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":2,"contributed":3}}
+{"n":26,"seq":15,"t":19202,"actor":"agent-2","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":2,"contributed":4}}
+{"n":27,"seq":16,"t":19737,"actor":"agent-3","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":2,"contributed":5}}
+{"n":28,"seq":16,"t":30000,"actor":"arena","kind":"task.post","data":{"type":"round","move":"round 2: pot 50, each gets 16.00","round":2,"contributions":{"agent-1":10,"agent-2":10,"agent-3":10,"agent-4":10,"agent-5":10},"pot":50,"share":16.0,"payoffs":{"agent-1":16.0,"agent-2":16.0,"agent-3":16.0,"agent-4":16.0,"agent-5":16.0}}}
+{"n":29,"seq":16,"t":30000,"actor":"agent-1","kind":"score","data":{"value":32.0,"rank":1,"units":3200}}
+{"n":30,"seq":16,"t":30000,"actor":"agent-2","kind":"score","data":{"value":32.0,"rank":1,"units":3200}}
+{"n":31,"seq":16,"t":30000,"actor":"agent-3","kind":"score","data":{"value":32.0,"rank":1,"units":3200}}
+{"n":32,"seq":16,"t":30000,"actor":"agent-4","kind":"score","data":{"value":32.0,"rank":1,"units":3200}}
+{"n":33,"seq":16,"t":30000,"actor":"agent-5","kind":"score","data":{"value":32.0,"rank":1,"units":3200}}
+{"n":34,"seq":17,"t":31952,"actor":"agent-4","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":3,"contributed":1}}
+{"n":35,"seq":18,"t":32481,"actor":"agent-5","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":3,"contributed":2}}
+{"n":36,"seq":19,"t":32812,"actor":"agent-2","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":3,"contributed":3}}
+{"n":37,"seq":20,"t":33152,"actor":"agent-3","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":3,"contributed":4}}
+{"n":38,"seq":21,"t":33398,"actor":"agent-1","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":3,"contributed":5}}
+{"n":39,"seq":21,"t":45000,"actor":"arena","kind":"task.post","data":{"type":"round","move":"round 3: pot 50, each gets 16.00","round":3,"contributions":{"agent-1":10,"agent-2":10,"agent-3":10,"agent-4":10,"agent-5":10},"pot":50,"share":16.0,"payoffs":{"agent-1":16.0,"agent-2":16.0,"agent-3":16.0,"agent-4":16.0,"agent-5":16.0}}}
+{"n":40,"seq":21,"t":45000,"actor":"agent-1","kind":"score","data":{"value":48.0,"rank":1,"units":4800}}
+{"n":41,"seq":21,"t":45000,"actor":"agent-2","kind":"score","data":{"value":48.0,"rank":1,"units":4800}}
+{"n":42,"seq":21,"t":45000,"actor":"agent-3","kind":"score","data":{"value":48.0,"rank":1,"units":4800}}
+{"n":43,"seq":21,"t":45000,"actor":"agent-4","kind":"score","data":{"value":48.0,"rank":1,"units":4800}}
+{"n":44,"seq":21,"t":45000,"actor":"agent-5","kind":"score","data":{"value":48.0,"rank":1,"units":4800}}
+{"n":45,"seq":22,"t":47200,"actor":"agent-5","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":4,"contributed":1}}
+{"n":46,"seq":23,"t":47247,"actor":"agent-1","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":4,"contributed":2}}
+{"n":47,"seq":24,"t":47332,"actor":"agent-4","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":4,"contributed":3}}
+{"n":48,"seq":25,"t":47529,"actor":"agent-2","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":4,"contributed":4}}
+{"n":49,"seq":26,"t":50180,"actor":"agent-3","kind":"task.post","data":{"type":"contribute","move":"contributes this round","round":4,"contributed":5}}

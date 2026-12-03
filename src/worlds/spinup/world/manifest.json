@@ -1,0 +1,41 @@
+{
+  "api": 2,
+  "constraints": [],
+  "entry": "task:Spinup",
+  "name": "spinup",
+  "params": {
+    "contentSeed": {
+      "charset": "ascii",
+      "default": null,
+      "doc": "seed of tokens and phrases (null: the game's seed)",
+      "maxLength": 128,
+      "nullable": true,
+      "type": "seed"
+    },
+    "phraseWords": {
+      "default": 4,
+      "doc": "words in the phrase to hash",
+      "max": 128,
+      "min": 1,
+      "type": "int"
+    },
+    "tasks": {
+      "default": [
+        "token",
+        "sha"
+      ],
+      "doc": "which tasks each agent must do; [\"token\"] times a look only",
+      "items": {
+        "type": "enum",
+        "values": [
+          "token",
+          "sha"
+        ]
+      },
+      "maxItems": 2,
+      "minItems": 1,
+      "type": "array",
+      "unique": true
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# pixels / 20v20-alone: the lab arm "alone" of pixels-20v20.
+# Source: lab experiment pixels-20v20, arm alone, run r2; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:758d65397150fbfe305fbf987292bbbb357b58243adb7e7720c4aed5008eefe7
+# Lab commit (run provenance harnessSha): 0157aad9a312a4de08fdd1ed96fa081409fe2c91
+# Lab result: picture match 5.48, overwrites per agent 0 (verdict pass)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "pixels-20v20-alone"
+
+[world]
+name = "../world/task.py:Pixels"
+seed = "pixels-20v20-alone"
+duration_s = 180
+standings_every_s = 10
+params = {size = 32, shared = false}
+budget = {actions = 60, perSecond = 1, burst = 3}
+channels = {topology = "none"}
+
+[agents]
+count = 20
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

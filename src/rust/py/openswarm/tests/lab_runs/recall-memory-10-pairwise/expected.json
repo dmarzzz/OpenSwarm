@@ -1,0 +1,59 @@
+{
+ "scores": {
+  "agent-1": 8,
+  "agent-10": 10,
+  "agent-2": 12,
+  "agent-3": 8,
+  "agent-4": 14,
+  "agent-5": 16,
+  "agent-6": 6,
+  "agent-7": 8,
+  "agent-8": 10,
+  "agent-9": 12
+ },
+ "source": {
+  "attempt": "experiments/recall-memory-10/runs/pairwise/r4/a1",
+  "dropped": "say actions (messages never reach the world)",
+  "inputsDropped": 0,
+  "inputsKept": 222,
+  "labBundle": null,
+  "sha256": {
+   "arena-config.json": "27f0e3fd2839e8aab4960db51e80a3b3c4b8a25e42871a93d2d2b3e180b543dd",
+   "arena-final.json": "9c3413ed76a2886a88bef4f7b11d1e19cf551edb0bd3f52d173c678821c4977f",
+   "arena-inputs.jsonl": "cefc725536c601117eac7b988380491e2a21e2a9ccde87738d615c3dbb84f508"
+  }
+ },
+ "taskFinal": {
+  "answeredPct": 52.0,
+  "asks": 101,
+  "boardPosts": 0,
+  "directItems": 169,
+  "facts": 40,
+  "keysOnBoard": 0,
+  "medianRightMs": 4860,
+  "memory": "pairwise",
+  "missed": 37,
+  "open": 11,
+  "questions": 100,
+  "recallOthersPct": 40.0,
+  "recallOwnPct": 100.0,
+  "recallPct": 52.0,
+  "right": 52,
+  "shares": 68,
+  "sharesByAgent": {
+   "agent-1": 4,
+   "agent-10": 6,
+   "agent-2": 7,
+   "agent-3": 6,
+   "agent-4": 11,
+   "agent-5": 12,
+   "agent-6": 4,
+   "agent-7": 2,
+   "agent-8": 12,
+   "agent-9": 4
+  },
+  "summaries": 0,
+  "wrong": 0
+ },
+ "world": "recall"
+}

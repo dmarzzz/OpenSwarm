@@ -1,0 +1,10 @@
+# openswarm-@@RUN@@.slice: the parent cgroup of one registered run. Every service slice and the
+# helper's VM cgroups sit below it. Rendered from src/native/units/run.slice.in.
+[Unit]
+Description=OpenSwarm run @@RUN@@
+Before=slices.target
+
+[Slice]
+MemoryAccounting=yes
+CPUAccounting=yes
+TasksAccounting=yes

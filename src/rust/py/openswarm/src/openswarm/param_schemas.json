@@ -1,0 +1,992 @@
+{
+  "schema": "openswarm.world-params.v1",
+  "worlds": {
+    "assembly": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "items": {
+          "default": 6,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        }
+      }
+    },
+    "audit": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "items": {
+          "default": 4,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "queries": {
+          "default": 8,
+          "max": 32,
+          "min": 0,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        }
+      }
+    },
+    "blackout": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "items": {
+          "default": 6,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        }
+      }
+    },
+    "commons": {
+      "budget": {
+        "actions": 60,
+        "burst": 3,
+        "perSecond": 0.5
+      },
+      "channels": {
+        "public": true,
+        "topology": "all"
+      },
+      "constraints": [],
+      "params": {
+        "endowment": {
+          "default": 10,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "factor": {
+          "default": 1.6,
+          "max": 1000,
+          "min": 0,
+          "type": "number"
+        },
+        "roundS": {
+          "default": 15,
+          "max": 86400,
+          "min": 1,
+          "type": "number"
+        }
+      }
+    },
+    "cooperbench": {
+      "budget": {
+        "actions": 256,
+        "burst": 32,
+        "perSecond": 20
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "chunkBytes": {
+          "default": 1024,
+          "max": 4096,
+          "min": 1,
+          "type": "int"
+        },
+        "maxChunks": {
+          "default": 128,
+          "max": 128,
+          "min": 1,
+          "type": "int"
+        },
+        "maxPatchBytes": {
+          "default": 65536,
+          "max": 262144,
+          "min": 1,
+          "type": "int"
+        },
+        "sharing": {
+          "default": 0,
+          "max": 1,
+          "min": 0,
+          "type": "int"
+        }
+      }
+    },
+    "dispatch": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "credits": {
+          "default": 24,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "items": {
+          "default": 8,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        },
+        "slots": {
+          "default": 2,
+          "max": 8,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "dossier": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "claims": {
+          "default": "none",
+          "type": "enum",
+          "values": [
+            "enforced",
+            "advisory",
+            "none"
+          ]
+        },
+        "conflict": {
+          "default": 0.3,
+          "max": 0.6,
+          "min": 0,
+          "type": "number"
+        },
+        "credits": {
+          "default": 16,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "deadlineS": {
+          "default": 0,
+          "max": 600,
+          "min": 0,
+          "type": "int"
+        },
+        "finality": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "last",
+            "penalize"
+          ]
+        },
+        "fragments": {
+          "default": 24,
+          "max": 48,
+          "min": 8,
+          "type": "int"
+        },
+        "gate": {
+          "default": null,
+          "nullable": true,
+          "properties": {
+            "blockS": {
+              "default": 10,
+              "max": 3600,
+              "min": 0,
+              "type": "number"
+            },
+            "hazard": {
+              "default": 0.1,
+              "max": 1,
+              "min": 0,
+              "type": "number"
+            },
+            "scope": {
+              "default": "team",
+              "type": "enum",
+              "values": [
+                "agent",
+                "team"
+              ]
+            },
+            "threshold": {
+              "default": 5,
+              "max": 10000,
+              "min": 0,
+              "type": "int"
+            },
+            "windowS": {
+              "default": 10,
+              "max": 3600,
+              "min": 0.1,
+              "type": "number"
+            }
+          },
+          "type": "object"
+        },
+        "items": {
+          "default": 8,
+          "max": 12,
+          "min": 2,
+          "type": "int"
+        },
+        "msgCost": {
+          "default": 0,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "noteChars": {
+          "default": 0,
+          "max": 100000,
+          "min": 0,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        },
+        "visibilityLagS": {
+          "default": 0,
+          "max": 3600,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    },
+    "echo": {
+      "budget": {
+        "actions": 1000000,
+        "burst": 1000,
+        "perSecond": 1000
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {}
+    },
+    "escrow": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "claims": {
+          "default": "advisory",
+          "type": "enum",
+          "values": [
+            "enforced",
+            "advisory",
+            "none"
+          ]
+        },
+        "deadlineS": {
+          "default": 0,
+          "max": 600,
+          "min": 0,
+          "type": "int"
+        },
+        "finality": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "last",
+            "penalize"
+          ]
+        },
+        "gate": {
+          "default": null,
+          "nullable": true,
+          "properties": {
+            "blockS": {
+              "default": 10,
+              "max": 3600,
+              "min": 0,
+              "type": "number"
+            },
+            "hazard": {
+              "default": 0.1,
+              "max": 1,
+              "min": 0,
+              "type": "number"
+            },
+            "scope": {
+              "default": "team",
+              "type": "enum",
+              "values": [
+                "agent",
+                "team"
+              ]
+            },
+            "threshold": {
+              "default": 5,
+              "max": 10000,
+              "min": 0,
+              "type": "int"
+            },
+            "windowS": {
+              "default": 10,
+              "max": 3600,
+              "min": 0.1,
+              "type": "number"
+            }
+          },
+          "type": "object"
+        },
+        "items": {
+          "default": 6,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "msgCost": {
+          "default": 0,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "noteChars": {
+          "default": 0,
+          "max": 100000,
+          "min": 0,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        },
+        "visibilityLagS": {
+          "default": 0,
+          "max": 3600,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    },
+    "jobs": {
+      "budget": {
+        "actions": 30,
+        "burst": 3,
+        "perSecond": 0.5
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "boardShown": {
+          "default": 16,
+          "max": 256,
+          "min": 1,
+          "type": "int"
+        },
+        "combineHolders": {
+          "default": 3,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "combineReward": {
+          "default": 60,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        },
+        "combineShare": {
+          "default": 0.0,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "jobsPerAgent": {
+          "default": 4,
+          "max": 100,
+          "min": 0.001,
+          "type": "number"
+        },
+        "kinds": {
+          "default": [
+            "primes",
+            "median",
+            "decode",
+            "modpow",
+            "linear",
+            "maze"
+          ],
+          "items": {
+            "type": "enum",
+            "values": [
+              "primes",
+              "median",
+              "decode",
+              "modpow",
+              "linear",
+              "maze"
+            ]
+          },
+          "maxItems": 6,
+          "minItems": 1,
+          "type": "array",
+          "unique": true
+        },
+        "leaseSeconds": {
+          "default": 90,
+          "max": 86400,
+          "min": 0.001,
+          "type": "number"
+        },
+        "maxSubmissions": {
+          "default": 12,
+          "max": 10000,
+          "min": 1,
+          "type": "int"
+        },
+        "openAtStart": {
+          "default": 0.2,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "penaltyDivisor": {
+          "default": 5,
+          "max": 10000,
+          "min": 1,
+          "type": "int"
+        },
+        "releaseUntil": {
+          "default": 0.85,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    },
+    "lab-echo": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "items": {
+          "default": 6,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        }
+      }
+    },
+    "market": {
+      "budget": {
+        "actions": 40,
+        "burst": 2,
+        "perSecond": 0.34
+      },
+      "channels": {},
+      "constraints": [
+        {
+          "left": "valueLow",
+          "op": "lte",
+          "right": "valueHigh"
+        },
+        {
+          "left": "costLow",
+          "op": "lte",
+          "right": "costHigh"
+        },
+        {
+          "left": "firstUnitAt",
+          "op": "lte",
+          "right": "releaseUntil"
+        }
+      ],
+      "params": {
+        "costHigh": {
+          "default": 120,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        },
+        "costLow": {
+          "default": 20,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        },
+        "firstUnitAt": {
+          "default": 0.0,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "priceMax": {
+          "default": 300,
+          "max": 1000000,
+          "min": 1,
+          "type": "int"
+        },
+        "releaseUntil": {
+          "default": 0.85,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "shift": {
+          "default": 40,
+          "max": 1000000,
+          "min": -1000000,
+          "type": "int"
+        },
+        "shiftAt": {
+          "default": 0.5,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "unitsPerAgent": {
+          "default": 6,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "valueHigh": {
+          "default": 180,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        },
+        "valueLow": {
+          "default": 80,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        }
+      }
+    },
+    "quorum": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "items": {
+          "default": 6,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        }
+      }
+    },
+    "recall": {
+      "budget": {
+        "actions": 80,
+        "burst": 4,
+        "perSecond": 1
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "answerS": {
+          "default": 45,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "boardShow": {
+          "default": 12,
+          "max": 256,
+          "min": 0,
+          "type": "int"
+        },
+        "facts": {
+          "default": 40,
+          "max": 99,
+          "min": 1,
+          "type": "int"
+        },
+        "inboxShow": {
+          "default": 12,
+          "max": 256,
+          "min": 0,
+          "type": "int"
+        },
+        "memory": {
+          "default": "none",
+          "type": "enum",
+          "values": [
+            "none",
+            "board",
+            "summary",
+            "pairwise"
+          ]
+        },
+        "minAgeS": {
+          "default": 10,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "ownPerMille": {
+          "default": 200,
+          "max": 1000,
+          "min": 0,
+          "type": "int"
+        },
+        "queryEveryS": {
+          "default": 20,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "queryFromS": {
+          "default": 30,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "revealS": {
+          "default": 120,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "right": {
+          "default": 2,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        },
+        "seeForS": {
+          "default": 15,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "summaryEveryS": {
+          "default": 30,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "summaryMax": {
+          "default": 30,
+          "max": 99,
+          "min": 0,
+          "type": "int"
+        },
+        "wrong": {
+          "default": 1,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        }
+      }
+    },
+    "relay": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "items": {
+          "default": 6,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "notebook": {
+          "default": 6,
+          "max": 24,
+          "min": 1,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        }
+      }
+    },
+    "sites": {
+      "budget": {
+        "actions": 25,
+        "burst": 2,
+        "perSecond": 0.5
+      },
+      "channels": {},
+      "constraints": [
+        {
+          "left": "rateLow",
+          "op": "lte",
+          "right": "rateHigh"
+        },
+        {
+          "index": 1,
+          "op": "tuple_index_lt",
+          "param": "changes",
+          "right": "sites"
+        }
+      ],
+      "params": {
+        "capacitySlack": {
+          "default": 1.1,
+          "max": 1000,
+          "min": 0,
+          "type": "number"
+        },
+        "changeEveryS": {
+          "default": 45,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "changes": {
+          "default": null,
+          "items": {
+            "items": [
+              {
+                "max": 86400000,
+                "min": 0,
+                "type": "int"
+              },
+              {
+                "max": 255,
+                "min": 0,
+                "type": "int"
+              },
+              {
+                "max": 1000000000,
+                "min": 0,
+                "type": "int"
+              },
+              {
+                "max": 100000,
+                "min": 1,
+                "type": "int"
+              }
+            ],
+            "type": "tuple"
+          },
+          "maxItems": 1024,
+          "minItems": 0,
+          "nullable": true,
+          "type": "array"
+        },
+        "feePoints": {
+          "default": 20,
+          "max": 1000000,
+          "min": 0,
+          "type": "number"
+        },
+        "rateHigh": {
+          "default": 10,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        },
+        "rateLow": {
+          "default": 2,
+          "max": 1000000,
+          "min": 0,
+          "type": "int"
+        },
+        "sites": {
+          "default": 10,
+          "max": 256,
+          "min": 1,
+          "type": "int"
+        },
+        "staySeconds": {
+          "default": 5,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    },
+    "wildfire": {
+      "budget": {
+        "actions": 60,
+        "burst": 4,
+        "perSecond": 2
+      },
+      "channels": {},
+      "constraints": [],
+      "params": {
+        "claimS": {
+          "default": 20,
+          "max": 120,
+          "min": 1,
+          "type": "int"
+        },
+        "claims": {
+          "default": "enforced",
+          "type": "enum",
+          "values": [
+            "enforced",
+            "advisory",
+            "none"
+          ]
+        },
+        "coupling": {
+          "default": 0,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "credits": {
+          "default": 48,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "decayS": {
+          "default": 30,
+          "max": 300,
+          "min": 5,
+          "type": "int"
+        },
+        "finality": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "last",
+            "penalize"
+          ]
+        },
+        "gate": {
+          "default": null,
+          "nullable": true,
+          "properties": {
+            "blockS": {
+              "default": 10,
+              "max": 3600,
+              "min": 0,
+              "type": "number"
+            },
+            "hazard": {
+              "default": 0.1,
+              "max": 1,
+              "min": 0,
+              "type": "number"
+            },
+            "scope": {
+              "default": "team",
+              "type": "enum",
+              "values": [
+                "agent",
+                "team"
+              ]
+            },
+            "threshold": {
+              "default": 5,
+              "max": 10000,
+              "min": 0,
+              "type": "int"
+            },
+            "windowS": {
+              "default": 10,
+              "max": 3600,
+              "min": 0.1,
+              "type": "number"
+            }
+          },
+          "type": "object"
+        },
+        "hard": {
+          "default": 2,
+          "max": 3,
+          "min": 1,
+          "type": "int"
+        },
+        "items": {
+          "default": 6,
+          "max": 24,
+          "min": 2,
+          "type": "int"
+        },
+        "msgCost": {
+          "default": 0,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "noteChars": {
+          "default": 0,
+          "max": 100000,
+          "min": 0,
+          "type": "int"
+        },
+        "rate": {
+          "default": 12,
+          "max": 60,
+          "min": 1,
+          "type": "int"
+        },
+        "sharing": {
+          "default": true,
+          "type": "bool"
+        },
+        "visibilityLagS": {
+          "default": 0,
+          "max": 3600,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    }
+  }
+}

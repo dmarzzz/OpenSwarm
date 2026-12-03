@@ -1,0 +1,31 @@
+{
+  "schema": "openswarm.lock/1",
+  "note": "written by openswarm (new, init); edit openswarm.toml, never this file",
+  "world": {
+    "name": "world/task.py:MapNet",
+    "kind": "catalog",
+    "knobs": 19,
+    "entry": "task:MapNet",
+    "api": 2,
+    "bundle_sha256": "4b9dd576a5f4ab6a40ff907883e17ce4172dcdcf9aea7f8b5d914122e103ba6d",
+    "bundle_bytes": 27628
+  },
+  "base": {
+    "catalog": "mapnet",
+    "bundle_sha256": "4b9dd576a5f4ab6a40ff907883e17ce4172dcdcf9aea7f8b5d914122e103ba6d"
+  },
+  "sdk": {
+    "source_sha256": "sha256:26e9d0d902478c614d77f4972409a732c8f08742293e1a7518611ae538143451",
+    "files": 17
+  },
+  "lineage": {
+    "from": "lab",
+    "experiment": "mapnet-topo-stack-m1",
+    "arm": "stack",
+    "family": "mapnet",
+    "catalog_spec": "mapnet/specs/topo-stack.toml",
+    "seed": null,
+    "lab_bundle": "4ad6bb6233e34d9f4fb8672cfe136d1c7dc0bf2503410d6ad3132ce665f35f06"
+  },
+  "openswarm": "0.1.0-dev.0 (f1448a88fad9e30713a3d1d6160fbb88f6901ff3)"
+}

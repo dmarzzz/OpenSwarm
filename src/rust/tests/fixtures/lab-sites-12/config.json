@@ -1,0 +1,9 @@
+{
+ "agents": 12,
+ "durationS": 15,
+ "params": {
+  "changeEveryS": 5
+ },
+ "seed": "fixture-sites-v1",
+ "task": "sites"
+}

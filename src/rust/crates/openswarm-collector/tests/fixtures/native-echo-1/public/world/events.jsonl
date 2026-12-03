@@ -1,0 +1,6 @@
+{"actor":"arena","data":{"agents":1,"budget":{"actions":1000000,"burst":1000,"perSecond":1000},"channels":{"maxChars":200,"messageBudget":20,"public":false,"topology":"none"},"durationS":60.0,"move":"the game is open","params":{},"seed":"7","task":"echo","teams":0,"type":"open"},"kind":"task.post","n":1,"seq":1,"t":0}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":2,"seq":1,"t":0}
+{"actor":"agent-1","data":{"pings":1,"x":2},"kind":"task.ping","n":3,"seq":2,"t":2692}
+{"actor":"agent-1","data":{"pings":2,"x":3},"kind":"task.ping","n":4,"seq":3,"t":4177}
+{"actor":"agent-1","data":{"rank":1,"units":2,"value":2.0},"kind":"score","n":5,"seq":4,"t":4533}
+{"actor":"arena","data":{"gameSeconds":4.533,"move":"the game is closed: all agents done","standings":[{"id":"agent-1","rank":1,"score":2.0}],"teams":null,"type":"close"},"kind":"task.post","n":6,"seq":4,"t":4533}

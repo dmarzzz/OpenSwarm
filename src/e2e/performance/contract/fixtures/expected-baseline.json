@@ -1,0 +1,13 @@
+{
+  "actions": 30000,
+  "broadcasts": 600,
+  "decisions": 3000,
+  "deliveries": 60000,
+  "deliveries_per_agent": 600,
+  "direct_messages": 600,
+  "episodes": 300,
+  "messages": 1200,
+  "nominal_requests": 40200,
+  "views": 3000,
+  "waits": 3000
+}

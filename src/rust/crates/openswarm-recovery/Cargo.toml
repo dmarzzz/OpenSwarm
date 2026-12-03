@@ -1,0 +1,25 @@
+[package]
+name = "openswarm-recovery"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Bounded committed-prefix replay and private single-host replica checkpoints."
+
+[dependencies]
+openswarm-proto.workspace = true
+openswarm-engine.workspace = true
+openswarm-record.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hex.workspace = true
+thiserror.workspace = true
+rustix = { version = "1", default-features = false, features = ["fs", "process", "std"] }
+
+[dev-dependencies]
+openswarm-world-transport.workspace = true
+
+[lints]
+workspace = true

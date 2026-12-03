@@ -1,0 +1,31 @@
+name = "perf-echo10-smoke"
+[world]
+name = "echo"
+seed = 1
+duration_s = 600
+budget = { actions = 300, perSecond = 1000, burst = 1000 }
+channels = { topology = "all", public = true, messageBudget = 12, maxChars = 128, inbox = 1024 }
+[agents]
+count = 10
+client = "command"
+model = "gpt-6-luna"
+episodes = 3
+episode_timeout_s = 600
+command_row = "swarm"
+command = ["/usr/local/bin/swarm", "benchmark", "{agent}", "10", "{episode}", "{model}"]
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 576
+start_parallel = 8
+[gateway]
+mode = "openai"
+upstream = "https://api.openai.com"
+models = ["gpt-6-luna"]
+rpm = 3600
+tpm = 1000000
+max_output_tokens = 128
+record_bodies = true
+[limits]
+edge_rps = 3000
+edge_burst = 3000

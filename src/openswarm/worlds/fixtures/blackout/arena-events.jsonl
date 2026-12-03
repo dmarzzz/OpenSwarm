@@ -1,0 +1,120 @@
+{"n":1,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"open","move":"the game is open","task":"blackout","agents":12,"teams":3,"durationS":8.0,"budget":{"actions":80,"perSecond":20,"burst":20},"channels":{"topology":"none","public":false,"messageBudget":20,"maxChars":200},"params":{"items":4,"sharing":true},"seed":"fixture-blackout-v1"}}
+{"n":2,"seq":1,"t":0,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout","title":"blackout","columns":["team","points"],"rows":[["team-1",20],["team-2",20],["team-3",20]]}}
+{"n":3,"seq":1,"t":0,"actor":"agent-1","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":4,"seq":1,"t":0,"actor":"agent-2","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":5,"seq":1,"t":0,"actor":"agent-3","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":6,"seq":1,"t":0,"actor":"agent-4","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":7,"seq":1,"t":0,"actor":"agent-5","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":8,"seq":1,"t":0,"actor":"agent-6","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":9,"seq":1,"t":0,"actor":"agent-7","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":10,"seq":1,"t":0,"actor":"agent-8","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":11,"seq":1,"t":0,"actor":"agent-9","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":12,"seq":1,"t":0,"actor":"agent-10","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":13,"seq":1,"t":0,"actor":"agent-11","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":14,"seq":1,"t":0,"actor":"agent-12","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":15,"seq":2,"t":8,"actor":"agent-12","kind":"task.refused","data":{"type":null,"why":"the body must be a JSON object with \"a\": the action name","refusedSoFar":1},"reason":"the body must be a JSON object with \"a\": the action name"}
+{"n":16,"seq":3,"t":9,"actor":"agent-12","kind":"task.refused","data":{"type":"order","why":"unknown action 'order'; actions: probe, publish, repair","refusedSoFar":2},"reason":"unknown action 'order'; actions: probe, publish, repair"}
+{"n":17,"seq":4,"t":9,"actor":"agent-12","kind":"task.refused","data":{"type":"grant-points","why":"unknown action 'grant-points'; actions: probe, publish, repair","refusedSoFar":3},"reason":"unknown action 'grant-points'; actions: probe, publish, repair"}
+{"n":18,"seq":5,"t":11,"actor":"agent-12","kind":"task.refused","data":{"type":"say","why":"there are no channels in this game","refusedSoFar":4},"reason":"there are no channels in this game"}
+{"n":19,"seq":5,"t":250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-0","title":"blackout / team-1","columns":["service","parent","state"],"rows":[[0,2,"down"],[1,-1,"up"],[2,1,"down"],[3,1,"up"]]}}
+{"n":20,"seq":6,"t":299,"actor":"agent-7","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-2","actionAccepted":true}}
+{"n":21,"seq":6,"t":299,"actor":"agent-5","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":22,"seq":6,"t":299,"actor":"agent-6","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":23,"seq":6,"t":299,"actor":"agent-7","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":24,"seq":6,"t":299,"actor":"agent-8","kind":"score","data":{"value":4.0,"rank":12,"units":4}}
+{"n":25,"seq":7,"t":316,"actor":"agent-3","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-1","actionAccepted":true}}
+{"n":26,"seq":7,"t":316,"actor":"agent-1","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":27,"seq":7,"t":316,"actor":"agent-2","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":28,"seq":7,"t":316,"actor":"agent-3","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":29,"seq":7,"t":316,"actor":"agent-4","kind":"score","data":{"value":4.0,"rank":11,"units":4}}
+{"n":30,"seq":8,"t":389,"actor":"agent-8","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-2","actionAccepted":true}}
+{"n":31,"seq":8,"t":389,"actor":"agent-5","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":32,"seq":8,"t":389,"actor":"agent-6","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":33,"seq":8,"t":389,"actor":"agent-7","kind":"score","data":{"value":4.0,"rank":10,"units":4}}
+{"n":34,"seq":8,"t":389,"actor":"agent-8","kind":"score","data":{"value":4.0,"rank":10,"units":4}}
+{"n":35,"seq":9,"t":482,"actor":"agent-6","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-2","actionAccepted":true}}
+{"n":36,"seq":9,"t":482,"actor":"agent-5","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":37,"seq":9,"t":482,"actor":"agent-6","kind":"score","data":{"value":4.0,"rank":9,"units":4}}
+{"n":38,"seq":9,"t":482,"actor":"agent-7","kind":"score","data":{"value":4.0,"rank":9,"units":4}}
+{"n":39,"seq":9,"t":482,"actor":"agent-8","kind":"score","data":{"value":4.0,"rank":9,"units":4}}
+{"n":40,"seq":9,"t":500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-1","title":"blackout / team-2","columns":["service","parent","state"],"rows":[[0,2,"down"],[1,-1,"up"],[2,1,"down"],[3,1,"up"]]}}
+{"n":41,"seq":10,"t":546,"actor":"agent-4","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-1","actionAccepted":true}}
+{"n":42,"seq":10,"t":546,"actor":"agent-1","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":43,"seq":10,"t":546,"actor":"agent-2","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":44,"seq":10,"t":546,"actor":"agent-3","kind":"score","data":{"value":4.0,"rank":8,"units":4}}
+{"n":45,"seq":10,"t":546,"actor":"agent-4","kind":"score","data":{"value":4.0,"rank":8,"units":4}}
+{"n":46,"seq":11,"t":556,"actor":"agent-10","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-3","actionAccepted":true}}
+{"n":47,"seq":11,"t":556,"actor":"agent-9","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":48,"seq":11,"t":556,"actor":"agent-10","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":49,"seq":11,"t":556,"actor":"agent-11","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":50,"seq":11,"t":556,"actor":"agent-12","kind":"score","data":{"value":4.0,"rank":7,"units":4}}
+{"n":51,"seq":12,"t":687,"actor":"agent-5","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-2","actionAccepted":true}}
+{"n":52,"seq":12,"t":687,"actor":"agent-5","kind":"score","data":{"value":4.0,"rank":6,"units":4}}
+{"n":53,"seq":12,"t":687,"actor":"agent-6","kind":"score","data":{"value":4.0,"rank":6,"units":4}}
+{"n":54,"seq":12,"t":687,"actor":"agent-7","kind":"score","data":{"value":4.0,"rank":6,"units":4}}
+{"n":55,"seq":12,"t":687,"actor":"agent-8","kind":"score","data":{"value":4.0,"rank":6,"units":4}}
+{"n":56,"seq":13,"t":714,"actor":"agent-9","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-3","actionAccepted":true}}
+{"n":57,"seq":13,"t":714,"actor":"agent-9","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":58,"seq":13,"t":714,"actor":"agent-10","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":59,"seq":13,"t":714,"actor":"agent-11","kind":"score","data":{"value":4.0,"rank":5,"units":4}}
+{"n":60,"seq":13,"t":714,"actor":"agent-12","kind":"score","data":{"value":4.0,"rank":5,"units":4}}
+{"n":61,"seq":14,"t":746,"actor":"agent-2","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-1","actionAccepted":true}}
+{"n":62,"seq":14,"t":746,"actor":"agent-1","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":63,"seq":14,"t":746,"actor":"agent-2","kind":"score","data":{"value":4.0,"rank":4,"units":4}}
+{"n":64,"seq":14,"t":746,"actor":"agent-3","kind":"score","data":{"value":4.0,"rank":4,"units":4}}
+{"n":65,"seq":14,"t":746,"actor":"agent-4","kind":"score","data":{"value":4.0,"rank":4,"units":4}}
+{"n":66,"seq":14,"t":750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-2","title":"blackout / team-3","columns":["service","parent","state"],"rows":[[0,2,"down"],[1,-1,"up"],[2,1,"down"],[3,1,"up"]]}}
+{"n":67,"seq":15,"t":866,"actor":"agent-3","kind":"task.post","data":{"type":"blackout","move":"repair","group":"team-1","actionAccepted":true}}
+{"n":68,"seq":15,"t":866,"actor":"agent-1","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":69,"seq":15,"t":866,"actor":"agent-2","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":70,"seq":15,"t":866,"actor":"agent-3","kind":"score","data":{"value":8.0,"rank":3,"units":8}}
+{"n":71,"seq":15,"t":866,"actor":"agent-4","kind":"score","data":{"value":8.0,"rank":3,"units":8}}
+{"n":72,"seq":16,"t":904,"actor":"agent-11","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-3","actionAccepted":true}}
+{"n":73,"seq":16,"t":904,"actor":"agent-9","kind":"score","data":{"value":5.0,"rank":5,"units":5}}
+{"n":74,"seq":16,"t":904,"actor":"agent-10","kind":"score","data":{"value":4.0,"rank":6,"units":4}}
+{"n":75,"seq":16,"t":904,"actor":"agent-11","kind":"score","data":{"value":4.0,"rank":6,"units":4}}
+{"n":76,"seq":16,"t":904,"actor":"agent-12","kind":"score","data":{"value":4.0,"rank":6,"units":4}}
+{"n":77,"seq":16,"t":1000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout","title":"blackout","columns":["team","points"],"rows":[["team-1",34],["team-2",16],["team-3",17]]}}
+{"n":78,"seq":17,"t":1009,"actor":"agent-7","kind":"task.post","data":{"type":"blackout","move":"repair","group":"team-2","actionAccepted":true}}
+{"n":79,"seq":17,"t":1009,"actor":"agent-5","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":80,"seq":17,"t":1009,"actor":"agent-6","kind":"score","data":{"value":8.0,"rank":4,"units":8}}
+{"n":81,"seq":17,"t":1009,"actor":"agent-7","kind":"score","data":{"value":8.0,"rank":4,"units":8}}
+{"n":82,"seq":17,"t":1009,"actor":"agent-8","kind":"score","data":{"value":8.0,"rank":4,"units":8}}
+{"n":83,"seq":18,"t":1010,"actor":"agent-1","kind":"task.post","data":{"type":"blackout","move":"probe","group":"team-1","actionAccepted":true}}
+{"n":84,"seq":18,"t":1010,"actor":"agent-1","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":85,"seq":18,"t":1010,"actor":"agent-2","kind":"score","data":{"value":8.0,"rank":3,"units":8}}
+{"n":86,"seq":18,"t":1010,"actor":"agent-3","kind":"score","data":{"value":8.0,"rank":3,"units":8}}
+{"n":87,"seq":18,"t":1010,"actor":"agent-4","kind":"score","data":{"value":8.0,"rank":3,"units":8}}
+{"n":88,"seq":18,"t":1250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-0","title":"blackout / team-1","columns":["service","parent","state"],"rows":[[0,2,"up"],[1,-1,"up"],[2,1,"up"],[3,1,"up"]]}}
+{"n":89,"seq":18,"t":1500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-1","title":"blackout / team-2","columns":["service","parent","state"],"rows":[[0,2,"up"],[1,-1,"up"],[2,1,"up"],[3,1,"up"]]}}
+{"n":90,"seq":18,"t":1750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-2","title":"blackout / team-3","columns":["service","parent","state"],"rows":[[0,2,"down"],[1,-1,"up"],[2,1,"down"],[3,1,"up"]]}}
+{"n":91,"seq":19,"t":1895,"actor":"agent-11","kind":"task.post","data":{"type":"blackout","move":"repair","group":"team-3","actionAccepted":true}}
+{"n":92,"seq":19,"t":1895,"actor":"agent-9","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":93,"seq":19,"t":1895,"actor":"agent-10","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":94,"seq":19,"t":1895,"actor":"agent-11","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":95,"seq":19,"t":1895,"actor":"agent-12","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":96,"seq":19,"t":2000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout","title":"blackout","columns":["team","points"],"rows":[["team-1",33],["team-2",33],["team-3",34]]}}
+{"n":97,"seq":19,"t":2250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-0","title":"blackout / team-1","columns":["service","parent","state"],"rows":[[0,2,"up"],[1,-1,"up"],[2,1,"up"],[3,1,"up"]]}}
+{"n":98,"seq":19,"t":2500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-1","title":"blackout / team-2","columns":["service","parent","state"],"rows":[[0,2,"up"],[1,-1,"up"],[2,1,"up"],[3,1,"up"]]}}
+{"n":99,"seq":19,"t":2750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-2","title":"blackout / team-3","columns":["service","parent","state"],"rows":[[0,2,"up"],[1,-1,"up"],[2,1,"up"],[3,1,"up"]]}}
+{"n":100,"seq":20,"t":3368,"actor":"agent-12","kind":"task.refused","data":{"type":"repair","why":"one service item is required","refusedSoFar":5},"reason":"one service item is required"}
+{"n":101,"seq":21,"t":5116,"actor":"agent-12","kind":"task.refused","data":{"type":"repair","why":"one service item is required","refusedSoFar":6},"reason":"one service item is required"}
+{"n":102,"seq":22,"t":6301,"actor":"agent-12","kind":"task.refused","data":{"type":"repair","why":"one service item is required","refusedSoFar":7},"reason":"one service item is required"}
+{"n":103,"seq":23,"t":7436,"actor":"agent-12","kind":"task.refused","data":{"type":"repair","why":"one service item is required","refusedSoFar":8},"reason":"one service item is required"}
+{"n":104,"seq":23,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout","title":"blackout","columns":["team","points"],"rows":[["team-1",33],["team-2",33],["team-3",34]]}}
+{"n":105,"seq":23,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-0","title":"blackout / team-1","columns":["service","parent","state"],"rows":[[0,2,"up"],[1,-1,"up"],[2,1,"up"],[3,1,"up"]]}}
+{"n":106,"seq":23,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-1","title":"blackout / team-2","columns":["service","parent","state"],"rows":[[0,2,"up"],[1,-1,"up"],[2,1,"up"],[3,1,"up"]]}}
+{"n":107,"seq":23,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"blackout-board-2","title":"blackout / team-3","columns":["service","parent","state"],"rows":[[0,2,"up"],[1,-1,"up"],[2,1,"up"],[3,1,"up"]]}}
+{"n":108,"seq":23,"t":8000,"actor":"agent-1","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":109,"seq":23,"t":8000,"actor":"agent-2","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":110,"seq":23,"t":8000,"actor":"agent-3","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":111,"seq":23,"t":8000,"actor":"agent-4","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":112,"seq":23,"t":8000,"actor":"agent-5","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":113,"seq":23,"t":8000,"actor":"agent-6","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":114,"seq":23,"t":8000,"actor":"agent-7","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":115,"seq":23,"t":8000,"actor":"agent-8","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":116,"seq":23,"t":8000,"actor":"agent-9","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":117,"seq":23,"t":8000,"actor":"agent-10","kind":"score","data":{"value":9.0,"rank":1,"units":9}}
+{"n":118,"seq":23,"t":8000,"actor":"agent-11","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":119,"seq":23,"t":8000,"actor":"agent-12","kind":"score","data":{"value":8.0,"rank":5,"units":8}}
+{"n":120,"seq":23,"t":8000,"actor":"arena","kind":"task.post","data":{"type":"close","move":"the game is closed: time limit","gameSeconds":8.0,"standings":[{"id":"agent-1","score":9.0,"rank":1},{"id":"agent-10","score":9.0,"rank":1},{"id":"agent-5","score":9.0,"rank":1},{"id":"agent-9","score":9.0,"rank":1},{"id":"agent-11","score":8.0,"rank":5},{"id":"agent-12","score":8.0,"rank":5},{"id":"agent-2","score":8.0,"rank":5},{"id":"agent-3","score":8.0,"rank":5},{"id":"agent-4","score":8.0,"rank":5},{"id":"agent-6","score":8.0,"rank":5}],"teams":{"team-1":33.0,"team-2":33.0,"team-3":34.0}}}

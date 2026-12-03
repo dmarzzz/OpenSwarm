@@ -1,0 +1,30 @@
+# recall-memory / summary: the lab arm "summary" of recall-memory-10.
+# Source: lab experiment recall-memory-10, arm summary, run r3; world config copied from that run's arena-config.json.
+# Lab arena task tasks/games/recall-memory--none.json (built-in world)
+# Lab commit (run provenance harnessSha): unknown
+# Lab result: recall 100, recall of facts another agent saw 100, questions answered 100 (verdict pass)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "recall-memory-summary"
+
+[world]
+name = "recall"
+seed = "recall-memory"
+duration_s = 300
+standings_every_s = 10
+params = {answerS = 60, boardShow = 12, facts = 40, inboxShow = 12, memory = "summary", minAgeS = 10, queryEveryS = 25, queryFromS = 45, revealS = 150, seeForS = 40, summaryEveryS = 30, summaryMax = 30}
+budget = {actions = 80, burst = 4, perSecond = 1}
+
+[agents]
+count = 10
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

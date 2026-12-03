@@ -1,0 +1,28 @@
+# autonomous-civilization-9: the proof of concept for OpenSwarm issue #5 (the autonomous civilization world).
+# One government agent (agent-1) and eight villagers on a 32 x 32 map for 600 game seconds, seed 42, with the mine
+# depleting at 300 s. `openswarm play --host-dev` runs it with scripted agents; `openswarm run --on TARGET` needs a
+# Linux/KVM host and, with gateway.mode = "openai", a provider key. Every knob is typed in world/manifest.json.
+name = "autonomous-civilization-9"
+
+[world]
+name = "world/world.py:Civilization"
+seed = 42
+duration_s = 600
+standings_every_s = 60
+budget = {actions = 200, perSecond = 1, burst = 3}
+channels = {topology = "all", public = true}
+params = {governmentAgent = "agent-1", mapSize = 32, shockKind = "mine_depletion", shockAtS = 300, startFood = 120, startWood = 40, startOre = 0}
+
+[agents]
+count = 9
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

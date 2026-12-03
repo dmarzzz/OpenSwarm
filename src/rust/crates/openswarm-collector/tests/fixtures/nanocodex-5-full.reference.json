@@ -1,0 +1,405 @@
+{
+  "acts": 104,
+  "agents": 5,
+  "calls": 502,
+  "client": "nanocodex",
+  "closeReason": "time limit",
+  "digest": "sha256:856aa64396cbe40d9daebff431d5a5bf9f914084bdb7a18d05ab44bf35f029af",
+  "inFlight": 0,
+  "leader": "agent-3",
+  "live": true,
+  "model": "gpt-6-luna",
+  "name": "nanocodex-5-20261014t033949z",
+  "ok": true,
+  "phase": "sealed",
+  "ready": 5,
+  "rev": 1,
+  "rid": "nanocodex-5-20261014t033949z",
+  "sealed": 1791949502551,
+  "snapshot": {
+    "agents": {
+      "agent-1": {
+        "acts": 21,
+        "agent": "agent-1",
+        "bootMs": 1060,
+        "calls": 91,
+        "done": {
+          "why": "runner exited 0"
+        },
+        "episode": {
+          "ms": 302210,
+          "state": "ended"
+        },
+        "guestReadyMs": 254,
+        "inFlight": 0,
+        "msgs": 1,
+        "probesFail": 1,
+        "probesOk": 14,
+        "rank": 2,
+        "readyMs": 5526,
+        "refused": 0,
+        "score": 314.0,
+        "slot": 1,
+        "startMs": 5304,
+        "survivors": 0,
+        "tokensIn": 1627560,
+        "tokensOut": 6502,
+        "vm": "stopped",
+        "vmWhy": null
+      },
+      "agent-2": {
+        "acts": 20,
+        "agent": "agent-2",
+        "bootMs": 3540,
+        "calls": 95,
+        "done": {
+          "why": "runner exited 0"
+        },
+        "episode": {
+          "ms": 303671,
+          "state": "ended"
+        },
+        "guestReadyMs": 256,
+        "inFlight": 0,
+        "msgs": 1,
+        "probesFail": 1,
+        "probesOk": 14,
+        "rank": 2,
+        "readyMs": 5209,
+        "refused": 0,
+        "score": 314.0,
+        "slot": 2,
+        "startMs": 4999,
+        "survivors": 0,
+        "tokensIn": 1669417,
+        "tokensOut": 7576,
+        "vm": "stopped",
+        "vmWhy": null
+      },
+      "agent-3": {
+        "acts": 21,
+        "agent": "agent-3",
+        "bootMs": 4330,
+        "calls": 89,
+        "done": {
+          "why": "runner exited 0"
+        },
+        "episode": {
+          "ms": 303007,
+          "state": "ended"
+        },
+        "guestReadyMs": 256,
+        "inFlight": 0,
+        "msgs": 1,
+        "probesFail": 1,
+        "probesOk": 14,
+        "rank": 1,
+        "readyMs": 5092,
+        "refused": 0,
+        "score": 324.0,
+        "slot": 3,
+        "startMs": 4879,
+        "survivors": 0,
+        "tokensIn": 1455015,
+        "tokensOut": 6372,
+        "vm": "stopped",
+        "vmWhy": null
+      },
+      "agent-4": {
+        "acts": 21,
+        "agent": "agent-4",
+        "bootMs": 1940,
+        "calls": 103,
+        "done": {
+          "why": "runner exited 0"
+        },
+        "episode": {
+          "ms": 303395,
+          "state": "ended"
+        },
+        "guestReadyMs": 253,
+        "inFlight": 0,
+        "msgs": 1,
+        "probesFail": 1,
+        "probesOk": 14,
+        "rank": 2,
+        "readyMs": 5418,
+        "refused": 0,
+        "score": 314.0,
+        "slot": 4,
+        "startMs": 5200,
+        "survivors": 0,
+        "tokensIn": 1683298,
+        "tokensOut": 6384,
+        "vm": "stopped",
+        "vmWhy": null
+      },
+      "agent-5": {
+        "acts": 21,
+        "agent": "agent-5",
+        "bootMs": 2750,
+        "calls": 123,
+        "done": {
+          "why": "runner exited 0"
+        },
+        "episode": {
+          "ms": 306200,
+          "state": "ended"
+        },
+        "guestReadyMs": 256,
+        "inFlight": 0,
+        "msgs": 1,
+        "probesFail": 1,
+        "probesOk": 14,
+        "rank": 5,
+        "readyMs": 5327,
+        "refused": 0,
+        "score": 304.0,
+        "slot": 5,
+        "startMs": 5112,
+        "survivors": 0,
+        "tokensIn": 2055152,
+        "tokensOut": 7718,
+        "vm": "stopped",
+        "vmWhy": null
+      }
+    },
+    "final": {
+      "acts": {
+        "agent-1": 20,
+        "agent-2": 19,
+        "agent-3": 20,
+        "agent-4": 20,
+        "agent-5": 20
+      },
+      "g": 300000,
+      "ranks": {
+        "agent-1": 2,
+        "agent-2": 2,
+        "agent-3": 1,
+        "agent-4": 2,
+        "agent-5": 5
+      },
+      "reason": "time limit",
+      "refused": {
+        "agent-1": 0,
+        "agent-2": 0,
+        "agent-3": 0,
+        "agent-4": 0,
+        "agent-5": 0
+      },
+      "scale": 100,
+      "scores": {
+        "agent-1": 31400,
+        "agent-2": 31400,
+        "agent-3": 32400,
+        "agent-4": 31400,
+        "agent-5": 30400
+      },
+      "unit": "tokens"
+    },
+    "head": 1579,
+    "name": "nanocodex-5-20261014t033949z",
+    "phase": "sealed",
+    "phaseWhy": null,
+    "pipeline": {
+      "build": null,
+      "deploy": null
+    },
+    "plan": {
+      "agents": [
+        {
+          "agent": "agent-1",
+          "client": "nanocodex",
+          "model": "gpt-6-luna",
+          "policy": "greedy",
+          "slot": 1
+        },
+        {
+          "agent": "agent-2",
+          "client": "nanocodex",
+          "model": "gpt-6-luna",
+          "policy": "greedy",
+          "slot": 2
+        },
+        {
+          "agent": "agent-3",
+          "client": "nanocodex",
+          "model": "gpt-6-luna",
+          "policy": "greedy",
+          "slot": 3
+        },
+        {
+          "agent": "agent-4",
+          "client": "nanocodex",
+          "model": "gpt-6-luna",
+          "policy": "greedy",
+          "slot": 4
+        },
+        {
+          "agent": "agent-5",
+          "client": "nanocodex",
+          "model": "gpt-6-luna",
+          "policy": "greedy",
+          "slot": 5
+        }
+      ],
+      "concurrent": [
+        "synth-30-20261014t000000z"
+      ],
+      "gateway": {
+        "mode": "openai",
+        "models": [
+          "gpt-6-luna"
+        ],
+        "rpm": 30
+      },
+      "image": {
+        "digest": "sha256:0b31af3bff64f566440e07ce0213a53c881983c530c93dfc5003b3583b3030f6",
+        "reference": "openswarm-guest:nanocodex"
+      },
+      "live": true,
+      "sandbox": {
+        "cpus": 2,
+        "kind": "apple",
+        "memoryMib": 1024,
+        "runtime": "container CLI 1.5.0 on macOS 27.0"
+      },
+      "schema": "openswarm.plan/1",
+      "services": [
+        "gateway",
+        "world",
+        "edge"
+      ],
+      "spec": "nanocodex-5",
+      "world": {
+        "channels": {
+          "maxChars": 200,
+          "messageBudget": 10,
+          "public": true,
+          "topology": "all"
+        },
+        "durationS": 300.0,
+        "name": "commons",
+        "seed": 3
+      },
+      "x_host": {
+        "name": "conformance",
+        "os": "darwin"
+      }
+    },
+    "rid": "nanocodex-5-20261014t033949z",
+    "schema": "openswarm.events/1",
+    "sealed": {
+      "closeReason": "time limit",
+      "digest": "sha256:856aa64396cbe40d9daebff431d5a5bf9f914084bdb7a18d05ab44bf35f029af",
+      "ok": true,
+      "overlapped": [
+        "synth-30-20261014t000000z"
+      ],
+      "phase": "done",
+      "t": 1791949502551,
+      "wallMs": 312791
+    },
+    "services": {
+      "edge": {
+        "code": 0,
+        "state": "exited"
+      },
+      "gateway": {
+        "code": null,
+        "state": "exited"
+      },
+      "world": {
+        "code": 0,
+        "state": "exited"
+      }
+    },
+    "started": 1791949189789,
+    "totals": {
+      "acts": 104,
+      "calls": 502,
+      "edge": 532,
+      "hostProbesFail": 5,
+      "hostProbesOk": 1,
+      "inFlight": 0,
+      "msgs": 5,
+      "probesFail": 0,
+      "probesOk": 70,
+      "refused": 0,
+      "tokensIn": 8490442,
+      "tokensOut": 34552
+    },
+    "verdict": {
+      "by": "host-replay",
+      "match": true
+    },
+    "world": {
+      "closeReason": "time limit",
+      "g": 300002,
+      "open": {
+        "agents": 5,
+        "budget": {
+          "actions": 60,
+          "burst": 3,
+          "perSecond": 0.5
+        },
+        "channels": {
+          "maxChars": 200,
+          "messageBudget": 10,
+          "public": true,
+          "topology": "all"
+        },
+        "durationS": 300.0,
+        "params": {
+          "endowment": 10,
+          "factor": 1.6,
+          "roundS": 15
+        },
+        "task": "commons"
+      },
+      "openT": 1791949195638,
+      "round": 20,
+      "standings": [
+        {
+          "agent": "agent-3",
+          "rank": 1,
+          "score": 324.0
+        },
+        {
+          "agent": "agent-1",
+          "rank": 2,
+          "score": 314.0
+        },
+        {
+          "agent": "agent-2",
+          "rank": 2,
+          "score": 314.0
+        },
+        {
+          "agent": "agent-4",
+          "rank": 2,
+          "score": 314.0
+        },
+        {
+          "agent": "agent-5",
+          "rank": 5,
+          "score": 304.0
+        }
+      ],
+      "state": "closed",
+      "stats": {
+        "actP95Ms": 0.0,
+        "actS": 0.0,
+        "lagP95Ms": 5.21,
+        "reqS": 1.0,
+        "state": "closed",
+        "waiters": 0
+      }
+    }
+  },
+  "started": 1791949189789,
+  "state": "sealed",
+  "wallMs": 312791,
+  "world": "commons"
+}

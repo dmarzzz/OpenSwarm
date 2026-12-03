@@ -1,0 +1,33 @@
+{
+ "scores": {
+  "agent-1": 8250
+ },
+ "source": {
+  "attempt": "experiments/mapnet-v2-m1/runs/solo/r4/a1",
+  "dropped": "say actions (messages never reach the world)",
+  "inputsDropped": 0,
+  "inputsKept": 22,
+  "labBundle": "7a8b48948c38dec5109880c8a02116474ea6ff087f1c7064da1b00fc0663800c",
+  "sha256": {
+   "arena-config.json": "e43ea6bb8ec9a1e714c49aa121aa1157f8c0f7a4cced177ae8bb71a7f4e23762",
+   "arena-final.json": "4ee8171516d1ca14e46e5ded31adc0afda35391f971cbe297f9e4125b5db8541",
+   "arena-inputs.jsonl": "e6fd77588a0691265c44a7863fc072ccfbf4274953355b6cf2c2248e0ff7f7c1"
+  }
+ },
+ "taskFinal": {
+  "agents": 1,
+  "answered": 13,
+  "combinedPct": 82.5,
+  "crossRegionRoads": 12,
+  "inventedRoads": 0,
+  "mapPct": 100.0,
+  "redundantResubmits": 0,
+  "roadsExist": 317,
+  "roadsRight": 317,
+  "routePct": 65.0,
+  "routesValid": 13,
+  "submitActions": 8,
+  "trueRoads": 317
+ },
+ "world": "mapnet"
+}

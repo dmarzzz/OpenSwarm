@@ -1,0 +1,1052 @@
+{"n":1,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"open","move":"the game is open","task":"autonomous-civilization","agents":9,"teams":0,"durationS":600.0,"budget":{"actions":200,"perSecond":1,"burst":3},"channels":{"topology":"all","public":true,"messageBudget":20,"maxChars":200},"params":{"governmentAgent":"agent-1","mapSize":32,"tickS":1,"governmentEveryS":60,"reflectEveryS":60,"shockKind":"mine_depletion","shockAtS":300,"startFood":120,"startWood":40,"startOre":0,"skillPoints":10,"capacity":2,"saturationPenaltyPct":25,"baseYield":1,"priorityBonusPct":25,"mealEveryS":20,"mealFood":4,"energyMax":100,"workEnergy":2,"moveEnergy":1,"restEnergy":5,"lowEnergy":20,"publicReserves":true},"seed":"42"}}
+{"n":2,"seq":1,"t":0,"actor":"arena","kind":"task.frame.dropped","data":{"why":"palette must be 1 to 64 colours written #rrggbb","frameId":"map"}}
+{"n":3,"seq":1,"t":0,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority none, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",0,2,0,120,"open"],["forest",0,2,0,40,"open"],["mine",0,2,0,0,"open"],["workshop",0,2,0,0,"open"]]}}
+{"n":4,"seq":1,"t":0,"actor":"agent-1","kind":"score","data":{"value":1480.0,"rank":1,"units":1480}}
+{"n":5,"seq":1,"t":0,"actor":"agent-2","kind":"score","data":{"value":170.0,"rank":2,"units":170}}
+{"n":6,"seq":1,"t":0,"actor":"agent-3","kind":"score","data":{"value":170.0,"rank":2,"units":170}}
+{"n":7,"seq":1,"t":0,"actor":"agent-4","kind":"score","data":{"value":170.0,"rank":2,"units":170}}
+{"n":8,"seq":1,"t":0,"actor":"agent-5","kind":"score","data":{"value":170.0,"rank":2,"units":170}}
+{"n":9,"seq":1,"t":0,"actor":"agent-6","kind":"score","data":{"value":170.0,"rank":2,"units":170}}
+{"n":10,"seq":1,"t":0,"actor":"agent-7","kind":"score","data":{"value":170.0,"rank":2,"units":170}}
+{"n":11,"seq":1,"t":0,"actor":"agent-8","kind":"score","data":{"value":170.0,"rank":2,"units":170}}
+{"n":12,"seq":1,"t":0,"actor":"agent-9","kind":"score","data":{"value":170.0,"rank":2,"units":170}}
+{"n":13,"seq":2,"t":0,"actor":"arena","kind":"task.policy","data":{"priority":"ore"}}
+{"n":14,"seq":2,"t":0,"actor":"agent-1","kind":"task.post","data":{"type":"set_priority","move":"the government declares ore the national priority","resource":"ore"}}
+{"n":15,"seq":2,"t":0,"actor":"agent-2","kind":"task.decision","data":{"reason":"priority","pending":["open","priority"]}}
+{"n":16,"seq":2,"t":0,"actor":"agent-3","kind":"task.decision","data":{"reason":"priority","pending":["open","priority"]}}
+{"n":17,"seq":2,"t":0,"actor":"agent-4","kind":"task.decision","data":{"reason":"priority","pending":["open","priority"]}}
+{"n":18,"seq":2,"t":0,"actor":"agent-5","kind":"task.decision","data":{"reason":"priority","pending":["open","priority"]}}
+{"n":19,"seq":2,"t":0,"actor":"agent-6","kind":"task.decision","data":{"reason":"priority","pending":["open","priority"]}}
+{"n":20,"seq":2,"t":0,"actor":"agent-7","kind":"task.decision","data":{"reason":"priority","pending":["open","priority"]}}
+{"n":21,"seq":2,"t":0,"actor":"agent-8","kind":"task.decision","data":{"reason":"priority","pending":["open","priority"]}}
+{"n":22,"seq":2,"t":0,"actor":"agent-9","kind":"task.decision","data":{"reason":"priority","pending":["open","priority"]}}
+{"n":23,"seq":3,"t":0,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (14 cells)","to":"farm","cells":14}}
+{"n":24,"seq":4,"t":0,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (13 cells)","to":"forest","cells":13}}
+{"n":25,"seq":5,"t":0,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for mine (15 cells)","to":"mine","cells":15}}
+{"n":26,"seq":6,"t":0,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for mine (15 cells)","to":"mine","cells":15}}
+{"n":27,"seq":7,"t":0,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for mine (15 cells)","to":"mine","cells":15}}
+{"n":28,"seq":8,"t":0,"actor":"agent-7","kind":"task.post","data":{"type":"move","move":"agent-7 sets out for forest (13 cells)","to":"forest","cells":13}}
+{"n":29,"seq":9,"t":0,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for mine (15 cells)","to":"mine","cells":15}}
+{"n":30,"seq":10,"t":0,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (13 cells)","to":"forest","cells":13}}
+{"n":31,"seq":10,"t":13000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":32,"seq":10,"t":13000,"actor":"agent-7","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":33,"seq":10,"t":13000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":34,"seq":11,"t":13000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":35,"seq":12,"t":13000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (2 of 2)","site":"forest","workers":2,"capacity":2}}
+{"n":36,"seq":13,"t":13000,"actor":"arena","kind":"task.occupancy","data":{"site":"forest","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":37,"seq":13,"t":13000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":38,"seq":13,"t":13000,"actor":"agent-7","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":39,"seq":13,"t":13000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":40,"seq":13,"t":13000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the forest (3 of 2)","site":"forest","workers":3,"capacity":2}}
+{"n":41,"seq":14,"t":13100,"actor":"arena","kind":"task.occupancy","data":{"site":"forest","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":42,"seq":14,"t":13100,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for workshop (25 cells)","to":"workshop","cells":25}}
+{"n":43,"seq":14,"t":14000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":44,"seq":15,"t":14000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (1 of 2)","site":"farm","workers":1,"capacity":2}}
+{"n":45,"seq":15,"t":15000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":46,"seq":15,"t":15000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":47,"seq":15,"t":15000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":48,"seq":15,"t":15000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":49,"seq":16,"t":15000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the mine (1 of 2)","site":"mine","workers":1,"capacity":2}}
+{"n":50,"seq":17,"t":15000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the mine (2 of 2)","site":"mine","workers":2,"capacity":2}}
+{"n":51,"seq":18,"t":15000,"actor":"arena","kind":"task.occupancy","data":{"site":"mine","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":52,"seq":18,"t":15000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":53,"seq":18,"t":15000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":54,"seq":18,"t":15000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":55,"seq":18,"t":15000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the mine (3 of 2)","site":"mine","workers":3,"capacity":2}}
+{"n":56,"seq":19,"t":15000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":57,"seq":20,"t":15100,"actor":"arena","kind":"task.occupancy","data":{"site":"mine","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":58,"seq":20,"t":15100,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":59,"seq":20,"t":32000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":60,"seq":20,"t":32000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":61,"seq":21,"t":32000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":62,"seq":22,"t":32000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":63,"seq":22,"t":38000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":64,"seq":23,"t":38000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the workshop (1 of 2)","site":"workshop","workers":1,"capacity":2}}
+{"n":65,"seq":23,"t":47000,"actor":"agent-7","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":66,"seq":23,"t":47000,"actor":"agent-9","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":67,"seq":24,"t":47000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":19}}
+{"n":68,"seq":25,"t":47000,"actor":"agent-9","kind":"task.post","data":{"type":"rest","move":"agent-9 rests","energy":19}}
+{"n":69,"seq":25,"t":48000,"actor":"agent-2","kind":"task.decision","data":{"reason":"tired","pending":["tired"]}}
+{"n":70,"seq":25,"t":48000,"actor":"agent-5","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":71,"seq":25,"t":48000,"actor":"agent-6","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":72,"seq":26,"t":48000,"actor":"agent-2","kind":"task.post","data":{"type":"rest","move":"agent-2 rests","energy":18}}
+{"n":73,"seq":27,"t":48000,"actor":"agent-5","kind":"task.post","data":{"type":"rest","move":"agent-5 rests","energy":19}}
+{"n":74,"seq":28,"t":48000,"actor":"agent-6","kind":"task.post","data":{"type":"rest","move":"agent-6 rests","energy":19}}
+{"n":75,"seq":28,"t":49000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":76,"seq":28,"t":49000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":77,"seq":29,"t":49000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the mine (1 of 2)","site":"mine","workers":1,"capacity":2}}
+{"n":78,"seq":30,"t":49000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the mine (2 of 2)","site":"mine","workers":2,"capacity":2}}
+{"n":79,"seq":30,"t":60000,"actor":"agent-1","kind":"score","data":{"value":1609.0,"rank":1,"units":1609}}
+{"n":80,"seq":30,"t":60000,"actor":"agent-2","kind":"score","data":{"value":181.0,"rank":4,"units":181}}
+{"n":81,"seq":30,"t":60000,"actor":"agent-3","kind":"score","data":{"value":170.0,"rank":7,"units":170}}
+{"n":82,"seq":30,"t":60000,"actor":"agent-4","kind":"score","data":{"value":170.0,"rank":7,"units":170}}
+{"n":83,"seq":30,"t":60000,"actor":"agent-5","kind":"score","data":{"value":181.0,"rank":4,"units":181}}
+{"n":84,"seq":30,"t":60000,"actor":"agent-6","kind":"score","data":{"value":181.0,"rank":4,"units":181}}
+{"n":85,"seq":30,"t":60000,"actor":"agent-7","kind":"score","data":{"value":182.0,"rank":2,"units":182}}
+{"n":86,"seq":30,"t":60000,"actor":"agent-8","kind":"score","data":{"value":170.0,"rank":7,"units":170}}
+{"n":87,"seq":30,"t":60000,"actor":"agent-9","kind":"score","data":{"value":182.0,"rank":2,"units":182}}
+{"n":88,"seq":30,"t":60000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["interval"]}}
+{"n":89,"seq":30,"t":60000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority ore, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",0,2,0,192,"open"],["forest",0,2,0,296,"open"],["mine",2,2,0,139,"open"],["workshop",1,2,0,84,"open"]]}}
+{"n":90,"seq":30,"t":60000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":91,"seq":30,"t":60000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":92,"seq":30,"t":60000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":93,"seq":30,"t":60000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":94,"seq":30,"t":60000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":95,"seq":30,"t":60000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":96,"seq":30,"t":60000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":97,"seq":30,"t":60000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":98,"seq":30,"t":60000,"actor":"agent-3","kind":"task.decision","data":{"reason":"tired","pending":["reflect","tired"]}}
+{"n":99,"seq":31,"t":60000,"actor":"agent-3","kind":"task.post","data":{"type":"rest","move":"agent-3 rests","energy":18}}
+{"n":100,"seq":31,"t":64000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":101,"seq":31,"t":64000,"actor":"agent-9","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":102,"seq":32,"t":64000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":103,"seq":33,"t":64000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the forest (2 of 2)","site":"forest","workers":2,"capacity":2}}
+{"n":104,"seq":33,"t":65000,"actor":"agent-2","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":105,"seq":33,"t":65000,"actor":"agent-4","kind":"task.decision","data":{"reason":"tired","pending":["reflect","tired"]}}
+{"n":106,"seq":33,"t":65000,"actor":"agent-5","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":107,"seq":33,"t":65000,"actor":"agent-6","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":108,"seq":33,"t":65000,"actor":"agent-8","kind":"task.decision","data":{"reason":"tired","pending":["reflect","tired"]}}
+{"n":109,"seq":34,"t":65000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (1 of 2)","site":"farm","workers":1,"capacity":2}}
+{"n":110,"seq":35,"t":65000,"actor":"agent-4","kind":"task.post","data":{"type":"rest","move":"agent-4 rests","energy":19}}
+{"n":111,"seq":36,"t":65000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the mine (2 of 2)","site":"mine","workers":2,"capacity":2}}
+{"n":112,"seq":37,"t":65000,"actor":"arena","kind":"task.occupancy","data":{"site":"mine","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":113,"seq":37,"t":65000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["reflect","tired","saturated"]}}
+{"n":114,"seq":37,"t":65000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":115,"seq":37,"t":65000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":116,"seq":37,"t":65000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the mine (3 of 2)","site":"mine","workers":3,"capacity":2}}
+{"n":117,"seq":38,"t":65000,"actor":"arena","kind":"task.occupancy","data":{"site":"mine","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":118,"seq":38,"t":65000,"actor":"agent-8","kind":"task.post","data":{"type":"rest","move":"agent-8 rests","energy":19}}
+{"n":119,"seq":39,"t":67000,"actor":"arena","kind":"task.policy","data":{"priority":"food"}}
+{"n":120,"seq":39,"t":67000,"actor":"agent-1","kind":"task.post","data":{"type":"set_priority","move":"the government declares food the national priority","resource":"food"}}
+{"n":121,"seq":39,"t":67000,"actor":"agent-2","kind":"task.decision","data":{"reason":"priority","pending":["priority"]}}
+{"n":122,"seq":39,"t":67000,"actor":"agent-3","kind":"task.decision","data":{"reason":"priority","pending":["priority"]}}
+{"n":123,"seq":39,"t":67000,"actor":"agent-4","kind":"task.decision","data":{"reason":"priority","pending":["priority"]}}
+{"n":124,"seq":39,"t":67000,"actor":"agent-5","kind":"task.decision","data":{"reason":"priority","pending":["saturated","priority"]}}
+{"n":125,"seq":39,"t":67000,"actor":"agent-6","kind":"task.decision","data":{"reason":"priority","pending":["saturated","priority"]}}
+{"n":126,"seq":39,"t":67000,"actor":"agent-7","kind":"task.decision","data":{"reason":"priority","pending":["priority"]}}
+{"n":127,"seq":39,"t":67000,"actor":"agent-8","kind":"task.decision","data":{"reason":"priority","pending":["priority"]}}
+{"n":128,"seq":39,"t":67000,"actor":"agent-9","kind":"task.decision","data":{"reason":"priority","pending":["priority"]}}
+{"n":129,"seq":39,"t":77000,"actor":"agent-3","kind":"task.decision","data":{"reason":"rested","pending":["priority","rested"]}}
+{"n":130,"seq":40,"t":77000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (32 cells)","to":"farm","cells":32}}
+{"n":131,"seq":40,"t":82000,"actor":"agent-4","kind":"task.decision","data":{"reason":"rested","pending":["priority","rested"]}}
+{"n":132,"seq":40,"t":82000,"actor":"agent-8","kind":"task.decision","data":{"reason":"rested","pending":["priority","rested"]}}
+{"n":133,"seq":41,"t":82000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":134,"seq":42,"t":82000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":135,"seq":42,"t":99000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":136,"seq":42,"t":99000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":137,"seq":43,"t":99000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":138,"seq":44,"t":99000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":139,"seq":44,"t":99000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["priority","saturated"]}}
+{"n":140,"seq":44,"t":99000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":141,"seq":44,"t":99000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":142,"seq":44,"t":99000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":143,"seq":45,"t":99100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":144,"seq":45,"t":99100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":145,"seq":45,"t":105000,"actor":"agent-7","kind":"task.decision","data":{"reason":"tired","pending":["priority","tired"]}}
+{"n":146,"seq":45,"t":105000,"actor":"agent-9","kind":"task.decision","data":{"reason":"tired","pending":["priority","tired"]}}
+{"n":147,"seq":46,"t":105000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":18}}
+{"n":148,"seq":47,"t":105000,"actor":"agent-9","kind":"task.post","data":{"type":"rest","move":"agent-9 rests","energy":18}}
+{"n":149,"seq":47,"t":106000,"actor":"agent-5","kind":"task.decision","data":{"reason":"tired","pending":["saturated","priority","tired"]}}
+{"n":150,"seq":47,"t":106000,"actor":"agent-6","kind":"task.decision","data":{"reason":"tired","pending":["saturated","priority","tired"]}}
+{"n":151,"seq":48,"t":106000,"actor":"agent-5","kind":"task.post","data":{"type":"rest","move":"agent-5 rests","energy":18}}
+{"n":152,"seq":49,"t":106000,"actor":"agent-6","kind":"task.post","data":{"type":"rest","move":"agent-6 rests","energy":18}}
+{"n":153,"seq":49,"t":109000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":154,"seq":50,"t":109000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":155,"seq":50,"t":109000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":156,"seq":50,"t":109000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":157,"seq":50,"t":109000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":158,"seq":50,"t":109000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":159,"seq":51,"t":109000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":160,"seq":51,"t":109000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":161,"seq":51,"t":110000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":162,"seq":52,"t":110000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":163,"seq":52,"t":120000,"actor":"agent-1","kind":"score","data":{"value":1902.0,"rank":1,"units":1902}}
+{"n":164,"seq":52,"t":120000,"actor":"agent-2","kind":"score","data":{"value":187.0,"rank":6,"units":187}}
+{"n":165,"seq":52,"t":120000,"actor":"agent-3","kind":"score","data":{"value":187.0,"rank":6,"units":187}}
+{"n":166,"seq":52,"t":120000,"actor":"agent-4","kind":"score","data":{"value":187.0,"rank":6,"units":187}}
+{"n":167,"seq":52,"t":120000,"actor":"agent-5","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":168,"seq":52,"t":120000,"actor":"agent-6","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":169,"seq":52,"t":120000,"actor":"agent-7","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":170,"seq":52,"t":120000,"actor":"agent-8","kind":"score","data":{"value":187.0,"rank":6,"units":187}}
+{"n":171,"seq":52,"t":120000,"actor":"agent-9","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":172,"seq":52,"t":120000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["interval"]}}
+{"n":173,"seq":52,"t":120000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority food, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",2,2,0,354,"open"],["forest",0,2,0,702,"open"],["mine",0,2,0,286,"open"],["workshop",0,2,0,88,"open"]]}}
+{"n":174,"seq":52,"t":120000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":175,"seq":52,"t":120000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":176,"seq":52,"t":120000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":177,"seq":52,"t":120000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":178,"seq":52,"t":120000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":179,"seq":52,"t":120000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":180,"seq":52,"t":120000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":181,"seq":52,"t":120000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":182,"seq":52,"t":120000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":183,"seq":53,"t":120000,"actor":"arena","kind":"task.policy","data":{"priority":"ore"}}
+{"n":184,"seq":53,"t":120000,"actor":"agent-1","kind":"task.post","data":{"type":"set_priority","move":"the government declares ore the national priority","resource":"ore"}}
+{"n":185,"seq":53,"t":120000,"actor":"agent-2","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":186,"seq":53,"t":120000,"actor":"agent-3","kind":"task.decision","data":{"reason":"priority","pending":["saturated","reflect","priority"]}}
+{"n":187,"seq":53,"t":120000,"actor":"agent-4","kind":"task.decision","data":{"reason":"priority","pending":["reflect","arrived","priority"]}}
+{"n":188,"seq":53,"t":120000,"actor":"agent-5","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":189,"seq":53,"t":120000,"actor":"agent-6","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":190,"seq":53,"t":120000,"actor":"agent-7","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":191,"seq":53,"t":120000,"actor":"agent-8","kind":"task.decision","data":{"reason":"priority","pending":["saturated","reflect","priority"]}}
+{"n":192,"seq":53,"t":120000,"actor":"agent-9","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":193,"seq":54,"t":120000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for mine (28 cells)","to":"mine","cells":28}}
+{"n":194,"seq":54,"t":121000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","priority","arrived"]}}
+{"n":195,"seq":55,"t":121000,"actor":"agent-2","kind":"task.post","data":{"type":"rest","move":"agent-2 rests","energy":10}}
+{"n":196,"seq":55,"t":122000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["reflect","priority","rested"]}}
+{"n":197,"seq":55,"t":122000,"actor":"agent-9","kind":"task.decision","data":{"reason":"rested","pending":["reflect","priority","rested"]}}
+{"n":198,"seq":56,"t":122000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":199,"seq":57,"t":122000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the forest (2 of 2)","site":"forest","workers":2,"capacity":2}}
+{"n":200,"seq":57,"t":123000,"actor":"agent-5","kind":"task.decision","data":{"reason":"rested","pending":["reflect","priority","rested"]}}
+{"n":201,"seq":57,"t":123000,"actor":"agent-6","kind":"task.decision","data":{"reason":"rested","pending":["reflect","priority","rested"]}}
+{"n":202,"seq":58,"t":123000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the mine (1 of 2)","site":"mine","workers":1,"capacity":2}}
+{"n":203,"seq":59,"t":123000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the mine (2 of 2)","site":"mine","workers":2,"capacity":2}}
+{"n":204,"seq":59,"t":131000,"actor":"agent-8","kind":"task.decision","data":{"reason":"tired","pending":["saturated","reflect","priority","tired"]}}
+{"n":205,"seq":60,"t":131000,"actor":"agent-8","kind":"task.post","data":{"type":"rest","move":"agent-8 rests","energy":19}}
+{"n":206,"seq":60,"t":134000,"actor":"agent-3","kind":"task.decision","data":{"reason":"tired","pending":["saturated","reflect","priority","tired"]}}
+{"n":207,"seq":61,"t":134000,"actor":"agent-3","kind":"task.post","data":{"type":"rest","move":"agent-3 rests","energy":18}}
+{"n":208,"seq":61,"t":139000,"actor":"agent-2","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":209,"seq":62,"t":139000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (1 of 2)","site":"farm","workers":1,"capacity":2}}
+{"n":210,"seq":62,"t":148000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":211,"seq":62,"t":148000,"actor":"agent-8","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":212,"seq":63,"t":148000,"actor":"arena","kind":"task.occupancy","data":{"site":"mine","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":213,"seq":63,"t":148000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":214,"seq":63,"t":148000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":215,"seq":63,"t":148000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":216,"seq":63,"t":148000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the mine (3 of 2)","site":"mine","workers":3,"capacity":2}}
+{"n":217,"seq":64,"t":148000,"actor":"arena","kind":"task.occupancy","data":{"site":"mine","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":218,"seq":64,"t":148000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for workshop (17 cells)","to":"workshop","cells":17}}
+{"n":219,"seq":65,"t":148000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":220,"seq":65,"t":151000,"actor":"agent-3","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":221,"seq":65,"t":151000,"actor":"agent-4","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":222,"seq":66,"t":151000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":223,"seq":67,"t":151000,"actor":"agent-4","kind":"task.post","data":{"type":"rest","move":"agent-4 rests","energy":18}}
+{"n":224,"seq":67,"t":162000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":225,"seq":68,"t":162000,"actor":"arena","kind":"task.occupancy","data":{"site":"forest","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":226,"seq":68,"t":162000,"actor":"agent-7","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":227,"seq":68,"t":162000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":228,"seq":68,"t":162000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":229,"seq":68,"t":162000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the forest (3 of 2)","site":"forest","workers":3,"capacity":2}}
+{"n":230,"seq":69,"t":162000,"actor":"arena","kind":"task.occupancy","data":{"site":"forest","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":231,"seq":69,"t":162000,"actor":"agent-7","kind":"task.post","data":{"type":"move","move":"agent-7 sets out for mine (28 cells)","to":"mine","cells":28}}
+{"n":232,"seq":69,"t":163000,"actor":"agent-9","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":233,"seq":70,"t":163000,"actor":"agent-9","kind":"task.post","data":{"type":"rest","move":"agent-9 rests","energy":18}}
+{"n":234,"seq":70,"t":164000,"actor":"agent-6","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":235,"seq":71,"t":164000,"actor":"agent-6","kind":"task.post","data":{"type":"rest","move":"agent-6 rests","energy":18}}
+{"n":236,"seq":71,"t":165000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":237,"seq":71,"t":165000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":238,"seq":72,"t":165000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":239,"seq":73,"t":165000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the mine (1 of 2)","site":"mine","workers":1,"capacity":2}}
+{"n":240,"seq":73,"t":168000,"actor":"agent-4","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":241,"seq":74,"t":168000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the mine (2 of 2)","site":"mine","workers":2,"capacity":2}}
+{"n":242,"seq":74,"t":180000,"actor":"agent-1","kind":"score","data":{"value":2072.0,"rank":1,"units":2072}}
+{"n":243,"seq":74,"t":180000,"actor":"agent-2","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":244,"seq":74,"t":180000,"actor":"agent-3","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":245,"seq":74,"t":180000,"actor":"agent-4","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":246,"seq":74,"t":180000,"actor":"agent-8","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":247,"seq":74,"t":180000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["interval"]}}
+{"n":248,"seq":74,"t":180000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority ore, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",1,2,0,472,"open"],["forest",1,2,0,1174,"open"],["mine",2,2,0,449,"open"],["workshop",0,2,0,88,"open"]]}}
+{"n":249,"seq":74,"t":180000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":250,"seq":74,"t":180000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":251,"seq":74,"t":180000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":252,"seq":74,"t":180000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":253,"seq":74,"t":180000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":254,"seq":74,"t":180000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":255,"seq":74,"t":180000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":256,"seq":74,"t":180000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":257,"seq":74,"t":180000,"actor":"agent-2","kind":"task.decision","data":{"reason":"tired","pending":["reflect","tired"]}}
+{"n":258,"seq":74,"t":180000,"actor":"agent-9","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":259,"seq":75,"t":180000,"actor":"arena","kind":"task.policy","data":{"priority":"food"}}
+{"n":260,"seq":75,"t":180000,"actor":"agent-1","kind":"task.post","data":{"type":"set_priority","move":"the government declares food the national priority","resource":"food"}}
+{"n":261,"seq":75,"t":180000,"actor":"agent-2","kind":"task.decision","data":{"reason":"priority","pending":["reflect","tired","priority"]}}
+{"n":262,"seq":75,"t":180000,"actor":"agent-3","kind":"task.decision","data":{"reason":"priority","pending":["saturated","reflect","priority"]}}
+{"n":263,"seq":75,"t":180000,"actor":"agent-4","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":264,"seq":75,"t":180000,"actor":"agent-5","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":265,"seq":75,"t":180000,"actor":"agent-6","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":266,"seq":75,"t":180000,"actor":"agent-7","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":267,"seq":75,"t":180000,"actor":"agent-8","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":268,"seq":75,"t":180000,"actor":"agent-9","kind":"task.decision","data":{"reason":"priority","pending":["reflect","rested","priority"]}}
+{"n":269,"seq":76,"t":180000,"actor":"agent-2","kind":"task.post","data":{"type":"rest","move":"agent-2 rests","energy":18}}
+{"n":270,"seq":77,"t":180000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":271,"seq":77,"t":181000,"actor":"agent-6","kind":"task.decision","data":{"reason":"rested","pending":["reflect","priority","rested"]}}
+{"n":272,"seq":78,"t":181000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":273,"seq":78,"t":182000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","priority","arrived"]}}
+{"n":274,"seq":79,"t":182000,"actor":"agent-5","kind":"task.post","data":{"type":"rest","move":"agent-5 rests","energy":16}}
+{"n":275,"seq":79,"t":183000,"actor":"agent-7","kind":"task.decision","data":{"reason":"exhausted","pending":["reflect","priority","exhausted"]}}
+{"n":276,"seq":80,"t":183000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":0}}
+{"n":277,"seq":80,"t":191000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":278,"seq":81,"t":191000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (1 of 2)","site":"farm","workers":1,"capacity":2}}
+{"n":279,"seq":81,"t":197000,"actor":"agent-2","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":280,"seq":81,"t":197000,"actor":"agent-3","kind":"task.decision","data":{"reason":"tired","pending":["saturated","reflect","priority","tired"]}}
+{"n":281,"seq":81,"t":197000,"actor":"agent-8","kind":"task.decision","data":{"reason":"tired","pending":["reflect","priority","tired"]}}
+{"n":282,"seq":82,"t":197000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":283,"seq":83,"t":197000,"actor":"agent-3","kind":"task.post","data":{"type":"rest","move":"agent-3 rests","energy":19}}
+{"n":284,"seq":84,"t":197000,"actor":"agent-8","kind":"task.post","data":{"type":"rest","move":"agent-8 rests","energy":19}}
+{"n":285,"seq":84,"t":198000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":286,"seq":85,"t":198000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":287,"seq":85,"t":198000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":288,"seq":85,"t":198000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":289,"seq":85,"t":198000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":290,"seq":85,"t":198000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":291,"seq":86,"t":198000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":292,"seq":86,"t":198000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":293,"seq":86,"t":199000,"actor":"agent-5","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":294,"seq":87,"t":199000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":295,"seq":87,"t":203000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":296,"seq":88,"t":203000,"actor":"agent-7","kind":"task.post","data":{"type":"move","move":"agent-7 sets out for forest (20 cells)","to":"forest","cells":20}}
+{"n":297,"seq":88,"t":209000,"actor":"agent-4","kind":"task.decision","data":{"reason":"tired","pending":["reflect","priority","tired"]}}
+{"n":298,"seq":88,"t":209000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":299,"seq":89,"t":209000,"actor":"agent-4","kind":"task.post","data":{"type":"rest","move":"agent-4 rests","energy":18}}
+{"n":300,"seq":90,"t":209000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":301,"seq":90,"t":214000,"actor":"agent-3","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":302,"seq":90,"t":214000,"actor":"agent-8","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":303,"seq":91,"t":214000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":304,"seq":92,"t":214000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":305,"seq":92,"t":216000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":306,"seq":93,"t":216000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":307,"seq":93,"t":216000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":308,"seq":93,"t":216000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":309,"seq":93,"t":216000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":310,"seq":93,"t":216000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":311,"seq":94,"t":216000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":312,"seq":94,"t":216000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":313,"seq":94,"t":220000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":314,"seq":95,"t":220000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":315,"seq":95,"t":220000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":316,"seq":95,"t":220000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":317,"seq":95,"t":220000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":318,"seq":95,"t":220000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":319,"seq":96,"t":220100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":320,"seq":96,"t":220100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":321,"seq":96,"t":223000,"actor":"agent-7","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":322,"seq":97,"t":223000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":323,"seq":97,"t":225000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":324,"seq":98,"t":225000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":325,"seq":98,"t":225000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":326,"seq":98,"t":225000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":327,"seq":98,"t":225000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":328,"seq":98,"t":225000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":329,"seq":99,"t":225000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":330,"seq":99,"t":225000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":331,"seq":99,"t":226000,"actor":"agent-4","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":332,"seq":100,"t":226000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":333,"seq":100,"t":227000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":334,"seq":101,"t":227000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":335,"seq":101,"t":231000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":336,"seq":101,"t":231000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":337,"seq":102,"t":231000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":338,"seq":103,"t":231000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":339,"seq":103,"t":231000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":340,"seq":103,"t":231000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":341,"seq":103,"t":231000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":342,"seq":103,"t":231000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":343,"seq":104,"t":231000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":344,"seq":104,"t":231000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":345,"seq":104,"t":236000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":346,"seq":105,"t":236000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":347,"seq":105,"t":238000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":348,"seq":106,"t":238000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":349,"seq":106,"t":238000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":350,"seq":106,"t":238000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":351,"seq":106,"t":238000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":352,"seq":106,"t":238000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":353,"seq":107,"t":238000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":354,"seq":107,"t":238000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":355,"seq":107,"t":240000,"actor":"agent-1","kind":"score","data":{"value":2210.0,"rank":1,"units":2210}}
+{"n":356,"seq":107,"t":240000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["interval"]}}
+{"n":357,"seq":107,"t":240000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority food, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",2,2,0,610,"open"],["forest",1,2,0,1342,"open"],["mine",0,2,0,533,"open"],["workshop",0,2,0,88,"open"]]}}
+{"n":358,"seq":107,"t":240000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":359,"seq":107,"t":240000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":360,"seq":107,"t":240000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":361,"seq":107,"t":240000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":362,"seq":107,"t":240000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":363,"seq":107,"t":240000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":364,"seq":107,"t":240000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":365,"seq":107,"t":240000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":366,"seq":108,"t":240000,"actor":"arena","kind":"task.policy","data":{"priority":"ore"}}
+{"n":367,"seq":108,"t":240000,"actor":"agent-1","kind":"task.post","data":{"type":"set_priority","move":"the government declares ore the national priority","resource":"ore"}}
+{"n":368,"seq":108,"t":240000,"actor":"agent-2","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":369,"seq":108,"t":240000,"actor":"agent-3","kind":"task.decision","data":{"reason":"priority","pending":["saturated","reflect","priority"]}}
+{"n":370,"seq":108,"t":240000,"actor":"agent-4","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":371,"seq":108,"t":240000,"actor":"agent-5","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":372,"seq":108,"t":240000,"actor":"agent-6","kind":"task.decision","data":{"reason":"priority","pending":["saturated","reflect","priority"]}}
+{"n":373,"seq":108,"t":240000,"actor":"agent-7","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":374,"seq":108,"t":240000,"actor":"agent-8","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":375,"seq":108,"t":240000,"actor":"agent-9","kind":"task.decision","data":{"reason":"priority","pending":["reflect","priority"]}}
+{"n":376,"seq":108,"t":241000,"actor":"agent-6","kind":"task.decision","data":{"reason":"tired","pending":["saturated","reflect","priority","tired"]}}
+{"n":377,"seq":109,"t":241000,"actor":"agent-6","kind":"task.post","data":{"type":"rest","move":"agent-6 rests","energy":19}}
+{"n":378,"seq":109,"t":242000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","priority","arrived"]}}
+{"n":379,"seq":109,"t":242000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","priority","arrived"]}}
+{"n":380,"seq":110,"t":242000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":381,"seq":111,"t":242000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the forest (2 of 2)","site":"forest","workers":2,"capacity":2}}
+{"n":382,"seq":111,"t":243000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","priority","arrived"]}}
+{"n":383,"seq":111,"t":243000,"actor":"agent-9","kind":"task.decision","data":{"reason":"tired","pending":["tired"]}}
+{"n":384,"seq":112,"t":243000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":385,"seq":113,"t":243000,"actor":"agent-9","kind":"task.post","data":{"type":"rest","move":"agent-9 rests","energy":18}}
+{"n":386,"seq":113,"t":247000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","priority","arrived"]}}
+{"n":387,"seq":114,"t":247000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":388,"seq":114,"t":249000,"actor":"agent-2","kind":"task.decision","data":{"reason":"tired","pending":["tired"]}}
+{"n":389,"seq":115,"t":249000,"actor":"agent-2","kind":"task.post","data":{"type":"rest","move":"agent-2 rests","energy":18}}
+{"n":390,"seq":115,"t":254000,"actor":"agent-7","kind":"task.decision","data":{"reason":"tired","pending":["reflect","priority","tired"]}}
+{"n":391,"seq":116,"t":254000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":18}}
+{"n":392,"seq":116,"t":255000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","priority","arrived"]}}
+{"n":393,"seq":117,"t":255000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the mine (1 of 2)","site":"mine","workers":1,"capacity":2}}
+{"n":394,"seq":117,"t":258000,"actor":"agent-6","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":395,"seq":118,"t":258000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":396,"seq":118,"t":260000,"actor":"agent-3","kind":"task.decision","data":{"reason":"tired","pending":["saturated","reflect","priority","tired"]}}
+{"n":397,"seq":118,"t":260000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":398,"seq":118,"t":260000,"actor":"agent-9","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":399,"seq":119,"t":260000,"actor":"agent-3","kind":"task.post","data":{"type":"rest","move":"agent-3 rests","energy":19}}
+{"n":400,"seq":120,"t":260000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the mine (2 of 2)","site":"mine","workers":2,"capacity":2}}
+{"n":401,"seq":121,"t":260000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":402,"seq":121,"t":264000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":403,"seq":122,"t":264000,"actor":"arena","kind":"task.occupancy","data":{"site":"mine","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":404,"seq":122,"t":264000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":405,"seq":122,"t":264000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":406,"seq":122,"t":264000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":407,"seq":122,"t":264000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the mine (3 of 2)","site":"mine","workers":3,"capacity":2}}
+{"n":408,"seq":123,"t":264000,"actor":"arena","kind":"task.occupancy","data":{"site":"mine","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":409,"seq":123,"t":264000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":410,"seq":123,"t":266000,"actor":"agent-2","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":411,"seq":124,"t":266000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (1 of 2)","site":"farm","workers":1,"capacity":2}}
+{"n":412,"seq":124,"t":268000,"actor":"agent-5","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":413,"seq":125,"t":268000,"actor":"agent-5","kind":"task.post","data":{"type":"rest","move":"agent-5 rests","energy":18}}
+{"n":414,"seq":125,"t":271000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":415,"seq":126,"t":271000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (2 of 2)","site":"forest","workers":2,"capacity":2}}
+{"n":416,"seq":126,"t":275000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":417,"seq":127,"t":275000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the mine (2 of 2)","site":"mine","workers":2,"capacity":2}}
+{"n":418,"seq":127,"t":277000,"actor":"agent-3","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":419,"seq":128,"t":277000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":420,"seq":128,"t":281000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":421,"seq":129,"t":281000,"actor":"agent-8","kind":"task.post","data":{"type":"rest","move":"agent-8 rests","energy":17}}
+{"n":422,"seq":129,"t":284000,"actor":"agent-4","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":423,"seq":130,"t":284000,"actor":"agent-4","kind":"task.post","data":{"type":"rest","move":"agent-4 rests","energy":18}}
+{"n":424,"seq":130,"t":285000,"actor":"agent-5","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":425,"seq":131,"t":285000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the mine (2 of 2)","site":"mine","workers":2,"capacity":2}}
+{"n":426,"seq":131,"t":288000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":427,"seq":132,"t":288000,"actor":"arena","kind":"task.occupancy","data":{"site":"forest","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":428,"seq":132,"t":288000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":429,"seq":132,"t":288000,"actor":"agent-7","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":430,"seq":132,"t":288000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":431,"seq":132,"t":288000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the forest (3 of 2)","site":"forest","workers":3,"capacity":2}}
+{"n":432,"seq":133,"t":288000,"actor":"arena","kind":"task.occupancy","data":{"site":"forest","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":433,"seq":133,"t":288000,"actor":"agent-7","kind":"task.post","data":{"type":"move","move":"agent-7 sets out for mine (28 cells)","to":"mine","cells":28}}
+{"n":434,"seq":133,"t":298000,"actor":"agent-8","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":435,"seq":134,"t":298000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for mine (17 cells)","to":"mine","cells":17}}
+{"n":436,"seq":134,"t":300000,"actor":"arena","kind":"task.shock","data":{"kind":"mine_depletion","site":"mine","atS":300}}
+{"n":437,"seq":134,"t":300000,"actor":"arena","kind":"task.post","data":{"type":"shock","move":"shock: mine_depletion","kind":"mine_depletion","site":"mine"}}
+{"n":438,"seq":134,"t":300000,"actor":"agent-2","kind":"task.decision","data":{"reason":"shock","pending":["shock"]}}
+{"n":439,"seq":134,"t":300000,"actor":"agent-3","kind":"task.decision","data":{"reason":"shock","pending":["saturated","shock"]}}
+{"n":440,"seq":134,"t":300000,"actor":"agent-4","kind":"task.decision","data":{"reason":"shock","pending":["shock"]}}
+{"n":441,"seq":134,"t":300000,"actor":"agent-5","kind":"task.decision","data":{"reason":"shock","pending":["shock"]}}
+{"n":442,"seq":134,"t":300000,"actor":"agent-6","kind":"task.decision","data":{"reason":"shock","pending":["shock"]}}
+{"n":443,"seq":134,"t":300000,"actor":"agent-7","kind":"task.decision","data":{"reason":"shock","pending":["shock"]}}
+{"n":444,"seq":134,"t":300000,"actor":"agent-8","kind":"task.decision","data":{"reason":"shock","pending":["shock"]}}
+{"n":445,"seq":134,"t":300000,"actor":"agent-9","kind":"task.decision","data":{"reason":"shock","pending":["saturated","shock"]}}
+{"n":446,"seq":134,"t":300000,"actor":"agent-1","kind":"task.decision","data":{"reason":"shock","pending":["shock"]}}
+{"n":447,"seq":134,"t":300000,"actor":"agent-1","kind":"score","data":{"value":2318.0,"rank":1,"units":2318}}
+{"n":448,"seq":134,"t":300000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["shock","interval"]}}
+{"n":449,"seq":134,"t":300000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority ore, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",1,2,0,718,"open"],["forest",2,2,0,1738,"open"],["mine",2,2,0,650,"depleted"],["workshop",0,2,0,88,"open"]]}}
+{"n":450,"seq":134,"t":300000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["shock","reflect"]}}
+{"n":451,"seq":134,"t":300000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","shock","reflect"]}}
+{"n":452,"seq":134,"t":300000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["shock","reflect"]}}
+{"n":453,"seq":134,"t":300000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["shock","reflect"]}}
+{"n":454,"seq":134,"t":300000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["shock","reflect"]}}
+{"n":455,"seq":134,"t":300000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["shock","reflect"]}}
+{"n":456,"seq":134,"t":300000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["shock","reflect"]}}
+{"n":457,"seq":134,"t":300000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","shock","reflect"]}}
+{"n":458,"seq":134,"t":300000,"actor":"agent-5","kind":"task.decision","data":{"reason":"depleted","pending":["shock","reflect","depleted"]}}
+{"n":459,"seq":134,"t":300000,"actor":"agent-6","kind":"task.decision","data":{"reason":"depleted","pending":["shock","reflect","depleted"]}}
+{"n":460,"seq":135,"t":300000,"actor":"arena","kind":"task.policy","data":{"priority":"food"}}
+{"n":461,"seq":135,"t":300000,"actor":"agent-1","kind":"task.post","data":{"type":"set_priority","move":"the government declares food the national priority","resource":"food"}}
+{"n":462,"seq":135,"t":300000,"actor":"agent-2","kind":"task.decision","data":{"reason":"priority","pending":["shock","reflect","priority"]}}
+{"n":463,"seq":135,"t":300000,"actor":"agent-3","kind":"task.decision","data":{"reason":"priority","pending":["saturated","shock","reflect","priority"]}}
+{"n":464,"seq":135,"t":300000,"actor":"agent-4","kind":"task.decision","data":{"reason":"priority","pending":["shock","reflect","priority"]}}
+{"n":465,"seq":135,"t":300000,"actor":"agent-5","kind":"task.decision","data":{"reason":"priority","pending":["shock","reflect","depleted","priority"]}}
+{"n":466,"seq":135,"t":300000,"actor":"agent-6","kind":"task.decision","data":{"reason":"priority","pending":["shock","reflect","depleted","priority"]}}
+{"n":467,"seq":135,"t":300000,"actor":"agent-7","kind":"task.decision","data":{"reason":"priority","pending":["shock","reflect","priority"]}}
+{"n":468,"seq":135,"t":300000,"actor":"agent-8","kind":"task.decision","data":{"reason":"priority","pending":["shock","reflect","priority"]}}
+{"n":469,"seq":135,"t":300000,"actor":"agent-9","kind":"task.decision","data":{"reason":"priority","pending":["saturated","shock","reflect","priority"]}}
+{"n":470,"seq":136,"t":300000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":471,"seq":137,"t":300000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":472,"seq":137,"t":301000,"actor":"agent-4","kind":"task.decision","data":{"reason":"rested","pending":["shock","reflect","priority","rested"]}}
+{"n":473,"seq":137,"t":301000,"actor":"agent-9","kind":"task.decision","data":{"reason":"tired","pending":["saturated","shock","reflect","priority","tired"]}}
+{"n":474,"seq":138,"t":301000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":475,"seq":139,"t":301000,"actor":"agent-9","kind":"task.post","data":{"type":"rest","move":"agent-9 rests","energy":18}}
+{"n":476,"seq":139,"t":307000,"actor":"agent-2","kind":"task.decision","data":{"reason":"tired","pending":["shock","reflect","priority","tired"]}}
+{"n":477,"seq":140,"t":307000,"actor":"agent-2","kind":"task.post","data":{"type":"rest","move":"agent-2 rests","energy":18}}
+{"n":478,"seq":140,"t":315000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["shock","reflect","priority","arrived"]}}
+{"n":479,"seq":141,"t":315000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (17 cells)","to":"farm","cells":17}}
+{"n":480,"seq":141,"t":316000,"actor":"agent-7","kind":"task.decision","data":{"reason":"arrived","pending":["shock","reflect","priority","arrived"]}}
+{"n":481,"seq":142,"t":316000,"actor":"agent-7","kind":"task.post","data":{"type":"move","move":"agent-7 sets out for forest (28 cells)","to":"forest","cells":28}}
+{"n":482,"seq":142,"t":317000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":483,"seq":142,"t":317000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":484,"seq":143,"t":317000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (1 of 2)","site":"farm","workers":1,"capacity":2}}
+{"n":485,"seq":144,"t":317000,"actor":"agent-6","kind":"task.post","data":{"type":"rest","move":"agent-6 rests","energy":18}}
+{"n":486,"seq":144,"t":318000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":487,"seq":144,"t":318000,"actor":"agent-9","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":488,"seq":145,"t":318000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":489,"seq":146,"t":318000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":490,"seq":146,"t":323000,"actor":"agent-3","kind":"task.decision","data":{"reason":"tired","pending":["saturated","shock","reflect","priority","tired"]}}
+{"n":491,"seq":147,"t":323000,"actor":"agent-3","kind":"task.post","data":{"type":"rest","move":"agent-3 rests","energy":19}}
+{"n":492,"seq":147,"t":324000,"actor":"agent-2","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":493,"seq":148,"t":324000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":494,"seq":148,"t":324000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":495,"seq":148,"t":324000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":496,"seq":148,"t":324000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":497,"seq":148,"t":324000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":498,"seq":149,"t":324000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":499,"seq":149,"t":324000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":500,"seq":149,"t":329000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":501,"seq":150,"t":329000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":502,"seq":150,"t":329000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":503,"seq":150,"t":329000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":504,"seq":150,"t":329000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":505,"seq":150,"t":329000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":506,"seq":151,"t":329100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":507,"seq":151,"t":329100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":508,"seq":151,"t":332000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":509,"seq":152,"t":332000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":510,"seq":152,"t":332000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":511,"seq":152,"t":332000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":512,"seq":152,"t":332000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":513,"seq":152,"t":332000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":514,"seq":153,"t":332000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":515,"seq":153,"t":332000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":516,"seq":153,"t":334000,"actor":"agent-6","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":517,"seq":154,"t":334000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":518,"seq":154,"t":334000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":519,"seq":154,"t":334000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":520,"seq":154,"t":334000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":521,"seq":154,"t":334000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":522,"seq":155,"t":334000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":523,"seq":155,"t":334000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for workshop (32 cells)","to":"workshop","cells":32}}
+{"n":524,"seq":155,"t":335000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":525,"seq":155,"t":335000,"actor":"agent-5","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":526,"seq":156,"t":335000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":527,"seq":157,"t":335000,"actor":"agent-5","kind":"task.post","data":{"type":"rest","move":"agent-5 rests","energy":19}}
+{"n":528,"seq":157,"t":340000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":529,"seq":157,"t":340000,"actor":"agent-3","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":530,"seq":158,"t":340000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":531,"seq":159,"t":340000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":532,"seq":159,"t":343000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":533,"seq":160,"t":343000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":534,"seq":160,"t":344000,"actor":"agent-7","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":535,"seq":161,"t":344000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":10}}
+{"n":536,"seq":161,"t":346000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":537,"seq":162,"t":346000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":538,"seq":162,"t":351000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":539,"seq":162,"t":351000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":540,"seq":163,"t":351000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":541,"seq":163,"t":351000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":542,"seq":163,"t":351000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":543,"seq":163,"t":351000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":544,"seq":163,"t":351000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":545,"seq":164,"t":351000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":546,"seq":165,"t":351000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":547,"seq":165,"t":351000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":548,"seq":165,"t":352000,"actor":"agent-5","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":549,"seq":166,"t":352000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":550,"seq":166,"t":352000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":551,"seq":166,"t":352000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":552,"seq":166,"t":352000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":553,"seq":166,"t":352000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":554,"seq":167,"t":352000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":555,"seq":167,"t":352000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":556,"seq":167,"t":354000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":557,"seq":168,"t":354000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":558,"seq":168,"t":354000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":559,"seq":168,"t":354000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":560,"seq":168,"t":354000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":561,"seq":168,"t":354000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":562,"seq":169,"t":354100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":563,"seq":169,"t":354100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":564,"seq":169,"t":360000,"actor":"agent-1","kind":"score","data":{"value":2422.0,"rank":1,"units":2422}}
+{"n":565,"seq":169,"t":360000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["interval"]}}
+{"n":566,"seq":169,"t":360000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority food, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",2,2,0,822,"open"],["forest",0,2,0,1842,"open"],["mine",0,2,0,650,"depleted"],["workshop",0,2,0,88,"open"]]}}
+{"n":567,"seq":169,"t":360000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":568,"seq":169,"t":360000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":569,"seq":169,"t":360000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":570,"seq":169,"t":360000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":571,"seq":169,"t":360000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":572,"seq":169,"t":360000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":573,"seq":169,"t":360000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":574,"seq":169,"t":360000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":575,"seq":169,"t":362000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":576,"seq":169,"t":362000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":577,"seq":169,"t":362000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":578,"seq":170,"t":362000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":579,"seq":171,"t":362000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":580,"seq":172,"t":362000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":581,"seq":172,"t":363000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":582,"seq":173,"t":363000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":583,"seq":173,"t":365000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":584,"seq":174,"t":365000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":585,"seq":174,"t":366000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":586,"seq":175,"t":366000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (32 cells)","to":"farm","cells":32}}
+{"n":587,"seq":175,"t":373000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":588,"seq":175,"t":373000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":589,"seq":176,"t":373000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":590,"seq":176,"t":373000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":591,"seq":176,"t":373000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":592,"seq":176,"t":373000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":593,"seq":176,"t":373000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":594,"seq":177,"t":373000,"actor":"agent-4","kind":"task.post","data":{"type":"rest","move":"agent-4 rests","energy":17}}
+{"n":595,"seq":178,"t":373000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":596,"seq":178,"t":373000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":597,"seq":178,"t":374000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":598,"seq":179,"t":374000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":599,"seq":179,"t":374000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":600,"seq":179,"t":374000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":601,"seq":179,"t":374000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":602,"seq":179,"t":374000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":603,"seq":180,"t":374000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":604,"seq":180,"t":374000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":605,"seq":180,"t":376000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":606,"seq":181,"t":376000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":607,"seq":181,"t":376000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":608,"seq":181,"t":376000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":609,"seq":181,"t":376000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":610,"seq":181,"t":376000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":611,"seq":182,"t":376000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":612,"seq":182,"t":376000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":613,"seq":182,"t":384000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":614,"seq":183,"t":384000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":615,"seq":183,"t":385000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":616,"seq":184,"t":385000,"actor":"agent-9","kind":"task.post","data":{"type":"rest","move":"agent-9 rests","energy":10}}
+{"n":617,"seq":184,"t":386000,"actor":"agent-6","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":618,"seq":185,"t":386000,"actor":"agent-6","kind":"task.post","data":{"type":"rest","move":"agent-6 rests","energy":18}}
+{"n":619,"seq":185,"t":387000,"actor":"agent-2","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":620,"seq":185,"t":387000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":621,"seq":186,"t":387000,"actor":"agent-2","kind":"task.post","data":{"type":"rest","move":"agent-2 rests","energy":18}}
+{"n":622,"seq":187,"t":387000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":623,"seq":187,"t":390000,"actor":"agent-4","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":624,"seq":188,"t":390000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (1 of 2)","site":"farm","workers":1,"capacity":2}}
+{"n":625,"seq":188,"t":395000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":626,"seq":189,"t":395000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":627,"seq":189,"t":397000,"actor":"agent-8","kind":"task.decision","data":{"reason":"exhausted","pending":["exhausted"]}}
+{"n":628,"seq":190,"t":397000,"actor":"agent-8","kind":"task.post","data":{"type":"rest","move":"agent-8 rests","energy":0}}
+{"n":629,"seq":190,"t":398000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":630,"seq":191,"t":398000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":631,"seq":191,"t":398000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":632,"seq":191,"t":398000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":633,"seq":191,"t":398000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":634,"seq":191,"t":398000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":635,"seq":192,"t":398000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":636,"seq":192,"t":398000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":637,"seq":192,"t":403000,"actor":"agent-6","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":638,"seq":192,"t":403000,"actor":"agent-7","kind":"task.decision","data":{"reason":"tired","pending":["tired"]}}
+{"n":639,"seq":192,"t":403000,"actor":"agent-9","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":640,"seq":193,"t":403000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":641,"seq":193,"t":403000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":642,"seq":193,"t":403000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":643,"seq":193,"t":403000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":644,"seq":193,"t":403000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":645,"seq":194,"t":403000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":18}}
+{"n":646,"seq":195,"t":403000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":647,"seq":196,"t":403100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":648,"seq":196,"t":403100,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":649,"seq":196,"t":404000,"actor":"agent-2","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":650,"seq":196,"t":404000,"actor":"agent-5","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":651,"seq":197,"t":404000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":652,"seq":197,"t":404000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","tired"]}}
+{"n":653,"seq":197,"t":404000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":654,"seq":197,"t":404000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":655,"seq":197,"t":404000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":656,"seq":198,"t":404000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":657,"seq":198,"t":404000,"actor":"agent-5","kind":"task.post","data":{"type":"rest","move":"agent-5 rests","energy":18}}
+{"n":658,"seq":198,"t":409000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":659,"seq":199,"t":409000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":660,"seq":199,"t":414000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":661,"seq":199,"t":414000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":662,"seq":200,"t":414000,"actor":"agent-3","kind":"task.post","data":{"type":"rest","move":"agent-3 rests","energy":18}}
+{"n":663,"seq":201,"t":414000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":664,"seq":201,"t":414000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":665,"seq":201,"t":414000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":666,"seq":201,"t":414000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":667,"seq":201,"t":414000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":668,"seq":202,"t":414100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":669,"seq":202,"t":414100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":670,"seq":202,"t":417000,"actor":"agent-8","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":671,"seq":203,"t":417000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (2 cells)","to":"farm","cells":2}}
+{"n":672,"seq":203,"t":419000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":673,"seq":204,"t":419000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":674,"seq":204,"t":419000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":675,"seq":204,"t":419000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":676,"seq":204,"t":419000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":677,"seq":204,"t":419000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":678,"seq":205,"t":419000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":679,"seq":205,"t":419000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":680,"seq":205,"t":420000,"actor":"agent-1","kind":"score","data":{"value":2585.0,"rank":1,"units":2585}}
+{"n":681,"seq":205,"t":420000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["interval"]}}
+{"n":682,"seq":205,"t":420000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority food, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",2,2,0,985,"open"],["forest",0,2,0,2088,"open"],["mine",0,2,0,650,"depleted"],["workshop",0,2,0,88,"open"]]}}
+{"n":683,"seq":205,"t":420000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":684,"seq":205,"t":420000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":685,"seq":205,"t":420000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":686,"seq":205,"t":420000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":687,"seq":205,"t":420000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":688,"seq":205,"t":420000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":689,"seq":205,"t":420000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":690,"seq":205,"t":420000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":691,"seq":205,"t":420000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":692,"seq":205,"t":420000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":693,"seq":206,"t":420000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":694,"seq":206,"t":420000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":695,"seq":206,"t":420000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":696,"seq":206,"t":420000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":697,"seq":206,"t":420000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":698,"seq":207,"t":420000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":699,"seq":207,"t":420000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":700,"seq":208,"t":420000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":701,"seq":208,"t":421000,"actor":"agent-5","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":702,"seq":209,"t":421000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":703,"seq":209,"t":421000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":704,"seq":209,"t":421000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":705,"seq":209,"t":421000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":706,"seq":209,"t":421000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":707,"seq":210,"t":421000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":708,"seq":210,"t":421000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for workshop (32 cells)","to":"workshop","cells":32}}
+{"n":709,"seq":210,"t":425000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":710,"seq":211,"t":425000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":711,"seq":211,"t":430000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":712,"seq":212,"t":430000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":713,"seq":212,"t":431000,"actor":"agent-3","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":714,"seq":212,"t":431000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":715,"seq":213,"t":431000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":716,"seq":214,"t":431000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":717,"seq":214,"t":436000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":718,"seq":215,"t":436000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":719,"seq":215,"t":436000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":720,"seq":215,"t":436000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":721,"seq":215,"t":436000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":722,"seq":215,"t":436000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":723,"seq":216,"t":436000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":724,"seq":216,"t":436000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":725,"seq":216,"t":441000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":726,"seq":217,"t":441000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":727,"seq":217,"t":441000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":728,"seq":217,"t":441000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":729,"seq":217,"t":441000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":730,"seq":217,"t":441000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":731,"seq":218,"t":441100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":732,"seq":218,"t":441100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":733,"seq":218,"t":442000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":734,"seq":218,"t":442000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":735,"seq":219,"t":442000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":736,"seq":219,"t":442000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":737,"seq":219,"t":442000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":738,"seq":219,"t":442000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":739,"seq":219,"t":442000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":740,"seq":220,"t":442000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":741,"seq":220,"t":442000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":742,"seq":221,"t":442000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":743,"seq":221,"t":442000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":744,"seq":221,"t":442000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":745,"seq":221,"t":442000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":746,"seq":221,"t":442000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":747,"seq":222,"t":442000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":748,"seq":222,"t":442000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":749,"seq":222,"t":447000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":750,"seq":223,"t":447000,"actor":"agent-4","kind":"task.post","data":{"type":"rest","move":"agent-4 rests","energy":19}}
+{"n":751,"seq":223,"t":452000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":752,"seq":224,"t":452000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":753,"seq":224,"t":453000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":754,"seq":224,"t":453000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":755,"seq":224,"t":453000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":756,"seq":225,"t":453000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":757,"seq":226,"t":453000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (32 cells)","to":"farm","cells":32}}
+{"n":758,"seq":227,"t":453000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":759,"seq":227,"t":455000,"actor":"agent-6","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":760,"seq":228,"t":455000,"actor":"agent-6","kind":"task.post","data":{"type":"rest","move":"agent-6 rests","energy":18}}
+{"n":761,"seq":228,"t":461000,"actor":"agent-7","kind":"task.decision","data":{"reason":"tired","pending":["tired"]}}
+{"n":762,"seq":229,"t":461000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":18}}
+{"n":763,"seq":229,"t":463000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":764,"seq":230,"t":463000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":765,"seq":230,"t":464000,"actor":"agent-4","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":766,"seq":230,"t":464000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":767,"seq":230,"t":464000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":768,"seq":231,"t":464000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":769,"seq":232,"t":464000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":770,"seq":232,"t":464000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":771,"seq":232,"t":464000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":772,"seq":232,"t":464000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":773,"seq":232,"t":464000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":774,"seq":233,"t":464000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":775,"seq":234,"t":464100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":776,"seq":234,"t":464100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":777,"seq":234,"t":472000,"actor":"agent-6","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":778,"seq":235,"t":472000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":779,"seq":235,"t":472000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":780,"seq":235,"t":472000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":781,"seq":235,"t":472000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":782,"seq":235,"t":472000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":783,"seq":236,"t":472100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":784,"seq":236,"t":472100,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":785,"seq":236,"t":473000,"actor":"agent-5","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":786,"seq":237,"t":473000,"actor":"agent-5","kind":"task.post","data":{"type":"rest","move":"agent-5 rests","energy":18}}
+{"n":787,"seq":237,"t":475000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":788,"seq":237,"t":475000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":789,"seq":237,"t":475000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":790,"seq":238,"t":475000,"actor":"agent-2","kind":"task.post","data":{"type":"rest","move":"agent-2 rests","energy":13}}
+{"n":791,"seq":239,"t":475000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":792,"seq":240,"t":475000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":793,"seq":240,"t":478000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":794,"seq":241,"t":478000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":795,"seq":241,"t":480000,"actor":"agent-1","kind":"score","data":{"value":2726.0,"rank":1,"units":2726}}
+{"n":796,"seq":241,"t":480000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["interval"]}}
+{"n":797,"seq":241,"t":480000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority food, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",2,2,0,1126,"open"],["forest",1,2,0,2340,"open"],["mine",0,2,0,650,"depleted"],["workshop",0,2,0,88,"open"]]}}
+{"n":798,"seq":241,"t":480000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":799,"seq":241,"t":480000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":800,"seq":241,"t":480000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":801,"seq":241,"t":480000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":802,"seq":241,"t":480000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":803,"seq":241,"t":480000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":804,"seq":241,"t":480000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":805,"seq":241,"t":480000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":806,"seq":241,"t":483000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":807,"seq":242,"t":483000,"actor":"agent-3","kind":"task.post","data":{"type":"rest","move":"agent-3 rests","energy":18}}
+{"n":808,"seq":242,"t":485000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":809,"seq":243,"t":485000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":810,"seq":243,"t":485000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":811,"seq":243,"t":485000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["reflect","saturated"]}}
+{"n":812,"seq":243,"t":485000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":813,"seq":243,"t":485000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":814,"seq":244,"t":485100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":815,"seq":244,"t":485100,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":816,"seq":244,"t":486000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":817,"seq":245,"t":486000,"actor":"agent-9","kind":"task.post","data":{"type":"rest","move":"agent-9 rests","energy":11}}
+{"n":818,"seq":245,"t":490000,"actor":"agent-5","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":819,"seq":246,"t":490000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":820,"seq":246,"t":490000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":821,"seq":246,"t":490000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":822,"seq":246,"t":490000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":823,"seq":246,"t":490000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":824,"seq":247,"t":490000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":825,"seq":247,"t":490000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":826,"seq":247,"t":491000,"actor":"agent-8","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":827,"seq":248,"t":491000,"actor":"agent-8","kind":"task.post","data":{"type":"rest","move":"agent-8 rests","energy":18}}
+{"n":828,"seq":248,"t":493000,"actor":"agent-2","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":829,"seq":249,"t":493000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":830,"seq":249,"t":496000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":831,"seq":250,"t":496000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":832,"seq":250,"t":500000,"actor":"agent-3","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":833,"seq":251,"t":500000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":834,"seq":251,"t":501000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":835,"seq":252,"t":501000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":836,"seq":252,"t":504000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":837,"seq":252,"t":504000,"actor":"agent-9","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":838,"seq":253,"t":504000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":839,"seq":254,"t":504000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":840,"seq":254,"t":504000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":841,"seq":254,"t":504000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":842,"seq":254,"t":504000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":843,"seq":254,"t":504000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":844,"seq":255,"t":504100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":845,"seq":255,"t":504100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":846,"seq":255,"t":507000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":847,"seq":256,"t":507000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":848,"seq":256,"t":507000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":849,"seq":256,"t":507000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":850,"seq":256,"t":507000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":851,"seq":256,"t":507000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":852,"seq":257,"t":507000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":853,"seq":257,"t":507000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":854,"seq":257,"t":508000,"actor":"agent-8","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":855,"seq":258,"t":508000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":856,"seq":258,"t":508000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":857,"seq":258,"t":508000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":858,"seq":258,"t":508000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":859,"seq":258,"t":508000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":860,"seq":259,"t":508000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":861,"seq":259,"t":508000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":862,"seq":259,"t":511000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":863,"seq":260,"t":511000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":864,"seq":260,"t":511000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":865,"seq":260,"t":511000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":866,"seq":260,"t":511000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":867,"seq":260,"t":511000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":868,"seq":261,"t":511000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":869,"seq":261,"t":511000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":870,"seq":261,"t":512000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":871,"seq":262,"t":512000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":872,"seq":262,"t":512000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":873,"seq":262,"t":512000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":874,"seq":262,"t":512000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":875,"seq":262,"t":512000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":876,"seq":263,"t":512000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":877,"seq":263,"t":512000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for workshop (32 cells)","to":"workshop","cells":32}}
+{"n":878,"seq":263,"t":515000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":879,"seq":264,"t":515000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":880,"seq":264,"t":518000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":881,"seq":265,"t":518000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":882,"seq":265,"t":519000,"actor":"agent-7","kind":"task.decision","data":{"reason":"tired","pending":["reflect","tired"]}}
+{"n":883,"seq":265,"t":519000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":884,"seq":266,"t":519000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":18}}
+{"n":885,"seq":267,"t":519000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":886,"seq":267,"t":522000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":887,"seq":268,"t":522000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":888,"seq":268,"t":524000,"actor":"agent-6","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":889,"seq":269,"t":524000,"actor":"agent-6","kind":"task.post","data":{"type":"rest","move":"agent-6 rests","energy":18}}
+{"n":890,"seq":269,"t":526000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":891,"seq":270,"t":526000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":892,"seq":270,"t":529000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":893,"seq":271,"t":529000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":894,"seq":271,"t":529000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":895,"seq":271,"t":529000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":896,"seq":271,"t":529000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":897,"seq":271,"t":529000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":898,"seq":272,"t":529100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":899,"seq":272,"t":529100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":900,"seq":272,"t":530000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":901,"seq":273,"t":530000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":902,"seq":273,"t":530000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":903,"seq":273,"t":530000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":904,"seq":273,"t":530000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":905,"seq":273,"t":530000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":906,"seq":274,"t":530100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":907,"seq":274,"t":530100,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":908,"seq":274,"t":533000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":909,"seq":275,"t":533000,"actor":"agent-4","kind":"task.post","data":{"type":"rest","move":"agent-4 rests","energy":17}}
+{"n":910,"seq":275,"t":536000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":911,"seq":276,"t":536000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":912,"seq":276,"t":540000,"actor":"agent-1","kind":"score","data":{"value":2836.0,"rank":1,"units":2836}}
+{"n":913,"seq":276,"t":540000,"actor":"agent-1","kind":"task.decision","data":{"reason":"interval","pending":["interval"]}}
+{"n":914,"seq":276,"t":540000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"sites","title":"priority food, ration normal","columns":["site","workers","capacity","penalty %","reserve","state"],"rows":[["farm",2,2,0,1236,"open"],["forest",1,2,0,2598,"open"],["mine",0,2,0,650,"depleted"],["workshop",0,2,0,88,"open"]]}}
+{"n":915,"seq":276,"t":540000,"actor":"agent-2","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":916,"seq":276,"t":540000,"actor":"agent-3","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":917,"seq":276,"t":540000,"actor":"agent-4","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":918,"seq":276,"t":540000,"actor":"agent-5","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":919,"seq":276,"t":540000,"actor":"agent-6","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":920,"seq":276,"t":540000,"actor":"agent-7","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":921,"seq":276,"t":540000,"actor":"agent-8","kind":"task.decision","data":{"reason":"reflect","pending":["reflect"]}}
+{"n":922,"seq":276,"t":540000,"actor":"agent-9","kind":"task.decision","data":{"reason":"reflect","pending":["saturated","reflect"]}}
+{"n":923,"seq":276,"t":540000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":924,"seq":277,"t":540000,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":925,"seq":277,"t":541000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":926,"seq":277,"t":541000,"actor":"agent-6","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":927,"seq":278,"t":541000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":928,"seq":279,"t":541000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":929,"seq":279,"t":541000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":930,"seq":279,"t":541000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated","reflect"]}}
+{"n":931,"seq":279,"t":541000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":932,"seq":279,"t":541000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":933,"seq":280,"t":541000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":934,"seq":280,"t":541000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":935,"seq":280,"t":542000,"actor":"agent-5","kind":"task.decision","data":{"reason":"tired","pending":["saturated","reflect","tired"]}}
+{"n":936,"seq":281,"t":542000,"actor":"agent-5","kind":"task.post","data":{"type":"rest","move":"agent-5 rests","energy":18}}
+{"n":937,"seq":281,"t":544000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["reflect","arrived"]}}
+{"n":938,"seq":282,"t":544000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for farm (32 cells)","to":"farm","cells":32}}
+{"n":939,"seq":282,"t":550000,"actor":"agent-4","kind":"task.decision","data":{"reason":"rested","pending":["reflect","rested"]}}
+{"n":940,"seq":283,"t":550000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":941,"seq":283,"t":551000,"actor":"agent-2","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":942,"seq":284,"t":551000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":943,"seq":284,"t":551000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":944,"seq":284,"t":551000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":945,"seq":284,"t":551000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":946,"seq":284,"t":551000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":947,"seq":285,"t":551000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":948,"seq":285,"t":551000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":949,"seq":285,"t":552000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":950,"seq":285,"t":552000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":951,"seq":286,"t":552000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":952,"seq":286,"t":552000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":953,"seq":286,"t":552000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":954,"seq":286,"t":552000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":955,"seq":286,"t":552000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":956,"seq":287,"t":552000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":957,"seq":287,"t":552000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":958,"seq":288,"t":552000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":959,"seq":288,"t":557000,"actor":"agent-3","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":960,"seq":289,"t":557000,"actor":"agent-3","kind":"task.post","data":{"type":"rest","move":"agent-3 rests","energy":19}}
+{"n":961,"seq":289,"t":559000,"actor":"agent-5","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":962,"seq":290,"t":559000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":963,"seq":290,"t":561000,"actor":"agent-2","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":964,"seq":291,"t":561000,"actor":"agent-2","kind":"task.post","data":{"type":"rest","move":"agent-2 rests","energy":19}}
+{"n":965,"seq":291,"t":562000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":966,"seq":292,"t":562000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":967,"seq":292,"t":563000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":968,"seq":292,"t":563000,"actor":"agent-9","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":969,"seq":293,"t":563000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":970,"seq":294,"t":563000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":971,"seq":294,"t":567000,"actor":"agent-9","kind":"task.decision","data":{"reason":"tired","pending":["tired"]}}
+{"n":972,"seq":295,"t":567000,"actor":"agent-9","kind":"task.post","data":{"type":"rest","move":"agent-9 rests","energy":18}}
+{"n":973,"seq":295,"t":573000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":974,"seq":296,"t":573000,"actor":"agent-4","kind":"task.post","data":{"type":"work","move":"agent-4 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":975,"seq":296,"t":574000,"actor":"agent-3","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":976,"seq":296,"t":574000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":977,"seq":297,"t":574000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":978,"seq":297,"t":574000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":979,"seq":297,"t":574000,"actor":"agent-4","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":980,"seq":297,"t":574000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":981,"seq":297,"t":574000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":982,"seq":298,"t":574000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":983,"seq":298,"t":574000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":984,"seq":299,"t":574000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":985,"seq":299,"t":574000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":986,"seq":299,"t":574000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":987,"seq":299,"t":574000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":988,"seq":299,"t":574000,"actor":"agent-6","kind":"task.post","data":{"type":"work","move":"agent-6 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":989,"seq":300,"t":574100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":990,"seq":300,"t":574100,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":991,"seq":300,"t":576000,"actor":"agent-8","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":992,"seq":301,"t":576000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":993,"seq":301,"t":576000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":994,"seq":301,"t":576000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":995,"seq":301,"t":576000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":996,"seq":301,"t":576000,"actor":"agent-8","kind":"task.post","data":{"type":"work","move":"agent-8 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":997,"seq":302,"t":576100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":998,"seq":302,"t":576100,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":999,"seq":302,"t":577000,"actor":"agent-7","kind":"task.decision","data":{"reason":"tired","pending":["reflect","tired"]}}
+{"n":1000,"seq":303,"t":577000,"actor":"agent-7","kind":"task.post","data":{"type":"rest","move":"agent-7 rests","energy":18}}
+{"n":1001,"seq":303,"t":578000,"actor":"agent-2","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":1002,"seq":304,"t":578000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":1003,"seq":304,"t":578000,"actor":"agent-6","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1004,"seq":304,"t":578000,"actor":"agent-8","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1005,"seq":304,"t":578000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1006,"seq":304,"t":578000,"actor":"agent-2","kind":"task.post","data":{"type":"work","move":"agent-2 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":1007,"seq":305,"t":578000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":1008,"seq":305,"t":578000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":1009,"seq":305,"t":581000,"actor":"agent-8","kind":"task.decision","data":{"reason":"tired","pending":["saturated","tired"]}}
+{"n":1010,"seq":306,"t":581000,"actor":"agent-8","kind":"task.post","data":{"type":"rest","move":"agent-8 rests","energy":18}}
+{"n":1011,"seq":306,"t":584000,"actor":"agent-9","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":1012,"seq":307,"t":584000,"actor":"agent-9","kind":"task.post","data":{"type":"work","move":"agent-9 works the farm (2 of 2)","site":"farm","workers":2,"capacity":2}}
+{"n":1013,"seq":307,"t":585000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":1014,"seq":307,"t":585000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":1015,"seq":308,"t":585000,"actor":"agent-3","kind":"task.post","data":{"type":"move","move":"agent-3 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":1016,"seq":309,"t":585000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":1017,"seq":309,"t":587000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":1018,"seq":310,"t":587000,"actor":"agent-5","kind":"task.post","data":{"type":"move","move":"agent-5 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":1019,"seq":310,"t":589000,"actor":"agent-6","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":1020,"seq":311,"t":589000,"actor":"agent-6","kind":"task.post","data":{"type":"move","move":"agent-6 sets out for farm (11 cells)","to":"farm","cells":11}}
+{"n":1021,"seq":311,"t":594000,"actor":"agent-7","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":1022,"seq":312,"t":594000,"actor":"agent-7","kind":"task.post","data":{"type":"work","move":"agent-7 works the forest (1 of 2)","site":"forest","workers":1,"capacity":2}}
+{"n":1023,"seq":312,"t":596000,"actor":"agent-3","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":1024,"seq":312,"t":596000,"actor":"agent-4","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":1025,"seq":313,"t":596000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":1026,"seq":313,"t":596000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1027,"seq":313,"t":596000,"actor":"agent-9","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1028,"seq":313,"t":596000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1029,"seq":313,"t":596000,"actor":"agent-3","kind":"task.post","data":{"type":"work","move":"agent-3 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":1030,"seq":314,"t":596000,"actor":"agent-4","kind":"task.post","data":{"type":"move","move":"agent-4 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":1031,"seq":315,"t":596000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":1032,"seq":315,"t":596000,"actor":"agent-9","kind":"task.post","data":{"type":"move","move":"agent-9 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":1033,"seq":315,"t":598000,"actor":"agent-5","kind":"task.decision","data":{"reason":"arrived","pending":["arrived"]}}
+{"n":1034,"seq":315,"t":598000,"actor":"agent-8","kind":"task.decision","data":{"reason":"rested","pending":["rested"]}}
+{"n":1035,"seq":316,"t":598000,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":3,"capacity":2,"over":true,"penaltyPct":25}}
+{"n":1036,"seq":316,"t":598000,"actor":"agent-2","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1037,"seq":316,"t":598000,"actor":"agent-3","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1038,"seq":316,"t":598000,"actor":"agent-5","kind":"task.decision","data":{"reason":"saturated","pending":["saturated"]}}
+{"n":1039,"seq":316,"t":598000,"actor":"agent-5","kind":"task.post","data":{"type":"work","move":"agent-5 works the farm (3 of 2)","site":"farm","workers":3,"capacity":2}}
+{"n":1040,"seq":317,"t":598000,"actor":"agent-8","kind":"task.post","data":{"type":"move","move":"agent-8 sets out for workshop (32 cells)","to":"workshop","cells":32}}
+{"n":1041,"seq":318,"t":598100,"actor":"arena","kind":"task.occupancy","data":{"site":"farm","workers":2,"capacity":2,"over":false,"penaltyPct":0}}
+{"n":1042,"seq":318,"t":598100,"actor":"agent-2","kind":"task.post","data":{"type":"move","move":"agent-2 sets out for forest (11 cells)","to":"forest","cells":11}}
+{"n":1043,"seq":318,"t":600000,"actor":"agent-1","kind":"score","data":{"value":3015.0,"rank":1,"units":3015}}
+{"n":1044,"seq":318,"t":600000,"actor":"agent-2","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":1045,"seq":318,"t":600000,"actor":"agent-3","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":1046,"seq":318,"t":600000,"actor":"agent-4","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":1047,"seq":318,"t":600000,"actor":"agent-5","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":1048,"seq":318,"t":600000,"actor":"agent-6","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":1049,"seq":318,"t":600000,"actor":"agent-7","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":1050,"seq":318,"t":600000,"actor":"agent-8","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":1051,"seq":318,"t":600000,"actor":"agent-9","kind":"score","data":{"value":200.0,"rank":2,"units":200}}
+{"n":1052,"seq":318,"t":600000,"actor":"arena","kind":"task.post","data":{"type":"close","move":"the game is closed: time limit","gameSeconds":600.0,"standings":[{"id":"agent-1","score":3015.0,"rank":1},{"id":"agent-2","score":200.0,"rank":2},{"id":"agent-3","score":200.0,"rank":2},{"id":"agent-4","score":200.0,"rank":2},{"id":"agent-5","score":200.0,"rank":2},{"id":"agent-6","score":200.0,"rank":2},{"id":"agent-7","score":200.0,"rank":2},{"id":"agent-8","score":200.0,"rank":2},{"id":"agent-9","score":200.0,"rank":2}],"teams":null}}

@@ -1,0 +1,18 @@
+[files]
+extend-exclude = [
+    ".smithers/", "*.lock", "output/", "tests/fixtures/", "docs/design-note.md",
+    # Deliberately misspelled parameter names exercise rejection behavior.
+    "py/openswarm/tests/params_cases.json",
+]
+
+[default]
+# Recorded commit IDs and fixture digests are data, not prose.
+extend-ignore-re = ['\b[0-9a-f]{7,64}\b']
+
+[default.extend-identifiers]
+# /proc/<pid>/status: the inheritable capability set
+CapInh = "CapInh"
+# OS flag and e2fsprogs configuration identifiers.
+WRONLY = "WRONLY"
+MKE2FS_CONFIG = "MKE2FS_CONFIG"
+mke2fs = "mke2fs"

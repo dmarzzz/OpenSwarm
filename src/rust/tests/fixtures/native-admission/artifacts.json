@@ -1,0 +1,57 @@
+{
+  "firecracker": {
+    "bytes": 3676680,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/firecracker",
+    "sha256": "99ad0f5cd0514a88aad0e9ae8cfdb3cc3b4ab9d190e1194602406c786b5de7a5"
+  },
+  "guest-image": {
+    "bytes": 350224384,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/guest-image",
+    "sha256": "7d3a0c0606820f69ca498af0be2afc779635876dacad28793b0523e41061e6f6"
+  },
+  "ip": {
+    "bytes": 772920,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/ip",
+    "sha256": "ea200fcc3a7bf723a8e0e2a21ceb3805324812fef36f6ba0552362a9a9e65f92"
+  },
+  "jailer": {
+    "bytes": 2243000,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/jailer",
+    "sha256": "65ef226e96f0ceda55ba643f445801ef2cc0ea667ef67cad8ac4f406c9c8434f"
+  },
+  "kernel": {
+    "bytes": 45064368,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/kernel",
+    "sha256": "6e105082d617064296680262ddf53844f292da803165e74e1a4f051940de48ef"
+  },
+  "lifecycle-helper": {
+    "bytes": 2987856,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/lifecycle-helper",
+    "sha256": "ae4f06b0d585306bda92e00395866e84e48df1dffa535f9ee483f87428be154b"
+  },
+  "nanocodex": {
+    "bytes": 113332848,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/nanocodex",
+    "sha256": "1edec6ab4f91df0f8497190b71bb58e9b706ef4c70318143084afc7ab7527869"
+  },
+  "openswarm": {
+    "bytes": 11698960,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/openswarm",
+    "sha256": "acbfc011b1e2ab6d9bf58fdc0eb84d0ffa768f0a04027e9bed437381fd0c1ef1"
+  },
+  "witness": {
+    "bytes": 3050904,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/witness",
+    "sha256": "96fc5ce90b1e33f054f3b4c931fbfb44a7754eb3a0754fbf052c83046dbb2139"
+  },
+  "world-bundle": {
+    "bytes": 4194304,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/world-bundle",
+    "sha256": "ff78f3940c340fbc5bdaec257c8b012745e917905c76ccc6572969d8c4ba671c"
+  },
+  "world-image": {
+    "bytes": 508559360,
+    "path": "/opt/openswarm-kits/0ee864051ebcbfe9/artifacts/world-image",
+    "sha256": "f65e9b361dca3d2e3f9a1acb18d4405113e2b94d4dfb0496e320497f6e6f54f8"
+  }
+}

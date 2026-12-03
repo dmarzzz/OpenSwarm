@@ -1,0 +1,79 @@
+[workspace]
+resolver = "3"
+members = ["bin/openswarm", "crates/*", "guest/swarm-init", "guest/swarm"]
+default-members = ["bin/openswarm"]
+
+[workspace.package]
+version = "0.1.0-dev.0"
+edition = "2024"
+rust-version = "1.94"
+license = "MIT"
+repository = "https://github.com/dmarzzz/OpenSwarm"
+publish = false
+
+[workspace.dependencies]
+openswarm-proto = { path = "crates/openswarm-proto" }
+openswarm-diagnostics = { path = "crates/openswarm-diagnostics" }
+openswarm-engine = { path = "crates/openswarm-engine" }
+openswarm-world-transport = { path = "crates/openswarm-world-transport" }
+openswarm-world = { path = "crates/openswarm-world" }
+openswarm-edge = { path = "crates/openswarm-edge" }
+openswarm-gateway = { path = "crates/openswarm-gateway" }
+openswarm-sandbox = { path = "crates/openswarm-sandbox" }
+openswarm-record = { path = "crates/openswarm-record" }
+openswarm-service-auth = { path = "crates/openswarm-service-auth" }
+openswarm-admission = { path = "crates/openswarm-admission" }
+openswarm-world-guest = { path = "crates/openswarm-world-guest" }
+openswarm-bundle = { path = "crates/openswarm-bundle" }
+openswarm-collector = { path = "crates/openswarm-collector" }
+openswarm-provider = { path = "crates/openswarm-provider" }
+anyhow = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1", features = ["full"] }
+hyper = { version = "1", features = ["http1", "server", "client"] }
+hyper-util = { version = "0.1", features = ["tokio", "server", "client", "http1"] }
+http-body-util = "0.1"
+http-body = "1"
+hyper-rustls = { version = "0.27", default-features = false, features = ["http1", "ring", "tls12", "webpki-tokio"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+bytes = "1"
+memchr = "2.8.3"
+# the archive bundle's compression (ADR-0006); the C library behind it, single-threaded, no mutable channel
+zstd = { version = "0.13", default-features = false }
+httparse = "1"
+clap = { version = "4", features = ["derive", "env"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+toml = "0.9"
+sha2 = "0.10"
+hmac = "0.12"
+hex = "0.4"
+rand = "0.9"
+time = { version = "0.3", features = ["formatting", "macros"] }
+libc = "0.2"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.rustdoc]
+broken_intra_doc_links = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+path_buf_push_overwrite = "warn"
+read_zero_byte_vec = "warn"
+redundant_clone = "warn"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"

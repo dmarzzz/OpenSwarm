@@ -1,0 +1,91 @@
+{
+ "schema": "openswarm.lab-measures/1",
+ "source": "lab experiment measures mapnet-topo-stack-m1 --json, 2026-10-14 (money fields removed)",
+ "experiment": "mapnet-topo-stack-m1",
+ "arms": [
+  {
+   "arm": "stack",
+   "runs": 1,
+   "valid": 1,
+   "verdicts": {
+    "pass": 1
+   },
+   "measures": {
+    "map accuracy": {
+     "n": 1,
+     "mean": 94.95,
+     "min": 94.95,
+     "max": 94.95,
+     "sd": null
+    },
+    "route accuracy": {
+     "n": 1,
+     "mean": 84.3,
+     "min": 84.3,
+     "max": 84.3,
+     "sd": null
+    },
+    "combined score": {
+     "n": 1,
+     "mean": 89.63,
+     "min": 89.63,
+     "max": 89.63,
+     "sd": null
+    },
+    "invented roads": {
+     "n": 1,
+     "mean": 1,
+     "min": 1,
+     "max": 1,
+     "sd": null
+    },
+    "messages per agent": {
+     "n": 1,
+     "mean": 3.8,
+     "min": 3.8,
+     "max": 3.8,
+     "sd": null
+    }
+   },
+   "allRuns": {
+    "map accuracy": {
+     "n": 1,
+     "mean": 94.95,
+     "min": 94.95,
+     "max": 94.95,
+     "sd": null
+    },
+    "route accuracy": {
+     "n": 1,
+     "mean": 84.3,
+     "min": 84.3,
+     "max": 84.3,
+     "sd": null
+    },
+    "combined score": {
+     "n": 1,
+     "mean": 89.63,
+     "min": 89.63,
+     "max": 89.63,
+     "sd": null
+    },
+    "invented roads": {
+     "n": 1,
+     "mean": 1,
+     "min": 1,
+     "max": 1,
+     "sd": null
+    },
+    "messages per agent": {
+     "n": 1,
+     "mean": 3.8,
+     "min": 3.8,
+     "max": 3.8,
+     "sd": null
+    }
+   }
+  }
+ ],
+ "decision": null,
+ "rule": "a run is valid when it is done with verdict pass (its passRule held); the means are over valid runs"
+}

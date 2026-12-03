@@ -1,0 +1,104 @@
+{
+  "api": 2,
+  "constraints": [],
+  "entry": "jobs_batched:Jobs",
+  "name": "jobs-batched",
+  "params": {
+    "boardShown": {
+      "default": 16,
+      "doc": "boardShown",
+      "max": 256,
+      "min": 1,
+      "type": "int"
+    },
+    "combineHolders": {
+      "default": 3,
+      "doc": "combineHolders",
+      "max": 1000,
+      "min": 1,
+      "type": "int"
+    },
+    "combineReward": {
+      "default": 60,
+      "doc": "combineReward",
+      "max": 1000000,
+      "min": 0,
+      "type": "int"
+    },
+    "combineShare": {
+      "default": 0.0,
+      "doc": "combineShare",
+      "max": 1,
+      "min": 0,
+      "type": "number"
+    },
+    "jobsPerAgent": {
+      "default": 4,
+      "doc": "jobsPerAgent",
+      "max": 100,
+      "min": 0.001,
+      "type": "number"
+    },
+    "kinds": {
+      "default": [
+        "primes",
+        "median",
+        "decode",
+        "modpow",
+        "linear",
+        "maze"
+      ],
+      "doc": "kinds",
+      "items": {
+        "type": "enum",
+        "values": [
+          "primes",
+          "median",
+          "decode",
+          "modpow",
+          "linear",
+          "maze"
+        ]
+      },
+      "maxItems": 6,
+      "minItems": 1,
+      "type": "array",
+      "unique": true
+    },
+    "leaseSeconds": {
+      "default": 90,
+      "doc": "leaseSeconds",
+      "max": 86400,
+      "min": 0.001,
+      "type": "number"
+    },
+    "maxSubmissions": {
+      "default": 12,
+      "doc": "maxSubmissions",
+      "max": 10000,
+      "min": 1,
+      "type": "int"
+    },
+    "openAtStart": {
+      "default": 0.2,
+      "doc": "openAtStart",
+      "max": 1,
+      "min": 0,
+      "type": "number"
+    },
+    "penaltyDivisor": {
+      "default": 5,
+      "doc": "penaltyDivisor",
+      "max": 10000,
+      "min": 1,
+      "type": "int"
+    },
+    "releaseUntil": {
+      "default": 0.85,
+      "doc": "releaseUntil",
+      "max": 1,
+      "min": 0,
+      "type": "number"
+    }
+  }
+}

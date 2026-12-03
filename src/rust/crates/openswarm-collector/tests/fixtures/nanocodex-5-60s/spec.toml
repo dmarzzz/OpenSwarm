@@ -1,0 +1,26 @@
+# Five nanocodex agents in the commons world, through the gateway with a real provider and a hard cap.
+name = "nanocodex-5"
+
+[world]
+name = "commons"
+seed = 3
+duration_s = 300
+channels = { topology = "all", public = true, messageBudget = 10, maxChars = 200 }
+
+[agents]
+count = 5
+client = "nanocodex"
+model = "gpt-6-luna"
+episodes = 4
+
+[sandbox]
+kind = "apple"
+cpus = 2
+memory_mib = 1024
+
+[gateway]
+mode = "openai"
+key_file = "~/.config/lab-keys/openai.key"
+usd_per_agent = 0.25
+usd_total = 1.5
+rpm = 30

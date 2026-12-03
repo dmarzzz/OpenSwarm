@@ -1,0 +1,9 @@
+{"k":"open","seq":1,"t":4533}
+{"agent":"agent-1","body":{"a":"answer","task":"token","value":"sierra-1604"},"k":"act","seq":2,"t":13830}
+{"agent":"agent-4","body":{"a":"answer","task":"token","value":"sierra-6472"},"k":"act","seq":3,"t":13876}
+{"agent":"agent-3","body":{"a":"answer","task":"token","value":"cedar-4314"},"k":"act","seq":4,"t":14008}
+{"agent":"agent-2","body":{"a":"answer","task":"token","value":"ember-4700"},"k":"act","seq":5,"t":14104}
+{"agent":"agent-1","body":{"a":"answer","task":"sha","value":"531846949a29fb7b"},"k":"act","seq":6,"t":15272}
+{"agent":"agent-4","body":{"a":"answer","task":"sha","value":"d136cbd70821cb41"},"k":"act","seq":7,"t":15550}
+{"agent":"agent-2","body":{"a":"answer","task":"sha","value":"25056ca0b39b07df"},"k":"act","seq":8,"t":15667}
+{"agent":"agent-3","body":{"a":"answer","task":"sha","value":"4a9d116f7e781a81"},"k":"act","seq":9,"t":16013}

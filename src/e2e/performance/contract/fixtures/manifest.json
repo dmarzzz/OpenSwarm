@@ -1,0 +1,22 @@
+{
+  "schema": "openswarm.performance-fixtures/1",
+  "scope": "Local consumer contract only; A14 and native acceptance remain pending.",
+  "profile_digest": "sha256:7d3962f0df03c8a1d599e554bf6d3c867df995a45a6b5072ce484993618dd901",
+  "files": [
+    {
+      "path": "baseline.json",
+      "bytes": 517,
+      "digest": "sha256:ea49f0c4f880d2426fa46f932d77fead420be26a8381083d5cd739476d4a729d"
+    },
+    {
+      "path": "fixtures/expected-baseline.json",
+      "bytes": 247,
+      "digest": "sha256:44f0c359573e2e5339eb4d6b4d07ecbc6aee9183495c8a62793952e8e0d72e54"
+    },
+    {
+      "path": "fixtures/invalid-profiles.json",
+      "bytes": 1392,
+      "digest": "sha256:20b537c874025ebe264d4218daee131bc26066b7ff288e28c40a79e50661ebee"
+    }
+  ]
+}

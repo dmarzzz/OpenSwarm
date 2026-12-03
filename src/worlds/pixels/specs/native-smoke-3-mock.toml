@@ -1,0 +1,29 @@
+# pixels / native smoke: three mock-gateway agents on the native firecracker path, from the same kit
+# as any other world (the world drive is per run: src/docs/WORLD_DRIVES.md). No provider calls.
+name = "pixels-native-smoke-3-mock"
+
+[world]
+name = "../world/task.py:Pixels"
+seed = "pixels-20v20-alone"
+duration_s = 120
+standings_every_s = 10
+params = {size = 32, shared = false}
+budget = {actions = 60, perSecond = 1, burst = 3}
+channels = {topology = "none"}
+
+[agents]
+count = 3
+client = "nanocodex"
+model = "gpt-6-luna"
+episodes = 2
+episode_timeout_s = 120
+
+[sandbox]
+kind = "firecracker"
+start_parallel = 8
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

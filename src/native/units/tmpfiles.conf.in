@@ -1,0 +1,6 @@
+# tmpfiles.d/openswarm-@@RUN@@.conf: the run's socket and state directories, precreated by root
+# with narrow owner/group modes before any service starts. Each service binds its own sockets
+# inside its directory at ExecStart (no socket activation: a PID 1-created listener would show
+# uid 0 to the client's SO_PEERCRED check). Rendered from src/native/units/tmpfiles.conf.in.
+# Type Path Mode User Group Age Argument
+@@LINES@@

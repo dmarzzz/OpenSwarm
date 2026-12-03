@@ -1,0 +1,7 @@
+{
+  "api": 2,
+  "constraints": [],
+  "entry": "tictactoe:TicTacToe",
+  "name": "tictactoe",
+  "params": {}
+}

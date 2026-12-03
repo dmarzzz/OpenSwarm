@@ -1,0 +1,30 @@
+[package]
+name = "openswarm-provider"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "The live API's provider: serves openswarm.events/1 (host, watch, runs, events, stream, bundle) from what the collector wrote under <run>/live/."
+
+[dependencies]
+openswarm-collector.workspace = true
+bytes.workspace = true
+http-body.workspace = true
+http-body-util.workspace = true
+hyper.workspace = true
+hyper-util.workspace = true
+libc.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+sha2.workspace = true
+hex.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+openswarm-proto.workspace = true

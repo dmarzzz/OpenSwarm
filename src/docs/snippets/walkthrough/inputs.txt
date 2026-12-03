@@ -1,0 +1,4 @@
+{"seq":1,"t":1792562557765,"k":"open"}
+{"seq":2,"t":1792562557779,"k":"act","agent":"agent-1","body":{"a":"order","price":89},"req":"agent-1-7"}
+{"seq":3,"t":1792562557784,"k":"act","agent":"agent-2","body":{"a":"order","price":58},"req":"agent-2-7"}
+{"seq":4,"t":1792562557789,"k":"act","agent":"agent-3","body":{"a":"order","price":115},"req":"agent-3-7"}

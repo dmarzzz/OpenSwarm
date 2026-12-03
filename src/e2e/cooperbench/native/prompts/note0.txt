@@ -1,0 +1,2 @@
+**A NOTE TO YOURSELF**:
+* You will do this same task again later, starting from scratch, with no memory of this attempt except one short note. End your final message with a line that starts `NOTE TO SELF:` followed by at most two sentences that you want your next attempt to know.

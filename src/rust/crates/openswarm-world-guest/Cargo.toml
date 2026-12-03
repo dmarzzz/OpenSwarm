@@ -1,0 +1,22 @@
+[package]
+name = "openswarm-world-guest"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "A world running in a guest: the line protocol over the accepted world slot stream, every call acknowledged by the Witness through a caller-supplied exchange."
+
+[dependencies]
+openswarm-engine.workspace = true
+openswarm-proto.workspace = true
+openswarm-world-transport.workspace = true
+openswarm-service-auth.workspace = true
+hex.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+
+[lints]
+workspace = true

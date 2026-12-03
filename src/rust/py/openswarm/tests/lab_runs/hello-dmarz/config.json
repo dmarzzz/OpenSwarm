@@ -1,0 +1,9 @@
+{
+ "agents": [
+  "agent-1"
+ ],
+ "durationS": 60,
+ "seed": "hello",
+ "standingsEveryS": 10,
+ "task": "market"
+}

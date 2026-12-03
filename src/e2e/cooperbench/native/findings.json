@@ -1,0 +1,117 @@
+{
+ "talk0": [
+  "A modest gain with 8 agents: 13 of 24 features working, up from 10. No change with 4 agents (8 of 12 both times).",
+  "The agents did start talking to each other. On click with 8 agents, one agent proposed an order for the lines everyone needed, and the others replied that they agreed. In the original run there was not a single reply.",
+  "Less work was thrown out with 8 agents: 7 of 24 pieces, down from 11. It was not even across projects: click and jinja improved, dirty_equals got slightly worse (2 thrown out where there were none before).",
+  "Several agents invented a workaround nobody told them about: instead of editing the lines everyone needed, they put their feature in a separate block elsewhere in the file. That avoided clashes, but on click two of those features combined cleanly and then failed their tests.",
+  "What is still missing: no agent can check whether the combined result works, because they cannot see each other's code. They agree on a plan and then hope. Experiment 2 changes that.",
+  "Still far behind one agent working alone (22 of 24)."
+ ],
+ "share0": [
+  "The clashes almost disappeared, and the score did not improve. Across all six tests only 1 piece of work was thrown out, down from 10. But working features went from 13 to 9 of 24 with 8 agents, and from 8 to 9 of 12 with 4 agents.",
+  "The agents used the new tool a lot: every agent tried the combination at least once, and on click with 8 agents one agent tried it 19 times.",
+  "They used it to make the clash warning go away, not to make the product work. When the tool said two agents clashed, both moved their feature into a separate add-on block that wraps the original code from outside. That never clashes with anything.",
+  "Stacking those add-ons broke the product. On jinja with 8 agents everything combined cleanly and 0 of 8 features worked: eight add-ons wrapped the same function around each other until the program crashed in a loop.",
+  "The combined code was sitting there for them to test, and the instructions said the work only counts if it combines. They read 'combines' as 'no clash reported'. Agents also handed in at different times, so the early ones never saw the final combination.",
+  "It cost more: the 8-agent tests took 7 minutes on average and about three times the tokens of experiment 1.",
+  "The lesson: giving a team a measurement gets you a team that satisfies the measurement. Nobody on the team owned the question 'does the whole thing work?'. Experiment 3 gives that job to one agent."
+ ],
+ "int0": [
+  "The best team result so far with 8 builders: 16 of 24 features working, against 10, 13 and 9 in the earlier setups. With 4 builders nothing changed (8 of 12).",
+  "The builders stopped tiptoeing around each other. Had the old script combined their work, it would have thrown out 15 of the 24 pieces. The integrator used all of it.",
+  "The integrator did not merge so much as rebuild. It waited for the builders to hand in, read their work, and wrote one version of the code with every feature in it, then ran the project's tests. On click this took it about three minutes.",
+  "No stacked add-ons this time, and no crash loops. One agent owning the whole product removed the failure from experiment 2.",
+  "It cost less than experiment 2: about 7 minutes and 2.8 million tokens per 8-feature test.",
+  "Still well behind one agent working alone (22 of 24), which is also faster. The integrator is close to a solo agent that starts from eight rough drafts, and the drafts did not make it better than starting from nothing."
+ ],
+ "_summary": [
+  "Confirmed on three repetitions: five GPT-5.5 workers passed 28, 38 and 38 of 43 features; one GPT-5.5 worker passed 21, 22 and 26. The team won every pair, averaging 34.7 versus 23.0 correct features: 11.7 more, or 51% more relative to the solo average. This meets the predeclared target of all three wins and a mean gain of at least eight features. Experiment 13 contains every run ID and full score.",
+  "The work was all 43 features in five fixed Python projects. Each team worker owned a whole project without messages; the solo received all five. Both used medium reasoning, the same 300-second coding allowance per participant, a 65,536-token output ceiling and 1,000 total tool actions. The team had five times the aggregate agent CPU, memory and parallel coding allowances. This result concerns independent project work on this task set; it does not demonstrate a communication benefit or generalize from three repetitions to all coding tasks.",
+  "Mean game time was essentially equal: 289.2 seconds for teams and 288.9 for solos. The coding allowance begins after repository preparation; in-flight calls and submission can extend it. Fresh team hosts and already-warm control hosts used different artifact builds from the same pinned source, so these numbers do not establish an end-to-end startup speed advantage.",
+  "The quality gain cost more: standard cache-aware API estimates averaged $5.90 per premium team versus $2.45 per solo, about 2.4 times as much. The nine unique completed experiment 12/13 runs total $30.12 in estimated API usage, counting their shared solo controls once. Hosting, the retained build image, earlier campaigns and failed attempts are additional; this is not a reconciled total invoice. The interrupted duplicate-ID attempt has incomplete usage evidence and is not treated as free.",
+  "The cheaper-model comparison did not meet the larger-result target. Its GPT-5.4-mini teams scored 25, 26 and 19 versus premium solos 21, 22 and 26: two wins and one loss, with mean scores 23.3 and 23.0. Those accepted team runs used 31% fewer estimated API dollars, but their correctness advantage was not consistent. These are the same solo observations reused in experiment 13, not a second independent control set.",
+  "All nine executions were accepted with matching replay, and all 43 features per run have complete, error-free grading receipts. Resource audits found no observed workspace, memory or timeout failures; final-tool capture gaps and truncated tool outputs remain documented. The last premium team used an isolated download cache for grading jobs 2–5 after a same-image, same-version, same-test-outcome proof; test code and model-generated patches were unchanged. All six hosts used for these comparisons are independently verified gone.",
+  "Earlier results remain below, including the smaller original experiment 6 advantage, output-cap and startup failures, and experiment 7's resource-confounded solo comparisons. The three older 82-feature mini-team runs are now fully graded at 58, 63 and 59; the constrained solo environment prevents a clean advantage claim from that comparison. Failed attempts are retained, never converted into zero-feature scores. This campaign's model runs and preserved grading backlog are finished, and its rented hosts are verified gone. The larger 43-agent fragmentation experiment belongs to a separate ongoing investigation and is not part of this three-pair claim. The shared prebuilt image is retained for that work."
+ ],
+ "x4": [
+  "Neither change made the team win, separately or together. The team tied at best and lost in two of the four conditions.",
+  "Separate features, no deadline: a tie. Team 10 of 13, one agent 9 of 13.",
+  "Both changes together, the condition predicted to favour the team: an exact tie, 9 of 13 each.",
+  "A deadline did not hurt the single agent. With half its own time it scored 9 of 13 on the separate sets (the same as with unlimited time) and 11 of 13 on the overlapping sets (12 without). On the 8-feature tests it got 17 of 24 in half the time, against 8 of 24 for the team.",
+  "The reason: the single agent's unhurried time is mostly checking and polishing. Told it has a deadline, it writes the code first and skips the rest, and the code was already right or wrong by then. So 'half the time' does not mean 'half the work'.",
+  "Splitting the work did not make it faster either. Without a deadline the teams finished in about the same time as one agent, sometimes later. Each agent has to read the project before it can change anything, and on features this small that reading is most of the job. A team pays that cost once per member.",
+  "Which features pass depends mostly on the feature, not on who builds it. One dspy project got 1 of 3 in every condition, team or solo, deadline or not.",
+  "The 'overlapping' sets barely clashed at this size. With 3 or 4 agents and no deadline only 1 piece of work was thrown out. Clashing is a problem of 8 agents on one function, not of small teams.",
+  "One run per box, so differences of one feature mean nothing. The 8-feature deadline gap (17 against 8) is the only large difference here."
+ ],
+ "x5": [
+  "No team win. On score it is a tie: the team got 14, 13 and 14 of 16 without a deadline and 13, 14 and 15 with one; the single agent got 14, 14 and 14 without and 13, 13 and 14 with.",
+  "The team finished sooner, but not by much: about 5.1 minutes on average against 6.7 without a deadline, and 4.4 against 5.3 with one. Eight agents working at the same time saved one to two minutes.",
+  "The 5 minute deadline did not hurt the single agent. It reached all eight projects in time and scored the same as it did without a deadline.",
+  "The single agent used fewer tokens in most runs (1.8 to 3.6 million against 2.9 to 4.4 million for the team).",
+  "The same features failed for everyone: one feature in the dspy 8563 job failed in all 12 runs, and the datasets job lost one or two features in 11 of 12. Those are hard features, not team or single-agent mistakes.",
+  "Why the team gains so little: each job is about half a minute of real work for this model. Starting up and getting oriented costs about as much, so splitting the work eight ways has little left to save.",
+  "Fairness: same model, same feature descriptions, same wall-clock deadline. The team had eight machines and eight times the agent-minutes. One run per row; three repeats per setup."
+ ],
+ "x6_note": [
+  "We read the hidden-test output for every failed feature in the first six runs (26 failures). Most of the gap between the team and the single agent comes from luck, not from teamwork.",
+  "15 of the 26 failures are things the task description never asked for. Example: the test writes IsCreditCard[\"Visa\"], and the description never mentions that way of writing it. It failed in all six runs.",
+  "9 of the 26 are one line of code in click. The timeout feature breaks the tests of three other features unless the agent happens to add a small guard. Each run either adds it or does not: the team missed it in 1 run of 3, the single agent in 2 of 3. That alone is 3 of the 6 features between them.",
+  "Only 2 of the 26 are ordinary bugs that a careful reviewer could have caught.",
+  "One real difference: single agents doing 24 features skipped a check for unsupported hash names in all three runs; team agents added it in all three. An agent with less on its plate did slightly more thorough work.",
+  "So with this model on these tasks there is very little left for a better-organised team to fix. Six more pairs of the same test are running and are listed above as they are graded."
+ ],
+ "x7": [
+  "Preliminary: grading and repeated trials are still in progress. No confirmed advantage is claimed.",
+  "The accepted deadline teams handed in their work in 6.6–6.9 minutes of game time. The 600-second coding allowance excludes some preparation and submission time.",
+  "Important limitation: the accepted deadline solo runs r1114-184602 and r1114-195140 filled their 2 GiB workspaces while coding. Their recorded tool outputs show failed file writes and recovery work; the corresponding teams did not show these resource errors. The scores remain test results, but their gap cannot isolate reasoning quality or the effect of dividing work.",
+  "Other solo attempts failed from a separate 4 GiB episode-memory limit or workspace exhaustion. The original no-deadline solo finished model work after about 9.5 minutes but never handed in a patch. These are execution failures, not zero-feature scores or evidence of slow reasoning; retries must remain in the attempt and cost record.",
+  "Fairness: same model and feature descriptions, but 13 workers have 13 times the aggregate agent resources. Team action allowance totals 1300 versus 4100 for the solo. The first accepted deadline team used an estimated $15.92 in API calls versus $6.77 for its solo, excluding hosting and failed attempts. A clean comparison needs enough workspace for the solo to perform the assigned work."
+ ],
+ "x9": [
+  "All six runs are graded. The teams have 50, 53 and 51 of 58 features working (89%). The single agents have 31, 36 and 35 (59%). The worst team is 14 features ahead of the best single agent.",
+  "The reason is visible in what the agents did. A single agent runs about 30 commands and then says it is done, whether it has 16 features or 58. With 58 features that is about half a command per feature, and two of the three single agents never ran a test.",
+  "Each team member runs 12 to 24 commands on its own project, so the team ran 148 to 174 commands and 29 to 34 test runs on the same 58 features.",
+  "Across experiments the pattern is steady. With 16 features one agent ran 34 to 44 commands and tied the team. With 24 features it ran 22 to 27 and scored 76% against the team's 84%. With 58 it ran 30 to 37 and scored 59% against 89%.",
+  "So the team does not win by talking or by being faster. It wins because each agent brings its own share of effort, and one agent does not work harder when it is given more.",
+  "The single agent was not short of budget: it was allowed 4,000 actions and had no deadline. It finished in 7 to 9 minutes; the teams took 6 to 7.",
+  "About two thirds of the single agent's lost features come from two mistakes it made in all three runs: one line in click that breaks six features' tests, and a change in one dspy project that breaks two tests the project already had. The team's agents avoided both in every run.",
+  "The team used about twice the tokens (6.7 to 9.2 million against 4.4 to 6.0 million). This is not an equal-cost comparison.",
+  "Experiment 10 asks whether one sentence of instruction makes the single agent do the work."
+ ],
+ "x10": [
+  "All six runs are graded. With the instruction the teams have 52, 47 and 40 of 58 features working. The single agents have 32, 35 and 35.",
+  "The instruction did not help the single agent. Without it the scores were 31, 36 and 35. It ran about the same number of commands (30, 42 and 29, against 30, 31 and 37) and made the same two mistakes in every run.",
+  "It did run a few tests this time (4 to 6 test runs, against 0, 0 and 6) and still handed in work that breaks tests the project already had.",
+  "The team stayed ahead in every run, but its scores spread out (52, 47, 40, against 50, 53, 51 without the instruction). In two runs one team member changed how an existing function reports its results and lost all six features in its project. Three runs cannot tell whether the instruction caused that or it was chance.",
+  "Scores here move in blocks: one mistake in a project fails every feature that shares its tests. A team's score depends on none of its members having a bad run.",
+  "So the gap is not fixed by this instruction. One agent's effort stays about the same even when it is told the work is judged feature by feature and there is no time limit.",
+  "Fairness: same model, same feature descriptions, same instruction for everyone. The team used about 10 million tokens against 4 to 7 million, on eight machines."
+ ],
+ "x11": [
+  "First round, one run per cell. Silent agents got 8 of 43 features working. With messages it was 22, with messages and the trial-merge tool 19, and with an integrator 33.",
+  "Silent: 33 of the 43 changes collided with a change already merged and were thrown away. This repeats the 43-agent run of the night before (7 of 43).",
+  "Messages: agents sent about five messages each to every teammate, mostly plans and line ranges. Collisions fell to 15. On click, where all twelve features add an option to the same function, 11 of 12 changes still collided and the score stayed at 1 of 12.",
+  "Trial-merge tool: 41 of 43 changes merged, and the score went down. Agents avoided collisions by putting their feature in a wrapper around the shared function instead of editing it. Twelve wrappers merge cleanly and do not work: 0 of 12 on click, using 19 million tokens, the most of any run. The team improved the thing it could measure.",
+  "Integrator: the best team setup on every project (top or joint top). The automatic merge would have thrown away 26 of the 43 changes; the integrator read them and wrote them into one program.",
+  "Against one agent building each whole project alone it is a tie on this round: the integrator teams got 33 of 43, the single agents 32 (click 6 against 11, jinja 10 against 10, dirty_equals 7 against 7, dspy 8563 4 against 4, dspy 8635 6 against 0). Cooperation recovered what splitting lost; it did not beat working alone. The integrator teams used 13.8 million tokens against about 6 million for the five single agents. Experiment 12 repeats both three times and finds the single agents ahead.",
+  "Cooperation costs time and tokens. A median silent run took 2.8 minutes of work, an integrator run 6.7. The five trial-merge runs used 34 million tokens against 10 million for silent.",
+  "Limits: one run per cell, so the order of the setups needs repeating before it counts. No deadline was set, unlike the 5-minute runs of the night before."
+ ],
+ "x12": [
+  "All runs are graded. Giving the integrator more authority changed nothing: plain integrator 33, 33 and 32 of 43 over three runs; integrator who also leads 33; lead who also assigns the work 34. In the recorded messages the leads announced a shared design early and then wrote the combined version themselves, as the plain integrator does.",
+  "Letting the team re-divide the work itself scored 26 of 43, between plain messages (22) and any setup with one owner (32 to 34). On click the team picked a single owner within a minute without being told to: one agent offered to write a combined version, the others agreed, and it scored 6 of 12, the same as every integrator team.",
+  "One agent building each whole project alone scored 32, 39 and 39 of 43 over three runs. The integrator teams scored 33, 33 and 32. On three runs each, the single agents are ahead by about 4 features on average, and they used less than half the tokens (about 6 million against 14 million a run).",
+  "The whole difference is click. There the single agents scored 11, 11 and 12 of 12 and every team with an owner scored exactly 6, failing the same six features each time. The cause is one line: the combined code reads the editor process's ID without checking that it exists, and six other features' hidden tests use a stand-in process that has none. Without click the two are level: 27, 27 and 26 for the integrator teams against 21, 28 and 27 for the single agents.",
+  "The single agent is the less steady of the two away from click: its three runs on dspy 8635 were 0, 6 and 6, while the integrator teams scored 6 every time.",
+  "Limits: the three new setups have one run each. The agents' messages go to every teammate; a version where builders can only talk to the lead was not run. During these runs the model account ran out of credit for about ten minutes and the network dropped once; the runs that failed for those reasons were rerun and are not counted."
+ ],
+ "x13": [
+  "All 30 runs are graded. Added over the ten chains, the first attempts got 70 of 86 features working, the second attempts 75 and the third 73. That is no clear gain from the note.",
+  "Most chains moved by one feature or not at all. Jinja went 9, 10, 10 in both chains. The two dspy 8635 chains were 6, 6, 6: no room to improve. Dirty_equals went 7, 6, 6 in one chain and 6, 6, 8 in the other, on nearly identical notes.",
+  "The one large jump is luck. One click chain went 6, 11, 11, but the other click chain started at 12 with no note at all. Click has a single trap that costs six features, and an agent either falls into it or does not; neither note mentions it, because the agent cannot see the hidden tests that expose it.",
+  "One chain got steadily worse: dspy 8563 went 5, 4, 0. Its note told the next attempt to keep a workaround because the old visible tests seemed to need it. The third attempt kept it, and every feature then failed the hidden tests on the output shape that workaround produces. A note passes on what the agent believed, right or wrong.",
+  "What agents choose to write: where the work is (which file and class), one compatibility decision, and which failing tests to ignore. By the third attempt most notes repeat the note they were given with one detail added.",
+  "Limits: two chains per project, one model, single agents only. Each agent was told in advance it would repeat the task, which may itself change the first attempt. A team version, where each member keeps its own note, needs a change to the agent program and was not run."
+ ]
+}

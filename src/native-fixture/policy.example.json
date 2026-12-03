@@ -1,0 +1,161 @@
+{
+  "policy": {
+    "reviewed_kernel_releases": [
+      "6.8.0-142-generic"
+    ],
+    "cpu_overcommit": 4
+  },
+  "sibling_cpu_reservations": [],
+  "services": {
+    "edge": {
+      "cgroup": "/openswarm.slice/openswarm-native3.slice/openswarm-native3-edge.slice",
+      "cpu": {
+        "quota_us": 100000,
+        "period_us": 100000
+      },
+      "memory_bytes": 1073741824,
+      "pids": 128,
+      "nofile": 4096,
+      "fd_topology": "pids_times_nofile",
+      "disk": {
+        "bounded_files": [
+          {
+            "name": "retained-evidence",
+            "cap_bytes": 268435456
+          }
+        ]
+      }
+    },
+    "world": {
+      "cgroup": "/openswarm.slice/openswarm-native3.slice/openswarm-native3-world.slice",
+      "cpu": {
+        "quota_us": 100000,
+        "period_us": 100000
+      },
+      "memory_bytes": 1073741824,
+      "pids": 128,
+      "nofile": 1024,
+      "fd_topology": "pids_times_nofile",
+      "disk": {
+        "bounded_files": [
+          {
+            "name": "retained-evidence",
+            "cap_bytes": 268435456
+          }
+        ]
+      }
+    },
+    "gateway": {
+      "cgroup": "/openswarm.slice/openswarm-native3.slice/openswarm-native3-gateway.slice",
+      "cpu": {
+        "quota_us": 100000,
+        "period_us": 100000
+      },
+      "memory_bytes": 1073741824,
+      "pids": 128,
+      "nofile": 4096,
+      "fd_topology": "pids_times_nofile",
+      "disk": {
+        "bounded_files": [
+          {
+            "name": "retained-evidence",
+            "cap_bytes": 268435456
+          }
+        ]
+      }
+    },
+    "witness": {
+      "cgroup": "/openswarm.slice/openswarm-native3.slice/openswarm-native3-witness.slice",
+      "cpu": {
+        "quota_us": 50000,
+        "period_us": 100000
+      },
+      "memory_bytes": 1073741824,
+      "pids": 64,
+      "nofile": 1024,
+      "fd_topology": "pids_times_nofile",
+      "disk": {
+        "bounded_files": [
+          {
+            "name": "retained-evidence",
+            "cap_bytes": 4294967296
+          }
+        ]
+      }
+    },
+    "coordinator": {
+      "cgroup": "/openswarm.slice/openswarm-native3.slice/openswarm-native3-coordinator.slice",
+      "cpu": {
+        "quota_us": 50000,
+        "period_us": 100000
+      },
+      "memory_bytes": 536870912,
+      "pids": 64,
+      "nofile": 1024,
+      "fd_topology": "pids_times_nofile",
+      "disk": {
+        "bounded_files": [
+          {
+            "name": "retained-evidence",
+            "cap_bytes": 67108864
+          }
+        ]
+      }
+    },
+    "observer": {
+      "cgroup": "/openswarm.slice/openswarm-native3.slice/openswarm-native3-observer.slice",
+      "cpu": {
+        "quota_us": 50000,
+        "period_us": 100000
+      },
+      "memory_bytes": 536870912,
+      "pids": 64,
+      "nofile": 1024,
+      "fd_topology": "pids_times_nofile",
+      "disk": {
+        "bounded_files": [
+          {
+            "name": "retained-evidence",
+            "cap_bytes": 268435456
+          }
+        ]
+      }
+    },
+    "helper": {
+      "cgroup": "/openswarm.slice/openswarm-native3.slice/openswarm-native3-helper.slice",
+      "cpu": {
+        "quota_us": 100000,
+        "period_us": 100000
+      },
+      "memory_bytes": 536870912,
+      "pids": 256,
+      "nofile": 8192,
+      "fd_topology": "pids_times_nofile",
+      "disk": {
+        "bounded_files": [
+          {
+            "name": "retained-evidence",
+            "cap_bytes": 67108864
+          }
+        ]
+      }
+    }
+  },
+  "kernel": {
+    "cpu": {
+      "quota_us": 100000,
+      "period_us": 100000
+    },
+    "memory_bytes": 4294967296,
+    "pids": 1024,
+    "fds": 65536,
+    "disk_bytes": 1073741824
+  },
+  "helper_limits": {
+    "facts_per_guest": 4000,
+    "fact_bytes_per_guest": 8388608
+  },
+  "registered_builtin_world": true,
+  "status": "Example uses run id native3; C9 must use these seven reservations and enforce the named disk writer caps before registration.",
+  "sibling_reservation_provenance": "Declared by root coordinator: dedicated worker has no other workload CPU reservations; build jobs stop before guest/performance runs."
+}

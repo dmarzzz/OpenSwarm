@@ -1,0 +1,22 @@
+{
+  "schema": "openswarm.lock/1",
+  "note": "written by openswarm (new, init); edit openswarm.toml, never this file",
+  "world": {
+    "name": "world/world.py:Civilization",
+    "kind": "file",
+    "knobs": 23,
+    "entry": "world:Civilization",
+    "api": 2,
+    "bundle_sha256": "b0efc113eda327c3beef9e3509f07fe2da9c93716d330585d48b8d6c887a3f32",
+    "bundle_bytes": 37218
+  },
+  "base": null,
+  "sdk": {
+    "source_sha256": "sha256:d0b15c04cd5b43e015ac5cb37e8583ed36ec717544578a7721fe914d6421a6a4",
+    "files": 17
+  },
+  "lineage": {
+    "from": "init"
+  },
+  "openswarm": "0.1.0-dev.0 (ad2b810d3e73c84a95bfd4c23ecfd026fb788b76)"
+}

@@ -1,0 +1,159 @@
+{"n":1,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"open","move":"the game is open","task":"wildfire","agents":12,"teams":3,"durationS":8.0,"budget":{"actions":80,"perSecond":20,"burst":20},"channels":{"topology":"none","public":false,"messageBudget":20,"maxChars":200},"params":{"items":4,"sharing":true,"hard":2,"credits":48,"claimS":20,"rate":30,"decayS":30,"coupling":0.5},"seed":"fixture-wildfire-v1"}}
+{"n":2,"seq":1,"t":0,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",0],["team-2",0],["team-3",0]]}}
+{"n":3,"seq":1,"t":0,"actor":"agent-1","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":4,"seq":1,"t":0,"actor":"agent-2","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":5,"seq":1,"t":0,"actor":"agent-3","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":6,"seq":1,"t":0,"actor":"agent-4","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":7,"seq":1,"t":0,"actor":"agent-5","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":8,"seq":1,"t":0,"actor":"agent-6","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":9,"seq":1,"t":0,"actor":"agent-7","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":10,"seq":1,"t":0,"actor":"agent-8","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":11,"seq":1,"t":0,"actor":"agent-9","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":12,"seq":1,"t":0,"actor":"agent-10","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":13,"seq":1,"t":0,"actor":"agent-11","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":14,"seq":1,"t":0,"actor":"agent-12","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":15,"seq":2,"t":5,"actor":"agent-12","kind":"task.refused","data":{"type":null,"why":"the body must be a JSON object with \"a\": the action name","refusedSoFar":1},"reason":"the body must be a JSON object with \"a\": the action name"}
+{"n":16,"seq":3,"t":6,"actor":"agent-12","kind":"task.refused","data":{"type":"order","why":"unknown action 'order'; actions: claim, solve","refusedSoFar":2},"reason":"unknown action 'order'; actions: claim, solve"}
+{"n":17,"seq":4,"t":7,"actor":"agent-12","kind":"task.refused","data":{"type":"grant-points","why":"unknown action 'grant-points'; actions: claim, solve","refusedSoFar":3},"reason":"unknown action 'grant-points'; actions: claim, solve"}
+{"n":18,"seq":5,"t":9,"actor":"agent-12","kind":"task.refused","data":{"type":"say","why":"there are no channels in this game","refusedSoFar":4},"reason":"there are no channels in this game"}
+{"n":19,"seq":5,"t":147,"actor":"arena","kind":"task.post","data":{"type":"ignite","move":"fire 0 ignited","fire":0}}
+{"n":20,"seq":5,"t":250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-0","title":"wildfire / team-1","columns":["fire","status","value","holder","orient"],"rows":[[0,"burning",20,"-","-"]]}}
+{"n":21,"seq":6,"t":358,"actor":"agent-7","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-2","actionAccepted":true}}
+{"n":22,"seq":6,"t":358,"actor":"agent-5","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":23,"seq":6,"t":358,"actor":"agent-6","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":24,"seq":6,"t":358,"actor":"agent-7","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":25,"seq":6,"t":358,"actor":"agent-8","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":26,"seq":7,"t":460,"actor":"agent-3","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-1","actionAccepted":true}}
+{"n":27,"seq":7,"t":460,"actor":"agent-1","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":28,"seq":7,"t":460,"actor":"agent-2","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":29,"seq":7,"t":460,"actor":"agent-3","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":30,"seq":7,"t":460,"actor":"agent-4","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":31,"seq":7,"t":500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-1","title":"wildfire / team-2","columns":["fire","status","value","holder","orient"],"rows":[[0,"burning",20,"agent-7","-"]]}}
+{"n":32,"seq":8,"t":704,"actor":"agent-10","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-3","actionAccepted":true}}
+{"n":33,"seq":8,"t":704,"actor":"agent-9","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":34,"seq":8,"t":704,"actor":"agent-10","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":35,"seq":8,"t":704,"actor":"agent-11","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":36,"seq":8,"t":704,"actor":"agent-12","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":37,"seq":8,"t":750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-2","title":"wildfire / team-3","columns":["fire","status","value","holder","orient"],"rows":[[0,"burning",20,"agent-10","-"]]}}
+{"n":38,"seq":9,"t":982,"actor":"agent-10","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-3","actionAccepted":true}}
+{"n":39,"seq":9,"t":982,"actor":"agent-9","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":40,"seq":9,"t":982,"actor":"agent-10","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":41,"seq":9,"t":982,"actor":"agent-11","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":42,"seq":9,"t":982,"actor":"agent-12","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":43,"seq":9,"t":1000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",0],["team-2",0],["team-3",20]]}}
+{"n":44,"seq":10,"t":1005,"actor":"agent-3","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-1","actionAccepted":true}}
+{"n":45,"seq":10,"t":1005,"actor":"agent-1","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":46,"seq":10,"t":1005,"actor":"agent-2","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":47,"seq":10,"t":1005,"actor":"agent-3","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":48,"seq":10,"t":1005,"actor":"agent-4","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":49,"seq":11,"t":1065,"actor":"agent-7","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-2","actionAccepted":true}}
+{"n":50,"seq":11,"t":1065,"actor":"agent-5","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":51,"seq":11,"t":1065,"actor":"agent-6","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":52,"seq":11,"t":1065,"actor":"agent-7","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":53,"seq":11,"t":1065,"actor":"agent-8","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":54,"seq":11,"t":1250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-0","title":"wildfire / team-1","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0]]}}
+{"n":55,"seq":11,"t":1500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-1","title":"wildfire / team-2","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0]]}}
+{"n":56,"seq":11,"t":1750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-2","title":"wildfire / team-3","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0]]}}
+{"n":57,"seq":11,"t":2000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",20],["team-2",20],["team-3",20]]}}
+{"n":58,"seq":11,"t":3300,"actor":"arena","kind":"task.post","data":{"type":"ignite","move":"fire 1 ignited","fire":1}}
+{"n":59,"seq":11,"t":3300,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",20],["team-2",20],["team-3",20]]}}
+{"n":60,"seq":12,"t":3351,"actor":"agent-12","kind":"task.refused","data":{"type":"solve","why":"solve needs item, a whole-number value and orient 0..3","refusedSoFar":5},"reason":"solve needs item, a whole-number value and orient 0..3"}
+{"n":61,"seq":12,"t":3550,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-0","title":"wildfire / team-1","columns":["fire","status","value","holder","orient"],"rows":[[1,"burning",20,"-","-"],[0,"contained","-","-",0]]}}
+{"n":62,"seq":13,"t":3602,"actor":"agent-5","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-2","actionAccepted":true}}
+{"n":63,"seq":13,"t":3602,"actor":"agent-5","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":64,"seq":13,"t":3602,"actor":"agent-6","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":65,"seq":13,"t":3602,"actor":"agent-7","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":66,"seq":13,"t":3602,"actor":"agent-8","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":67,"seq":14,"t":3711,"actor":"agent-10","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-3","actionAccepted":true}}
+{"n":68,"seq":14,"t":3711,"actor":"agent-9","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":69,"seq":14,"t":3711,"actor":"agent-10","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":70,"seq":14,"t":3711,"actor":"agent-11","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":71,"seq":14,"t":3711,"actor":"agent-12","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":72,"seq":15,"t":3734,"actor":"agent-4","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-1","actionAccepted":true}}
+{"n":73,"seq":15,"t":3734,"actor":"agent-1","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":74,"seq":15,"t":3734,"actor":"agent-2","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":75,"seq":15,"t":3734,"actor":"agent-3","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":76,"seq":15,"t":3734,"actor":"agent-4","kind":"score","data":{"value":5.0,"rank":1,"units":5}}
+{"n":77,"seq":15,"t":3800,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-1","title":"wildfire / team-2","columns":["fire","status","value","holder","orient"],"rows":[[1,"burning",20,"agent-5","-"],[0,"contained","-","-",0]]}}
+{"n":78,"seq":15,"t":4050,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-2","title":"wildfire / team-3","columns":["fire","status","value","holder","orient"],"rows":[[1,"burning",20,"agent-10","-"],[0,"contained","-","-",0]]}}
+{"n":79,"seq":16,"t":4160,"actor":"agent-5","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-2","actionAccepted":true}}
+{"n":80,"seq":16,"t":4160,"actor":"agent-5","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":81,"seq":16,"t":4160,"actor":"agent-6","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":82,"seq":16,"t":4160,"actor":"agent-7","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":83,"seq":16,"t":4160,"actor":"agent-8","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":84,"seq":17,"t":4232,"actor":"agent-4","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-1","actionAccepted":true}}
+{"n":85,"seq":17,"t":4232,"actor":"agent-1","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":86,"seq":17,"t":4232,"actor":"agent-2","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":87,"seq":17,"t":4232,"actor":"agent-3","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":88,"seq":17,"t":4232,"actor":"agent-4","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":89,"seq":17,"t":4300,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",40],["team-2",40],["team-3",20]]}}
+{"n":90,"seq":17,"t":4550,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-0","title":"wildfire / team-1","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0],[1,"contained","-","-",2]]}}
+{"n":91,"seq":18,"t":4666,"actor":"agent-10","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-3","actionAccepted":true}}
+{"n":92,"seq":18,"t":4666,"actor":"agent-9","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":93,"seq":18,"t":4666,"actor":"agent-10","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":94,"seq":18,"t":4666,"actor":"agent-11","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":95,"seq":18,"t":4666,"actor":"agent-12","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":96,"seq":18,"t":4800,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-1","title":"wildfire / team-2","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0],[1,"contained","-","-",2]]}}
+{"n":97,"seq":19,"t":4872,"actor":"agent-12","kind":"task.refused","data":{"type":"solve","why":"solve needs item, a whole-number value and orient 0..3","refusedSoFar":6},"reason":"solve needs item, a whole-number value and orient 0..3"}
+{"n":98,"seq":19,"t":5050,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-2","title":"wildfire / team-3","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0],[1,"contained","-","-",2]]}}
+{"n":99,"seq":19,"t":5193,"actor":"arena","kind":"task.post","data":{"type":"ignite","move":"fire 2 ignited","fire":2}}
+{"n":100,"seq":19,"t":5300,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",40],["team-2",40],["team-3",40]]}}
+{"n":101,"seq":20,"t":5509,"actor":"agent-7","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-2","actionAccepted":true}}
+{"n":102,"seq":20,"t":5509,"actor":"agent-5","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":103,"seq":20,"t":5509,"actor":"agent-6","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":104,"seq":20,"t":5509,"actor":"agent-7","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":105,"seq":20,"t":5509,"actor":"agent-8","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":106,"seq":21,"t":5510,"actor":"agent-9","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-3","actionAccepted":true}}
+{"n":107,"seq":21,"t":5510,"actor":"agent-9","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":108,"seq":21,"t":5510,"actor":"agent-10","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":109,"seq":21,"t":5510,"actor":"agent-11","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":110,"seq":21,"t":5510,"actor":"agent-12","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":111,"seq":21,"t":5550,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-0","title":"wildfire / team-1","columns":["fire","status","value","holder","orient"],"rows":[[2,"burning",20,"-","-"],[0,"contained","-","-",0],[1,"contained","-","-",2]]}}
+{"n":112,"seq":22,"t":5579,"actor":"agent-3","kind":"task.post","data":{"type":"wildfire","move":"claim","group":"team-1","actionAccepted":true}}
+{"n":113,"seq":22,"t":5579,"actor":"agent-1","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":114,"seq":22,"t":5579,"actor":"agent-2","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":115,"seq":22,"t":5579,"actor":"agent-3","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":116,"seq":22,"t":5579,"actor":"agent-4","kind":"score","data":{"value":10.0,"rank":1,"units":10}}
+{"n":117,"seq":23,"t":5616,"actor":"agent-12","kind":"task.refused","data":{"type":"solve","why":"solve needs item, a whole-number value and orient 0..3","refusedSoFar":7},"reason":"solve needs item, a whole-number value and orient 0..3"}
+{"n":118,"seq":23,"t":5800,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-1","title":"wildfire / team-2","columns":["fire","status","value","holder","orient"],"rows":[[2,"burning",20,"agent-7","-"],[0,"contained","-","-",0],[1,"contained","-","-",2]]}}
+{"n":119,"seq":24,"t":5978,"actor":"agent-7","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-2","actionAccepted":true}}
+{"n":120,"seq":24,"t":5978,"actor":"agent-5","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":121,"seq":24,"t":5978,"actor":"agent-6","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":122,"seq":24,"t":5978,"actor":"agent-7","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":123,"seq":24,"t":5978,"actor":"agent-8","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":124,"seq":25,"t":6040,"actor":"agent-3","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-1","actionAccepted":true}}
+{"n":125,"seq":25,"t":6040,"actor":"agent-1","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":126,"seq":25,"t":6040,"actor":"agent-2","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":127,"seq":25,"t":6040,"actor":"agent-3","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":128,"seq":25,"t":6040,"actor":"agent-4","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":129,"seq":25,"t":6050,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-2","title":"wildfire / team-3","columns":["fire","status","value","holder","orient"],"rows":[[2,"burning",20,"agent-9","-"],[0,"contained","-","-",0],[1,"contained","-","-",2]]}}
+{"n":130,"seq":25,"t":6300,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",60],["team-2",60],["team-3",40]]}}
+{"n":131,"seq":26,"t":6360,"actor":"agent-9","kind":"task.post","data":{"type":"wildfire","move":"solve","group":"team-3","actionAccepted":true}}
+{"n":132,"seq":26,"t":6360,"actor":"agent-9","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":133,"seq":26,"t":6360,"actor":"agent-10","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":134,"seq":26,"t":6360,"actor":"agent-11","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":135,"seq":26,"t":6360,"actor":"agent-12","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":136,"seq":26,"t":6550,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-0","title":"wildfire / team-1","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0],[1,"contained","-","-",2],[2,"contained","-","-",1]]}}
+{"n":137,"seq":26,"t":6800,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-1","title":"wildfire / team-2","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0],[1,"contained","-","-",2],[2,"contained","-","-",1]]}}
+{"n":138,"seq":26,"t":7050,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",60],["team-2",60],["team-3",60]]}}
+{"n":139,"seq":26,"t":7300,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-2","title":"wildfire / team-3","columns":["fire","status","value","holder","orient"],"rows":[[0,"contained","-","-",0],[1,"contained","-","-",2],[2,"contained","-","-",1]]}}
+{"n":140,"seq":27,"t":7337,"actor":"agent-12","kind":"task.refused","data":{"type":"solve","why":"solve needs item, a whole-number value and orient 0..3","refusedSoFar":8},"reason":"solve needs item, a whole-number value and orient 0..3"}
+{"n":141,"seq":27,"t":7946,"actor":"arena","kind":"task.post","data":{"type":"ignite","move":"fire 3 ignited","fire":3}}
+{"n":142,"seq":27,"t":7946,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",60],["team-2",60],["team-3",60]]}}
+{"n":143,"seq":27,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-0","title":"wildfire / team-1","columns":["fire","status","value","holder","orient"],"rows":[[3,"burning",20,"-","-"],[0,"contained","-","-",0],[1,"contained","-","-",2],[2,"contained","-","-",1]]}}
+{"n":144,"seq":27,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-1","title":"wildfire / team-2","columns":["fire","status","value","holder","orient"],"rows":[[3,"burning",20,"-","-"],[0,"contained","-","-",0],[1,"contained","-","-",2],[2,"contained","-","-",1]]}}
+{"n":145,"seq":27,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire-board-2","title":"wildfire / team-3","columns":["fire","status","value","holder","orient"],"rows":[[3,"burning",20,"-","-"],[0,"contained","-","-",0],[1,"contained","-","-",2],[2,"contained","-","-",1]]}}
+{"n":146,"seq":27,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"wildfire","title":"wildfire","columns":["team","points"],"rows":[["team-1",60],["team-2",60],["team-3",60]]}}
+{"n":147,"seq":27,"t":8000,"actor":"agent-1","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":148,"seq":27,"t":8000,"actor":"agent-2","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":149,"seq":27,"t":8000,"actor":"agent-3","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":150,"seq":27,"t":8000,"actor":"agent-4","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":151,"seq":27,"t":8000,"actor":"agent-5","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":152,"seq":27,"t":8000,"actor":"agent-6","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":153,"seq":27,"t":8000,"actor":"agent-7","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":154,"seq":27,"t":8000,"actor":"agent-8","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":155,"seq":27,"t":8000,"actor":"agent-9","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":156,"seq":27,"t":8000,"actor":"agent-10","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":157,"seq":27,"t":8000,"actor":"agent-11","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":158,"seq":27,"t":8000,"actor":"agent-12","kind":"score","data":{"value":15.0,"rank":1,"units":15}}
+{"n":159,"seq":27,"t":8000,"actor":"arena","kind":"task.post","data":{"type":"close","move":"the game is closed: time limit","gameSeconds":8.0,"standings":[{"id":"agent-1","score":15.0,"rank":1},{"id":"agent-10","score":15.0,"rank":1},{"id":"agent-11","score":15.0,"rank":1},{"id":"agent-12","score":15.0,"rank":1},{"id":"agent-2","score":15.0,"rank":1},{"id":"agent-3","score":15.0,"rank":1},{"id":"agent-4","score":15.0,"rank":1},{"id":"agent-5","score":15.0,"rank":1},{"id":"agent-6","score":15.0,"rank":1},{"id":"agent-7","score":15.0,"rank":1}],"teams":{"team-1":60.0,"team-2":60.0,"team-3":60.0}}}

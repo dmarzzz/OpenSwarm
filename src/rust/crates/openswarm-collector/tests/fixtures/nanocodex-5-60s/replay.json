@@ -1,0 +1,17 @@
+{
+  "match": true,
+  "events": 236,
+  "inputs": 105,
+  "world": [
+    "/home/operator/.local/bin/uv",
+    "run",
+    "--frozen",
+    "--quiet",
+    "--project",
+    "/home/operator/OpenSwarm-claude/py/openswarm",
+    "python",
+    "-m",
+    "openswarm.host",
+    "commons"
+  ]
+}

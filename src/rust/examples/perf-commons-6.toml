@@ -1,0 +1,25 @@
+# Six nanocodex agents in the commons world, through the gateway with a real provider and a hard cap; perf matrix spec (src/reports/live-api-perf-2026-10-14).
+name = "perf-commons-6"
+
+[world]
+name = "commons"
+seed = 3
+duration_s = 180
+channels = { topology = "all", public = true, messageBudget = 10, maxChars = 200 }
+
+[agents]
+count = 6
+client = "nanocodex"
+model = "gpt-6-luna"
+episodes = 4
+
+[sandbox]
+kind = "apple"
+image = "openswarm-guest:live"
+cpus = 2
+memory_mib = 1024
+
+[gateway]
+mode = "openai"
+key_file = "~/.config/openswarm/openai.key"
+rpm = 30

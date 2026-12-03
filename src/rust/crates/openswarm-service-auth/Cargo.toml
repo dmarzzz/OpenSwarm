@@ -1,0 +1,16 @@
+[package]
+name = "openswarm-service-auth"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Explicit kernel peer-UID authentication for OpenSwarm host services."
+
+[dependencies]
+libc.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+
+[lints]
+workspace = true

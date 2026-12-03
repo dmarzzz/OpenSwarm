@@ -1,0 +1,2 @@
+road-trust: openswarm.toml + openswarm.lock (world world/task.py:MapNet, 19 knobs, api 2, bundle 4b9dd576a5f4)
+next: cd road-trust && openswarm params, edit openswarm.toml, openswarm check, openswarm play

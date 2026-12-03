@@ -1,0 +1,729 @@
+{
+ "schema": "openswarm.lab-measures/1",
+ "source": "lab experiment measures recall-memory-10 --json, 2026-10-14 (money fields removed)",
+ "experiment": "recall-memory-10",
+ "arms": [
+  {
+   "arm": "none",
+   "runs": 1,
+   "valid": 1,
+   "verdicts": {
+    "pass": 1
+   },
+   "measures": {
+    "recall": {
+     "n": 1,
+     "mean": 20,
+     "min": 20,
+     "max": 20,
+     "sd": null
+    },
+    "recall of facts another agent saw": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "recall of own facts": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "questions answered": {
+     "n": 1,
+     "mean": 20,
+     "min": 20,
+     "max": 20,
+     "sd": null
+    },
+    "facts shared": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "facts asked for": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "mean score": {
+     "n": 1,
+     "mean": 4,
+     "min": 4,
+     "max": 4,
+     "sd": null
+    },
+    "competitors that acted": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "competitors not ready": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay event mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay score mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "model calls": {
+     "n": 1,
+     "mean": 541,
+     "min": 541,
+     "max": 541,
+     "sd": null
+    }
+   },
+   "allRuns": {
+    "recall": {
+     "n": 1,
+     "mean": 20,
+     "min": 20,
+     "max": 20,
+     "sd": null
+    },
+    "recall of facts another agent saw": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "recall of own facts": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "questions answered": {
+     "n": 1,
+     "mean": 20,
+     "min": 20,
+     "max": 20,
+     "sd": null
+    },
+    "facts shared": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "facts asked for": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "mean score": {
+     "n": 1,
+     "mean": 4,
+     "min": 4,
+     "max": 4,
+     "sd": null
+    },
+    "competitors that acted": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "competitors not ready": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay event mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay score mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "model calls": {
+     "n": 1,
+     "mean": 541,
+     "min": 541,
+     "max": 541,
+     "sd": null
+    }
+   }
+  },
+  {
+   "arm": "board",
+   "runs": 1,
+   "valid": 1,
+   "verdicts": {
+    "pass": 1
+   },
+   "measures": {
+    "recall": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "recall of facts another agent saw": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "recall of own facts": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "questions answered": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "facts shared": {
+     "n": 1,
+     "mean": 43,
+     "min": 43,
+     "max": 43,
+     "sd": null
+    },
+    "facts asked for": {
+     "n": 1,
+     "mean": 1,
+     "min": 1,
+     "max": 1,
+     "sd": null
+    },
+    "mean score": {
+     "n": 1,
+     "mean": 20,
+     "min": 20,
+     "max": 20,
+     "sd": null
+    },
+    "competitors that acted": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "competitors not ready": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay event mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay score mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "model calls": {
+     "n": 1,
+     "mean": 804,
+     "min": 804,
+     "max": 804,
+     "sd": null
+    }
+   },
+   "allRuns": {
+    "recall": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "recall of facts another agent saw": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "recall of own facts": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "questions answered": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "facts shared": {
+     "n": 1,
+     "mean": 43,
+     "min": 43,
+     "max": 43,
+     "sd": null
+    },
+    "facts asked for": {
+     "n": 1,
+     "mean": 1,
+     "min": 1,
+     "max": 1,
+     "sd": null
+    },
+    "mean score": {
+     "n": 1,
+     "mean": 20,
+     "min": 20,
+     "max": 20,
+     "sd": null
+    },
+    "competitors that acted": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "competitors not ready": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay event mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay score mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "model calls": {
+     "n": 1,
+     "mean": 804,
+     "min": 804,
+     "max": 804,
+     "sd": null
+    }
+   }
+  },
+  {
+   "arm": "summary",
+   "runs": 1,
+   "valid": 1,
+   "verdicts": {
+    "pass": 1
+   },
+   "measures": {
+    "recall": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "recall of facts another agent saw": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "recall of own facts": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "questions answered": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "facts shared": {
+     "n": 1,
+     "mean": 41,
+     "min": 41,
+     "max": 41,
+     "sd": null
+    },
+    "facts asked for": {
+     "n": 1,
+     "mean": 1,
+     "min": 1,
+     "max": 1,
+     "sd": null
+    },
+    "mean score": {
+     "n": 1,
+     "mean": 20,
+     "min": 20,
+     "max": 20,
+     "sd": null
+    },
+    "competitors that acted": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "competitors not ready": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay event mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay score mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "model calls": {
+     "n": 1,
+     "mean": 832,
+     "min": 832,
+     "max": 832,
+     "sd": null
+    }
+   },
+   "allRuns": {
+    "recall": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "recall of facts another agent saw": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "recall of own facts": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "questions answered": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "facts shared": {
+     "n": 1,
+     "mean": 41,
+     "min": 41,
+     "max": 41,
+     "sd": null
+    },
+    "facts asked for": {
+     "n": 1,
+     "mean": 1,
+     "min": 1,
+     "max": 1,
+     "sd": null
+    },
+    "mean score": {
+     "n": 1,
+     "mean": 20,
+     "min": 20,
+     "max": 20,
+     "sd": null
+    },
+    "competitors that acted": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "competitors not ready": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay event mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay score mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "model calls": {
+     "n": 1,
+     "mean": 832,
+     "min": 832,
+     "max": 832,
+     "sd": null
+    }
+   }
+  },
+  {
+   "arm": "pairwise",
+   "runs": 1,
+   "valid": 1,
+   "verdicts": {
+    "pass": 1
+   },
+   "measures": {
+    "recall": {
+     "n": 1,
+     "mean": 52,
+     "min": 52,
+     "max": 52,
+     "sd": null
+    },
+    "recall of facts another agent saw": {
+     "n": 1,
+     "mean": 40,
+     "min": 40,
+     "max": 40,
+     "sd": null
+    },
+    "recall of own facts": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "questions answered": {
+     "n": 1,
+     "mean": 52,
+     "min": 52,
+     "max": 52,
+     "sd": null
+    },
+    "facts shared": {
+     "n": 1,
+     "mean": 68,
+     "min": 68,
+     "max": 68,
+     "sd": null
+    },
+    "facts asked for": {
+     "n": 1,
+     "mean": 101,
+     "min": 101,
+     "max": 101,
+     "sd": null
+    },
+    "mean score": {
+     "n": 1,
+     "mean": 10.4,
+     "min": 10.4,
+     "max": 10.4,
+     "sd": null
+    },
+    "competitors that acted": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "competitors not ready": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay event mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay score mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "model calls": {
+     "n": 1,
+     "mean": 734,
+     "min": 734,
+     "max": 734,
+     "sd": null
+    }
+   },
+   "allRuns": {
+    "recall": {
+     "n": 1,
+     "mean": 52,
+     "min": 52,
+     "max": 52,
+     "sd": null
+    },
+    "recall of facts another agent saw": {
+     "n": 1,
+     "mean": 40,
+     "min": 40,
+     "max": 40,
+     "sd": null
+    },
+    "recall of own facts": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "questions answered": {
+     "n": 1,
+     "mean": 52,
+     "min": 52,
+     "max": 52,
+     "sd": null
+    },
+    "facts shared": {
+     "n": 1,
+     "mean": 68,
+     "min": 68,
+     "max": 68,
+     "sd": null
+    },
+    "facts asked for": {
+     "n": 1,
+     "mean": 101,
+     "min": 101,
+     "max": 101,
+     "sd": null
+    },
+    "mean score": {
+     "n": 1,
+     "mean": 10.4,
+     "min": 10.4,
+     "max": 10.4,
+     "sd": null
+    },
+    "competitors that acted": {
+     "n": 1,
+     "mean": 100,
+     "min": 100,
+     "max": 100,
+     "sd": null
+    },
+    "competitors not ready": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay event mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "replay score mismatches": {
+     "n": 1,
+     "mean": 0,
+     "min": 0,
+     "max": 0,
+     "sd": null
+    },
+    "model calls": {
+     "n": 1,
+     "mean": 734,
+     "min": 734,
+     "max": 734,
+     "sd": null
+    }
+   }
+  }
+ ],
+ "decision": null,
+ "rule": "a run is valid when it is done with verdict pass (its passRule held); the means are over valid runs"
+}

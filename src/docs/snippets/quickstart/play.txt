@@ -1,0 +1,23 @@
+play: world/task.py:MapNet (world file, typed, 19 knobs) (catalog world mapnet, an unedited copy), 50 scripted agents (greedy), 420 s simulated, params answerer="agent-2" crossRoads=12 inventedPenalty=4 overlap=2 packets=50 questions=20 regions=5 roads=320 showMap=true splitPct=15 submitters="leaders" towns=200
+dev: the world runs in a host subprocess (the SDK this openswarm carries, with this machine's python3), not in a world guest: built-in, catalog or your own code only
+rank  agent        score
+   1  agent-1       7.73
+   2  agent-10       0.0
+   2  agent-11       0.0
+   2  agent-12       0.0
+   2  agent-13       0.0
+   2  agent-14       0.0
+   2  agent-15       0.0
+   2  agent-16       0.0
+   2  agent-17       0.0
+   2  agent-18       0.0
+      ... 40 more
+team  team-1        7.73
+team  team-2           0
+team  team-3           0
+team  team-4           0
+team  team-5           0
+game: 5 actions accepted, 0 refused, 190 events, closed: time limit
+determinism: PASS (PYTHONHASHSEED=0 and =1 gave the same 190 events and final state)
+replay: PASS (6 inputs replayed through a fresh world give every event and the final state)
+time: games 1.00 s and 1.00 s (in parallel), replay 0.16 s, total 1.20 s

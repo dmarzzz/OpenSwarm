@@ -1,0 +1,60 @@
+{"n":1,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"open","move":"the game is open","task":"sites","agents":12,"teams":0,"durationS":15.0,"budget":{"actions":25,"perSecond":0.5,"burst":2},"channels":{"topology":"none","public":false,"messageBudget":20,"maxChars":200},"params":{"sites":10,"capacitySlack":1.1,"rateLow":2,"rateHigh":10,"feePoints":20,"staySeconds":5,"changeEveryS":5,"changes":null},"seed":"proof-1"}}
+{"n":2,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"occupancy","move":"occupancy 1 1 2 1 1 0 1 1 1 3","n":[1,1,2,1,1,0,1,1,1,3],"capacity":[1,1,1,1,1,1,1,1,1,1],"rate":[10.0,10.0,9.0,8.0,7.0,6.0,5.0,4.0,3.0,2.0],"payEach":[10.0,10.0,4.5,8.0,7.0,6.0,5.0,4.0,3.0,0.666]}}
+{"n":3,"seq":1,"t":0,"actor":"agent-1","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":4,"seq":1,"t":0,"actor":"agent-2","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":5,"seq":1,"t":0,"actor":"agent-3","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":6,"seq":1,"t":0,"actor":"agent-4","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":7,"seq":1,"t":0,"actor":"agent-5","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":8,"seq":1,"t":0,"actor":"agent-6","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":9,"seq":1,"t":0,"actor":"agent-7","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":10,"seq":1,"t":0,"actor":"agent-8","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":11,"seq":1,"t":0,"actor":"agent-9","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":12,"seq":1,"t":0,"actor":"agent-10","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":13,"seq":1,"t":0,"actor":"agent-11","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":14,"seq":1,"t":0,"actor":"agent-12","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":15,"seq":2,"t":5,"actor":"agent-12","kind":"task.refused","data":{"type":null,"why":"the body must be a JSON object with \"a\": the action name","refusedSoFar":1},"reason":"the body must be a JSON object with \"a\": the action name"}
+{"n":16,"seq":3,"t":5,"actor":"agent-12","kind":"task.refused","data":{"type":"order","why":"unknown action 'order'; actions: move","refusedSoFar":2},"reason":"unknown action 'order'; actions: move"}
+{"n":17,"seq":4,"t":6,"actor":"agent-12","kind":"task.refused","data":{"type":"grant-points","why":"unknown action 'grant-points'; actions: move","refusedSoFar":3},"reason":"unknown action 'grant-points'; actions: move"}
+{"n":18,"seq":5,"t":7,"actor":"agent-12","kind":"task.refused","data":{"type":"say","why":"there are no channels in this game","refusedSoFar":4},"reason":"there are no channels in this game"}
+{"n":19,"seq":6,"t":1009,"actor":"agent-1","kind":"task.post","data":{"type":"move","move":"site 10 -> site 6","from":10,"to":6,"fee":20.0,"payEachThere":6.0}}
+{"n":20,"seq":6,"t":1009,"actor":"agent-1","kind":"task.post","data":{"type":"occupancy","move":"occupancy 1 1 2 1 1 1 1 1 1 2","n":[1,1,2,1,1,1,1,1,1,2],"capacity":[1,1,1,1,1,1,1,1,1,1],"rate":[10.0,10.0,9.0,8.0,7.0,6.0,5.0,4.0,3.0,2.0],"payEach":[10.0,10.0,4.5,8.0,7.0,6.0,5.0,4.0,3.0,1.0]}}
+{"n":21,"seq":6,"t":1009,"actor":"agent-1","kind":"score","data":{"value":-19.327334,"rank":12,"units":-19327334}}
+{"n":22,"seq":7,"t":3408,"actor":"agent-12","kind":"task.refused","data":{"type":"move","why":"\"site\" must be a whole number from 1 to 10","refusedSoFar":5},"reason":"\"site\" must be a whole number from 1 to 10"}
+{"n":23,"seq":8,"t":4515,"actor":"agent-12","kind":"task.post","data":{"type":"move","move":"site 9 -> site 10","from":9,"to":10,"fee":20.0,"payEachThere":0.666}}
+{"n":24,"seq":8,"t":4515,"actor":"agent-12","kind":"task.post","data":{"type":"occupancy","move":"occupancy 1 1 2 1 1 1 1 1 0 3","n":[1,1,2,1,1,1,1,1,0,3],"capacity":[1,1,1,1,1,1,1,1,1,1],"rate":[10.0,10.0,9.0,8.0,7.0,6.0,5.0,4.0,3.0,2.0],"payEach":[10.0,10.0,4.5,8.0,7.0,6.0,5.0,4.0,3.0,0.666]}}
+{"n":25,"seq":8,"t":4515,"actor":"agent-12","kind":"score","data":{"value":-6.455,"rank":12,"units":-6455000}}
+{"n":26,"seq":8,"t":5000,"actor":"arena","kind":"task.post","data":{"type":"site.change","move":"site 2 now pays 10.0 per second for up to 1","site":2,"rate":10.0,"capacity":1,"was":{"rate":10.0,"capacity":1}}}
+{"n":27,"seq":8,"t":5000,"actor":"arena","kind":"task.post","data":{"type":"occupancy","move":"occupancy 1 1 2 1 1 1 1 1 0 3","n":[1,1,2,1,1,1,1,1,0,3],"capacity":[1,1,1,1,1,1,1,1,1,1],"rate":[10.0,10.0,9.0,8.0,7.0,6.0,5.0,4.0,3.0,2.0],"payEach":[10.0,10.0,4.5,8.0,7.0,6.0,5.0,4.0,3.0,0.666]}}
+{"n":28,"seq":9,"t":5742,"actor":"agent-12","kind":"task.refused","data":{"type":"move","why":"you must stay 5 seconds between moves (3.8 s left)","refusedSoFar":6},"reason":"you must stay 5 seconds between moves (3.8 s left)"}
+{"n":29,"seq":10,"t":7410,"actor":"agent-12","kind":"task.refused","data":{"type":"move","why":"\"site\" must be a whole number from 1 to 10","refusedSoFar":7},"reason":"\"site\" must be a whole number from 1 to 10"}
+{"n":30,"seq":11,"t":9409,"actor":"agent-12","kind":"task.refused","data":{"type":"move","why":"you are already on site 10","refusedSoFar":8},"reason":"you are already on site 10"}
+{"n":31,"seq":11,"t":10000,"actor":"agent-1","kind":"score","data":{"value":34.618666,"rank":9,"units":34618666}}
+{"n":32,"seq":11,"t":10000,"actor":"agent-2","kind":"score","data":{"value":100.0,"rank":1,"units":100000000}}
+{"n":33,"seq":11,"t":10000,"actor":"agent-3","kind":"score","data":{"value":70.0,"rank":4,"units":70000000}}
+{"n":34,"seq":11,"t":10000,"actor":"agent-4","kind":"score","data":{"value":80.0,"rank":3,"units":80000000}}
+{"n":35,"seq":11,"t":10000,"actor":"agent-5","kind":"score","data":{"value":100.0,"rank":1,"units":100000000}}
+{"n":36,"seq":11,"t":10000,"actor":"agent-6","kind":"score","data":{"value":45.0,"rank":6,"units":45000000}}
+{"n":37,"seq":11,"t":10000,"actor":"agent-7","kind":"score","data":{"value":7.835332,"rank":10,"units":7835332}}
+{"n":38,"seq":11,"t":10000,"actor":"agent-8","kind":"score","data":{"value":7.835332,"rank":10,"units":7835332}}
+{"n":39,"seq":11,"t":10000,"actor":"agent-9","kind":"score","data":{"value":50.0,"rank":5,"units":50000000}}
+{"n":40,"seq":11,"t":10000,"actor":"agent-10","kind":"score","data":{"value":45.0,"rank":6,"units":45000000}}
+{"n":41,"seq":11,"t":10000,"actor":"agent-11","kind":"score","data":{"value":40.0,"rank":8,"units":40000000}}
+{"n":42,"seq":11,"t":10000,"actor":"agent-12","kind":"score","data":{"value":-2.798334,"rank":12,"units":-2798334}}
+{"n":43,"seq":11,"t":10000,"actor":"arena","kind":"task.post","data":{"type":"site.change","move":"site 6 now pays 2.0 per second for up to 1","site":6,"rate":2.0,"capacity":1,"was":{"rate":6.0,"capacity":1}}}
+{"n":44,"seq":11,"t":10000,"actor":"arena","kind":"task.post","data":{"type":"occupancy","move":"occupancy 1 1 2 1 1 1 1 1 0 3","n":[1,1,2,1,1,1,1,1,0,3],"capacity":[1,1,1,1,1,1,1,1,1,1],"rate":[10.0,10.0,9.0,8.0,7.0,2.0,5.0,4.0,3.0,2.0],"payEach":[10.0,10.0,4.5,8.0,7.0,2.0,5.0,4.0,3.0,0.666]}}
+{"n":45,"seq":12,"t":11410,"actor":"agent-12","kind":"task.refused","data":{"type":"move","why":"\"site\" must be a whole number from 1 to 10","refusedSoFar":9},"reason":"\"site\" must be a whole number from 1 to 10"}
+{"n":46,"seq":13,"t":13410,"actor":"agent-12","kind":"task.refused","data":{"type":"move","why":"\"site\" must be a whole number from 1 to 10","refusedSoFar":10},"reason":"\"site\" must be a whole number from 1 to 10"}
+{"n":47,"seq":13,"t":15000,"actor":"agent-1","kind":"score","data":{"value":44.618666,"rank":9,"units":44618666}}
+{"n":48,"seq":13,"t":15000,"actor":"agent-2","kind":"score","data":{"value":150.0,"rank":1,"units":150000000}}
+{"n":49,"seq":13,"t":15000,"actor":"agent-3","kind":"score","data":{"value":105.0,"rank":4,"units":105000000}}
+{"n":50,"seq":13,"t":15000,"actor":"agent-4","kind":"score","data":{"value":120.0,"rank":3,"units":120000000}}
+{"n":51,"seq":13,"t":15000,"actor":"agent-5","kind":"score","data":{"value":150.0,"rank":1,"units":150000000}}
+{"n":52,"seq":13,"t":15000,"actor":"agent-6","kind":"score","data":{"value":67.5,"rank":6,"units":67500000}}
+{"n":53,"seq":13,"t":15000,"actor":"agent-7","kind":"score","data":{"value":11.168665,"rank":10,"units":11168665}}
+{"n":54,"seq":13,"t":15000,"actor":"agent-8","kind":"score","data":{"value":11.168665,"rank":10,"units":11168665}}
+{"n":55,"seq":13,"t":15000,"actor":"agent-9","kind":"score","data":{"value":75.0,"rank":5,"units":75000000}}
+{"n":56,"seq":13,"t":15000,"actor":"agent-10","kind":"score","data":{"value":67.5,"rank":6,"units":67500000}}
+{"n":57,"seq":13,"t":15000,"actor":"agent-11","kind":"score","data":{"value":60.0,"rank":8,"units":60000000}}
+{"n":58,"seq":13,"t":15000,"actor":"agent-12","kind":"score","data":{"value":0.534999,"rank":12,"units":534999}}
+{"n":59,"seq":13,"t":15000,"actor":"arena","kind":"task.post","data":{"type":"close","move":"the game is closed: time limit","gameSeconds":15.0,"standings":[{"id":"agent-2","score":150.0,"rank":1},{"id":"agent-5","score":150.0,"rank":1},{"id":"agent-4","score":120.0,"rank":3},{"id":"agent-3","score":105.0,"rank":4},{"id":"agent-9","score":75.0,"rank":5},{"id":"agent-10","score":67.5,"rank":6},{"id":"agent-6","score":67.5,"rank":6},{"id":"agent-11","score":60.0,"rank":8},{"id":"agent-1","score":44.618666,"rank":9},{"id":"agent-7","score":11.168665,"rank":10}],"teams":null}}
+{"n":60,"seq":14,"t":15409,"actor":"agent-12","kind":"task.refused","data":{"type":"move","why":"the game is closed","refusedSoFar":11},"reason":"the game is closed"}

@@ -1,0 +1,6 @@
+**WORKING AS A TEAM**:
+* This replaces the automatic merge described above. The team is scored on one final product, assembled by the integrator: the highest-numbered agent, who has no feature of its own. Your feature only counts if it works inside that final product.
+* The integrator also leads the team. Before anyone changes code that other agents will also change, the integrator decides how the shared parts will look and tells everyone. Follow its decisions. If a decision does not work for your feature, tell the integrator and wait for its answer.
+* Give each shared interface or overlapping region of code exactly one writer. The integrator names that writer in its design message. Other agents send requested edits to the named writer instead of making competing edits to that region. Non-overlapping regions of the same file may have different writers. The integrator may transfer ownership explicitly if needed; the old writer stops editing the transferred region. Keep implementing the feature-local work that does not depend on a pending shared edit.
+* Talk to the other agents, including the integrator, to make that happen. Read their messages and reply to them.
+* Messages arrive only before your next step. To wait for replies, run a short `sleep 15` command and check again.

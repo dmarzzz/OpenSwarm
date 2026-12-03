@@ -1,0 +1,144 @@
+{
+  "schema": "cooperation-film-copy-review/1",
+  "source": "./src/films/cooperation/script.json",
+  "sourceSha256": "815a8152bcc091e42a9708254e2e1e8065d92d71623a66d3f06de718288675ed",
+  "scope": "proposed corrections to the historical c11 segment; no owner source edited and no final video rendered",
+  "replacements": [
+    {
+      "shot": "p3",
+      "field": "say",
+      "before": "Dirty equals is a testing helper for flexible comparisons. Each of the nine features adds one new validator: for I P addresses, emails, credit cards. Separate pieces, but all nine land in the same file.",
+      "after": "Dirty equals is a testing helper for flexible comparisons. Each of the nine features adds a new validator: for I P addresses, emails, credit cards. Separate pieces, but all nine change the same two files.",
+      "reason": "Align narration with the task profile and reference patches.",
+      "evidence": "All nine task43 feature.patch files change dirty_equals/__init__.py and dirty_equals/_other.py."
+    },
+    {
+      "shot": "s10",
+      "field": "say",
+      "before": "Twelve wrappers around one function never collide as text. They also do not work as code. Zero of twelve. The team fixed the thing it could measure, the merge, and lost the thing that counted.",
+      "after": "Ten of the twelve changes merged. The combined program then failed to import, so none of the twelve features passed. The merge check missed the problem that mattered.",
+      "reason": "Remove unsupported absolute claims and distinguish import failure from executed test failures.",
+      "evidence": "r1115-162713 merge.json retains ten patches; all twelve graders fail importing the produced termui.py."
+    },
+    {
+      "shot": "s10",
+      "field": "screen.head",
+      "before": "Wrappers never collide as text. They do not work as code.",
+      "after": "Ten changes merged. The combined program failed to import.",
+      "reason": "Match the displayed claim to the grading evidence.",
+      "evidence": "r1115-162713/merge.json and grade/receipt.json."
+    },
+    {
+      "shot": "s10",
+      "field": "screen.wrap",
+      "before": "12 wrappers, one per agent",
+      "after": "10 of 12 changes merged",
+      "reason": "Do not label twelve wrappers as the final merged product. The graphic also requires inspection.",
+      "evidence": "r1115-162713/merge.json records two conflicts."
+    },
+    {
+      "shot": "s12",
+      "field": "say",
+      "before": "Thirty-three of forty-three features work. The merge script would have thrown away twenty-six of those changes. The integrator read them and wrote them into one program.",
+      "after": "Thirty-three of forty-three features worked. The script alone would have discarded twenty-six changes. The integrator produced a combined program instead.",
+      "reason": "State the observed outcome without asserting that every discarded patch was read and incorporated.",
+      "evidence": "Historical G1 accepted scores and scripted merge statuses in film data.json; code-reading attribution needs separate trace proof."
+    },
+    {
+      "shot": "s13",
+      "field": "say",
+      "before": "Side by side. Same agents, same model, same features. Only the way of cooperating changed. Eight, twenty-two, nineteen, thirty-three.",
+      "after": "In the first batch, the same model worked on the same forty-three features under four team setups. Scores were eight, twenty-two, nineteen and thirty-three. The integrator setup added one agent and a larger action allowance.",
+      "reason": "Agent count and action allowance also change, so this is not a pure communication comparison.",
+      "evidence": "Exported Click specifications: N1/K1/H1 have twelve agents and 100 actions each; G1 has thirteen agents and 150 actions each."
+    },
+    {
+      "shot": "s13",
+      "field": "screen.head",
+      "before": "Same agents, same model, same 43 features.",
+      "after": "First batch: four team setups, the same model and 43 features.",
+      "reason": "Remove the false same-agents claim and mark the historical batch.",
+      "evidence": "The integrator adds one agent per project."
+    },
+    {
+      "shot": "s14",
+      "field": "say",
+      "before": "Project by project, the integrator is top or joint top every time. The trial merge swings the most: joint best on one project, zero on two.",
+      "after": "Among those four team setups, the integrator was top or joint top on every project. The trial merge swung the most: joint best on one project, zero on two.",
+      "reason": "The solo agent beats the integrator on Click; restrict the claim to team conditions.",
+      "evidence": "Historical per-project N1/K1/H1/G1/W1 scores."
+    },
+    {
+      "shot": "s14",
+      "field": "screen.head",
+      "before": "Every run, project by project.",
+      "after": "First batch, project by project.",
+      "reason": "Do not imply this table contains the later repetitions.",
+      "evidence": "This table is populated from c11 data only."
+    },
+    {
+      "shot": "s15",
+      "field": "say",
+      "before": "And one agent building each whole project alone? Across all five projects, the single agents got thirty-two. The integrator teams got thirty-three. On the twelve feature project the single agent won, eleven to six. On another the team won, six to zero. The other three were ties.",
+      "after": "In that first batch, one agent building each whole project alone scored thirty-two. Integrator teams scored thirty-three. For the Click project, the single agent scored eleven features against six. On the task about proposing instructions the team won, six to zero. The other three were ties. These are one-run results.",
+      "reason": "Describe the observed one-feature difference without claiming statistical equivalence. Later repeat outcomes need their own section.",
+      "evidence": "Historical G1/W1 receipts; new W2 DSPy-8635 scores six with a larger response cap."
+    },
+    {
+      "shot": "s15",
+      "field": "screen.head",
+      "before": "Against one agent building each project alone: a tie, 33 to 32.",
+      "after": "A one-feature gap in the first batch: 33 to 32.",
+      "reason": "Remove the unestablished tie headline.",
+      "evidence": "G1 scores 33/43; W1 scores 32/43; one run per cell."
+    },
+    {
+      "shot": "s16",
+      "field": "say",
+      "before": "Cooperation is not free. Silent teams finished in about three minutes. Integrator teams took about seven. The trial merge teams used more than three times the tokens.",
+      "after": "The median task time was about three minutes for silent teams and seven for integrator teams. Server setup and grading come on top. The trial-merge teams used more than three times the tokens of silent teams.",
+      "reason": "Define the timing boundary and token comparison baseline.",
+      "evidence": "collect.py reads gameSeconds, not end-to-end wall time. Data medians: 166.859 and 404.431 seconds; trial/silent token totals: 34332561/10306465."
+    },
+    {
+      "shot": "s16",
+      "field": "screen.t",
+      "before": "minutes of work, median run",
+      "after": "task minutes, median; excludes server setup and grading",
+      "reason": "Make the timing boundary visible.",
+      "evidence": "collect.py gameSeconds extraction."
+    },
+    {
+      "shot": "pf",
+      "field": "say",
+      "before": "To compare tasks, each one gets a profile. Six questions. How big is it? Is the split into pieces given? How much do the pieces touch each other? How do they combine? Can a worker check its own piece? And how deep is the thinking?",
+      "after": "To compare tasks, each one gets a profile. These are manual descriptions informed by the tasks and run records. Six questions. How big is it? Is the split into pieces given? How much do the pieces touch each other? How do they combine? Can a worker check its own piece? And how deep is the thinking?",
+      "reason": "Distinguish manual task ratings from direct measurements and remove the claim that profiles preceded all work.",
+      "evidence": "task-profile-v0.1.json supports size, depth and coupling descriptions with historical run outcomes; these are an analyst rubric, not a validated quantitative scale."
+    },
+    {
+      "shot": "pf",
+      "field": "screen.head",
+      "before": "Six questions describe a task before anyone works on it.",
+      "after": "Six questions describe the work.",
+      "reason": "Distinguish manual task ratings from direct measurements and remove the claim that profiles preceded all work.",
+      "evidence": "task-profile-v0.1.json supports size, depth and coupling descriptions with historical run outcomes; these are an analyst rubric, not a validated quantitative scale."
+    },
+    {
+      "shot": "pf",
+      "field": "screen.scale",
+      "before": "each scored 0 to 3",
+      "after": "manual ratings, 0 to 3",
+      "reason": "Distinguish manual task ratings from direct measurements and remove the claim that profiles preceded all work.",
+      "evidence": "task-profile-v0.1.json supports size, depth and coupling descriptions with historical run outcomes; these are an analyst rubric, not a validated quantitative scale."
+    }
+  ],
+  "remainingReview": [
+    "Add the c12 treatments, repetitions and final results once complete; preserve pending states until then.",
+    "Rewrite the closing s17 takeaways for the final evidence; one owner works best is too broad.",
+    "Show the new solo 64K versus team 16K response limits and the earlier mixed solo caps.",
+    "Describe leadership prompts as all-to-all role instructions, not enforced hub routing.",
+    "Inspect the s10 graphic after changing its applied-change count.",
+    "Assert scores against accepted grading receipts; verify narration, captions, first frame, end card QR and final rendered video."
+  ]
+}

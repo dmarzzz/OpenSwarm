@@ -1,0 +1,1 @@
+{"rid":"01K7Q3Z8X4M2N9P0R1S2T3W4V5","ev":4,"entity":"edge","incarnation":0,"component":"edge","metric":"queue_depth","unit":"count","value":3,"t":1760660001000,"clock":"host","interval_ms":1000,"count":1,"phase":"play","src":{"file":"diag/edge.jsonl","incarnation":0,"seq":3}}

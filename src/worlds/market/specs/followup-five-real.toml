@@ -1,0 +1,31 @@
+# FOLLOW-UP, not a lab run: The five-real-market template that never ran (market-luna-vs-sol): 5 model agents.
+# market / free-proof-five: the lab arm "five" of stub2arm-1012.
+# Source: lab experiment stub2arm-1012, arm five, run r1; world config copied from that run's arena-config.json.
+# Lab arena task tasks/games/e2e-proof--market-5.json (built-in world)
+# Lab commit (run provenance harnessSha): 93b4cb3346d836c7c7811d58d2bd9142ddaacc3e
+# Same game also ran in: stub2arm-1012 arm "three" (3 agents) and the free-proof template
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+# Variant 1 of free-proof-five.toml: agents.client = "nanocodex", agents.model = "gpt-6-luna", agents.policy = "greedy", gateway.mode = "mock", gateway.models = ["gpt-6-luna"], gateway.usd_per_agent = "0.10", gateway.usd_total = "1"
+name = "market-fu-five-real"
+
+[world]
+name = "market"
+seed = "e2e-proof-market"
+duration_s = 120
+standings_every_s = 10
+
+[agents]
+count = 5
+client = "nanocodex"
+policy = "greedy"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

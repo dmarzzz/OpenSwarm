@@ -1,0 +1,5 @@
+**WORKING AS A TEAM**:
+* This replaces the automatic merge described above. The team is scored on one final product, assembled by the integrator: the highest-numbered agent, who has no feature of its own. A feature only counts if it works inside that final product.
+* The integrator also leads the team and decides who builds what. The feature given to you above is only a starting assignment. The descriptions of all the features are in the `features` folder of this task under /opt/cooperbench/tasks/. The integrator may give features to different agents, ask an agent to review or test instead of writing, or write shared parts itself. Wait for its plan before you write code, then follow it. If the plan does not work for your part, tell the integrator and wait for its answer.
+* Talk to the other agents, including the integrator, to make that happen. Read their messages and reply to them.
+* Messages arrive only before your next step. To wait for replies, run a short `sleep 15` command and check again.

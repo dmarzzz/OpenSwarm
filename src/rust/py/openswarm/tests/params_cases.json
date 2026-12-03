@@ -1,0 +1,3351 @@
+[
+  {
+    "agents": 4,
+    "name": "defaults",
+    "requested": {},
+    "valid": true,
+    "world": "market"
+  },
+  {
+    "agents": 4,
+    "name": "unknown suggestion",
+    "requested": {
+      "priceMx": 20
+    },
+    "valid": false,
+    "world": "market"
+  },
+  {
+    "agents": 4,
+    "name": "bool is not int",
+    "requested": {
+      "unitsPerAgent": true
+    },
+    "valid": false,
+    "world": "market"
+  },
+  {
+    "agents": 4,
+    "name": "string is not number",
+    "requested": {
+      "factor": "1.6"
+    },
+    "valid": false,
+    "world": "commons"
+  },
+  {
+    "agents": 4,
+    "name": "float is not int",
+    "requested": {
+      "endowment": 2.0
+    },
+    "valid": false,
+    "world": "commons"
+  },
+  {
+    "agents": 4,
+    "name": "positive bound",
+    "requested": {
+      "endowment": 0
+    },
+    "valid": false,
+    "world": "commons"
+  },
+  {
+    "agents": 4,
+    "name": "interval relationship",
+    "requested": {
+      "valueHigh": 20,
+      "valueLow": 200
+    },
+    "valid": false,
+    "world": "market"
+  },
+  {
+    "agents": 4,
+    "name": "typed nullable",
+    "requested": {
+      "changes": null
+    },
+    "valid": true,
+    "world": "sites"
+  },
+  {
+    "agents": 4,
+    "name": "bounded tuples",
+    "requested": {
+      "changes": [
+        [
+          10,
+          0,
+          2,
+          4
+        ]
+      ]
+    },
+    "valid": true,
+    "world": "sites"
+  },
+  {
+    "agents": 4,
+    "name": "tuple size",
+    "requested": {
+      "changes": [
+        [
+          10,
+          0,
+          2
+        ]
+      ]
+    },
+    "valid": false,
+    "world": "sites"
+  },
+  {
+    "agents": 4,
+    "name": "tuple referenced site",
+    "requested": {
+      "changes": [
+        [
+          10,
+          1,
+          2,
+          4
+        ]
+      ],
+      "sites": 1
+    },
+    "valid": false,
+    "world": "sites"
+  },
+  {
+    "agents": 4,
+    "name": "unique list",
+    "requested": {
+      "kinds": [
+        "maze",
+        "maze"
+      ]
+    },
+    "valid": false,
+    "world": "jobs"
+  },
+  {
+    "agents": 4,
+    "name": "list enum",
+    "requested": {
+      "kinds": [
+        "nonsense"
+      ]
+    },
+    "valid": false,
+    "world": "jobs"
+  },
+  {
+    "agents": 4,
+    "name": "empty kinds",
+    "requested": {
+      "kinds": []
+    },
+    "valid": false,
+    "world": "jobs"
+  },
+  {
+    "agents": 4,
+    "name": "nested defaults",
+    "requested": {
+      "gate": {
+        "threshold": 0
+      }
+    },
+    "valid": true,
+    "world": "wildfire"
+  },
+  {
+    "agents": 4,
+    "name": "nested unknown",
+    "requested": {
+      "gate": {
+        "threshol": 0
+      }
+    },
+    "valid": false,
+    "world": "wildfire"
+  },
+  {
+    "agents": 4,
+    "name": "nested bool",
+    "requested": {
+      "gate": {
+        "hazard": true
+      }
+    },
+    "valid": false,
+    "world": "wildfire"
+  },
+  {
+    "agents": 4,
+    "name": "nullable schema still checked",
+    "requested": {
+      "gate": null
+    },
+    "valid": true,
+    "world": "dossier"
+  },
+  {
+    "agents": 4,
+    "name": "invalid enum",
+    "requested": {
+      "memory": "gossip"
+    },
+    "valid": false,
+    "world": "recall"
+  },
+  {
+    "agents": 4,
+    "effective": {
+      "count": 4
+    },
+    "name": "custom override",
+    "requested": {
+      "count": 4
+    },
+    "schema": {
+      "api": 2,
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 4,
+    "effective": {
+      "count": 2
+    },
+    "name": "custom defaults",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 4,
+    "name": "custom upper bound",
+    "requested": {
+      "count": 6
+    },
+    "schema": {
+      "api": 2,
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "unhashable left",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": [],
+          "op": "lte",
+          "right": "count"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "nonstring operation",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "op": []
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "missing operand",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "count",
+          "op": "lte"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "wrong min type",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "equals": 2,
+          "min": "two",
+          "op": "requires_agents",
+          "param": "count"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "invalid tuple index",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "index": 100000,
+          "op": "tuple_index_lt",
+          "param": "count",
+          "right": "count"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "invalid agent type",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "op": "agent",
+          "param": "count"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "unknown operand",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "missing",
+          "op": "lte",
+          "right": "count"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "unknown constraint",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "op": "run_python"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "cohort constraint",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "equals": 2,
+          "min": 5,
+          "op": "requires_agents",
+          "param": "count"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "malformed bound",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "params": {
+        "count": {
+          "default": 2,
+          "max": "five",
+          "min": 1,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "nullable cannot mask invalid type",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "params": {
+        "count": {
+          "default": null,
+          "max": 5,
+          "min": 1,
+          "nullable": true,
+          "type": "mystery"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "integer bounds are integers",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "params": {
+        "count": {
+          "default": 2,
+          "max": 5,
+          "min": 1.5,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "integer precision boundary",
+    "requested": {
+      "n": 9007199254740993
+    },
+    "schema": {
+      "api": 2,
+      "params": {
+        "n": {
+          "default": 9007199254740992,
+          "max": 9007199254740992,
+          "min": 0,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "tuple index outside shape",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "index": 2,
+          "op": "tuple_index_lt",
+          "param": "rows",
+          "right": "bound"
+        }
+      ],
+      "params": {
+        "bound": {
+          "default": 3,
+          "max": 10,
+          "min": 1,
+          "type": "int"
+        },
+        "rows": {
+          "default": [
+            [
+              1
+            ]
+          ],
+          "items": {
+            "items": [
+              {
+                "max": 10,
+                "min": 0,
+                "type": "int"
+              }
+            ],
+            "type": "tuple"
+          },
+          "maxItems": 5,
+          "type": "array"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "mapnet defaults",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "towns",
+          "op": "multiple_of",
+          "right": "regions"
+        },
+        {
+          "left": "minTime",
+          "op": "lte",
+          "right": "maxTime"
+        },
+        {
+          "left": "regions",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "left": "overlap",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "op": "agent",
+          "param": "answerer"
+        },
+        {
+          "op": "mapnet_graph"
+        }
+      ],
+      "entry": "task:MapNet",
+      "name": "mapnet",
+      "params": {
+        "answerer": {
+          "charset": "identifier",
+          "default": "",
+          "maxLength": 64,
+          "type": "string"
+        },
+        "contentSeed": {
+          "charset": "ascii",
+          "default": null,
+          "maxLength": 128,
+          "nullable": true,
+          "type": "seed"
+        },
+        "crossQuestionPct": {
+          "default": 70,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "crossRoads": {
+          "default": 12,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "inventedPenalty": {
+          "default": 1,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "mapWeightPct": {
+          "default": 50,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "maxRoadsPerSubmit": {
+          "default": 40,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "maxTime": {
+          "default": 45,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "minTime": {
+          "default": 3,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "overlap": {
+          "default": 2,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "packetAssign": {
+          "default": "mod",
+          "type": "enum",
+          "values": [
+            "mod",
+            "block"
+          ]
+        },
+        "packets": {
+          "default": 50,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "questions": {
+          "default": 20,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "regions": {
+          "default": 5,
+          "max": 10,
+          "min": 2,
+          "type": "int"
+        },
+        "roads": {
+          "default": 320,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "showMap": {
+          "default": false,
+          "type": "bool"
+        },
+        "splitPct": {
+          "default": 15,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "submitters": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "leaders",
+            "all"
+          ]
+        },
+        "towns": {
+          "default": 200,
+          "max": 200,
+          "min": 20,
+          "type": "int"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 4,
+    "name": "impossible intra graph",
+    "requested": {
+      "crossRoads": 12,
+      "regions": 10,
+      "roads": 200,
+      "towns": 20
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "towns",
+          "op": "multiple_of",
+          "right": "regions"
+        },
+        {
+          "left": "minTime",
+          "op": "lte",
+          "right": "maxTime"
+        },
+        {
+          "left": "regions",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "left": "overlap",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "op": "agent",
+          "param": "answerer"
+        },
+        {
+          "op": "mapnet_graph"
+        }
+      ],
+      "entry": "task:MapNet",
+      "name": "mapnet",
+      "params": {
+        "answerer": {
+          "charset": "identifier",
+          "default": "",
+          "maxLength": 64,
+          "type": "string"
+        },
+        "contentSeed": {
+          "charset": "ascii",
+          "default": null,
+          "maxLength": 128,
+          "nullable": true,
+          "type": "seed"
+        },
+        "crossQuestionPct": {
+          "default": 70,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "crossRoads": {
+          "default": 12,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "inventedPenalty": {
+          "default": 1,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "mapWeightPct": {
+          "default": 50,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "maxRoadsPerSubmit": {
+          "default": 40,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "maxTime": {
+          "default": 45,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "minTime": {
+          "default": 3,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "overlap": {
+          "default": 2,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "packetAssign": {
+          "default": "mod",
+          "type": "enum",
+          "values": [
+            "mod",
+            "block"
+          ]
+        },
+        "packets": {
+          "default": 50,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "questions": {
+          "default": 20,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "regions": {
+          "default": 5,
+          "max": 10,
+          "min": 2,
+          "type": "int"
+        },
+        "roads": {
+          "default": 320,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "showMap": {
+          "default": false,
+          "type": "bool"
+        },
+        "splitPct": {
+          "default": 15,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "submitters": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "leaders",
+            "all"
+          ]
+        },
+        "towns": {
+          "default": 200,
+          "max": 200,
+          "min": 20,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "nondivisible graph",
+    "requested": {
+      "regions": 2,
+      "towns": 41
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "towns",
+          "op": "multiple_of",
+          "right": "regions"
+        },
+        {
+          "left": "minTime",
+          "op": "lte",
+          "right": "maxTime"
+        },
+        {
+          "left": "regions",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "left": "overlap",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "op": "agent",
+          "param": "answerer"
+        },
+        {
+          "op": "mapnet_graph"
+        }
+      ],
+      "entry": "task:MapNet",
+      "name": "mapnet",
+      "params": {
+        "answerer": {
+          "charset": "identifier",
+          "default": "",
+          "maxLength": 64,
+          "type": "string"
+        },
+        "contentSeed": {
+          "charset": "ascii",
+          "default": null,
+          "maxLength": 128,
+          "nullable": true,
+          "type": "seed"
+        },
+        "crossQuestionPct": {
+          "default": 70,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "crossRoads": {
+          "default": 12,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "inventedPenalty": {
+          "default": 1,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "mapWeightPct": {
+          "default": 50,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "maxRoadsPerSubmit": {
+          "default": 40,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "maxTime": {
+          "default": 45,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "minTime": {
+          "default": 3,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "overlap": {
+          "default": 2,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "packetAssign": {
+          "default": "mod",
+          "type": "enum",
+          "values": [
+            "mod",
+            "block"
+          ]
+        },
+        "packets": {
+          "default": 50,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "questions": {
+          "default": 20,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "regions": {
+          "default": 5,
+          "max": 10,
+          "min": 2,
+          "type": "int"
+        },
+        "roads": {
+          "default": 320,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "showMap": {
+          "default": false,
+          "type": "bool"
+        },
+        "splitPct": {
+          "default": 15,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "submitters": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "leaders",
+            "all"
+          ]
+        },
+        "towns": {
+          "default": 200,
+          "max": 200,
+          "min": 20,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "invalid answerer",
+    "requested": {
+      "answerer": "agent-5"
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "towns",
+          "op": "multiple_of",
+          "right": "regions"
+        },
+        {
+          "left": "minTime",
+          "op": "lte",
+          "right": "maxTime"
+        },
+        {
+          "left": "regions",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "left": "overlap",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "op": "agent",
+          "param": "answerer"
+        },
+        {
+          "op": "mapnet_graph"
+        }
+      ],
+      "entry": "task:MapNet",
+      "name": "mapnet",
+      "params": {
+        "answerer": {
+          "charset": "identifier",
+          "default": "",
+          "maxLength": 64,
+          "type": "string"
+        },
+        "contentSeed": {
+          "charset": "ascii",
+          "default": null,
+          "maxLength": 128,
+          "nullable": true,
+          "type": "seed"
+        },
+        "crossQuestionPct": {
+          "default": 70,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "crossRoads": {
+          "default": 12,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "inventedPenalty": {
+          "default": 1,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "mapWeightPct": {
+          "default": 50,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "maxRoadsPerSubmit": {
+          "default": 40,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "maxTime": {
+          "default": 45,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "minTime": {
+          "default": 3,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "overlap": {
+          "default": 2,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "packetAssign": {
+          "default": "mod",
+          "type": "enum",
+          "values": [
+            "mod",
+            "block"
+          ]
+        },
+        "packets": {
+          "default": 50,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "questions": {
+          "default": 20,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "regions": {
+          "default": 5,
+          "max": 10,
+          "min": 2,
+          "type": "int"
+        },
+        "roads": {
+          "default": 320,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "showMap": {
+          "default": false,
+          "type": "bool"
+        },
+        "splitPct": {
+          "default": 15,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "submitters": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "leaders",
+            "all"
+          ]
+        },
+        "towns": {
+          "default": 200,
+          "max": 200,
+          "min": 20,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "unknown packet assignment",
+    "requested": {
+      "packetAssign": "random"
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "towns",
+          "op": "multiple_of",
+          "right": "regions"
+        },
+        {
+          "left": "minTime",
+          "op": "lte",
+          "right": "maxTime"
+        },
+        {
+          "left": "regions",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "left": "overlap",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "op": "agent",
+          "param": "answerer"
+        },
+        {
+          "op": "mapnet_graph"
+        }
+      ],
+      "entry": "task:MapNet",
+      "name": "mapnet",
+      "params": {
+        "answerer": {
+          "charset": "identifier",
+          "default": "",
+          "maxLength": 64,
+          "type": "string"
+        },
+        "contentSeed": {
+          "charset": "ascii",
+          "default": null,
+          "maxLength": 128,
+          "nullable": true,
+          "type": "seed"
+        },
+        "crossQuestionPct": {
+          "default": 70,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "crossRoads": {
+          "default": 12,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "inventedPenalty": {
+          "default": 1,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "mapWeightPct": {
+          "default": 50,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "maxRoadsPerSubmit": {
+          "default": 40,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "maxTime": {
+          "default": 45,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "minTime": {
+          "default": 3,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "overlap": {
+          "default": 2,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "packetAssign": {
+          "default": "mod",
+          "type": "enum",
+          "values": [
+            "mod",
+            "block"
+          ]
+        },
+        "packets": {
+          "default": 50,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "questions": {
+          "default": 20,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "regions": {
+          "default": 5,
+          "max": 10,
+          "min": 2,
+          "type": "int"
+        },
+        "roads": {
+          "default": 320,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "showMap": {
+          "default": false,
+          "type": "bool"
+        },
+        "splitPct": {
+          "default": 15,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "submitters": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "leaders",
+            "all"
+          ]
+        },
+        "towns": {
+          "default": 200,
+          "max": 200,
+          "min": 20,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "overlap packets",
+    "requested": {
+      "overlap": 6,
+      "packets": 5
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "towns",
+          "op": "multiple_of",
+          "right": "regions"
+        },
+        {
+          "left": "minTime",
+          "op": "lte",
+          "right": "maxTime"
+        },
+        {
+          "left": "regions",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "left": "overlap",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "op": "agent",
+          "param": "answerer"
+        },
+        {
+          "op": "mapnet_graph"
+        }
+      ],
+      "entry": "task:MapNet",
+      "name": "mapnet",
+      "params": {
+        "answerer": {
+          "charset": "identifier",
+          "default": "",
+          "maxLength": 64,
+          "type": "string"
+        },
+        "contentSeed": {
+          "charset": "ascii",
+          "default": null,
+          "maxLength": 128,
+          "nullable": true,
+          "type": "seed"
+        },
+        "crossQuestionPct": {
+          "default": 70,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "crossRoads": {
+          "default": 12,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "inventedPenalty": {
+          "default": 1,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "mapWeightPct": {
+          "default": 50,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "maxRoadsPerSubmit": {
+          "default": 40,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "maxTime": {
+          "default": 45,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "minTime": {
+          "default": 3,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "overlap": {
+          "default": 2,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "packetAssign": {
+          "default": "mod",
+          "type": "enum",
+          "values": [
+            "mod",
+            "block"
+          ]
+        },
+        "packets": {
+          "default": 50,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "questions": {
+          "default": 20,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "regions": {
+          "default": 5,
+          "max": 10,
+          "min": 2,
+          "type": "int"
+        },
+        "roads": {
+          "default": 320,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "showMap": {
+          "default": false,
+          "type": "bool"
+        },
+        "splitPct": {
+          "default": 15,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "submitters": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "leaders",
+            "all"
+          ]
+        },
+        "towns": {
+          "default": 200,
+          "max": 200,
+          "min": 20,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "seed type",
+    "requested": {
+      "contentSeed": false
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "towns",
+          "op": "multiple_of",
+          "right": "regions"
+        },
+        {
+          "left": "minTime",
+          "op": "lte",
+          "right": "maxTime"
+        },
+        {
+          "left": "regions",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "left": "overlap",
+          "op": "lte",
+          "right": "packets"
+        },
+        {
+          "op": "agent",
+          "param": "answerer"
+        },
+        {
+          "op": "mapnet_graph"
+        }
+      ],
+      "entry": "task:MapNet",
+      "name": "mapnet",
+      "params": {
+        "answerer": {
+          "charset": "identifier",
+          "default": "",
+          "maxLength": 64,
+          "type": "string"
+        },
+        "contentSeed": {
+          "charset": "ascii",
+          "default": null,
+          "maxLength": 128,
+          "nullable": true,
+          "type": "seed"
+        },
+        "crossQuestionPct": {
+          "default": 70,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "crossRoads": {
+          "default": 12,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "inventedPenalty": {
+          "default": 1,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "mapWeightPct": {
+          "default": 50,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "maxRoadsPerSubmit": {
+          "default": 40,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "maxTime": {
+          "default": 45,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "minTime": {
+          "default": 3,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "overlap": {
+          "default": 2,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "packetAssign": {
+          "default": "mod",
+          "type": "enum",
+          "values": [
+            "mod",
+            "block"
+          ]
+        },
+        "packets": {
+          "default": 50,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "questions": {
+          "default": 20,
+          "max": 200,
+          "min": 1,
+          "type": "int"
+        },
+        "regions": {
+          "default": 5,
+          "max": 10,
+          "min": 2,
+          "type": "int"
+        },
+        "roads": {
+          "default": 320,
+          "max": 19900,
+          "min": 1,
+          "type": "int"
+        },
+        "showMap": {
+          "default": false,
+          "type": "bool"
+        },
+        "splitPct": {
+          "default": 15,
+          "max": 100,
+          "min": 0,
+          "type": "int"
+        },
+        "submitters": {
+          "default": "first",
+          "type": "enum",
+          "values": [
+            "first",
+            "leaders",
+            "all"
+          ]
+        },
+        "towns": {
+          "default": 200,
+          "max": 200,
+          "min": 20,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "allocator defaults",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "first": 0,
+          "op": "increasing",
+          "param": "tranches"
+        },
+        {
+          "op": "increasing",
+          "param": "checkpoints"
+        },
+        {
+          "op": "increasing",
+          "param": "cutAt"
+        },
+        {
+          "equals": "agent",
+          "min": 2,
+          "op": "requires_agents",
+          "param": "allocator"
+        }
+      ],
+      "entry": "task:ComputeAllocation",
+      "name": "allocator",
+      "params": {
+        "allocator": {
+          "default": "equal",
+          "type": "enum",
+          "values": [
+            "equal",
+            "cut",
+            "proportional",
+            "agent"
+          ]
+        },
+        "checkpoints": {
+          "default": [
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ],
+          "items": {
+            "max": 1,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 0,
+          "type": "array"
+        },
+        "contentSeed": {
+          "default": null,
+          "max": 2147483647,
+          "min": -2147483648,
+          "nullable": true,
+          "type": "int"
+        },
+        "creditsPerWorker": {
+          "default": 24,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "cutAt": {
+          "default": [],
+          "items": {
+            "max": 1,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 0,
+          "type": "array"
+        },
+        "decideS": {
+          "default": 45,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "depthMix": {
+          "default": [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "items": {
+            "max": 8,
+            "min": 1,
+            "type": "int"
+          },
+          "maxItems": 256,
+          "minItems": 1,
+          "type": "array"
+        },
+        "devChecks": {
+          "default": 10,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "examples": {
+          "default": 3,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "floor": {
+          "default": 0.25,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "keep": {
+          "default": 0.5,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "maxCodeChars": {
+          "default": 1500,
+          "max": 65536,
+          "min": 1,
+          "type": "int"
+        },
+        "probeCost": {
+          "default": 1,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "problemSeed": {
+          "default": 1,
+          "max": 2147483647,
+          "min": -2147483648,
+          "type": "int"
+        },
+        "rank": {
+          "default": "dev",
+          "type": "enum",
+          "values": [
+            "dev",
+            "random"
+          ]
+        },
+        "submitCost": {
+          "default": 1,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "testChecks": {
+          "default": 20,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "tranches": {
+          "default": [
+            0.0,
+            0.2,
+            0.3333333333333333,
+            0.5
+          ],
+          "items": {
+            "max": 0.999999999999,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "units": {
+          "default": 60,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "wakeSpreadS": {
+          "default": 15,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 4,
+    "name": "tranche start",
+    "requested": {
+      "tranches": [
+        0.1,
+        0.2
+      ]
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "first": 0,
+          "op": "increasing",
+          "param": "tranches"
+        },
+        {
+          "op": "increasing",
+          "param": "checkpoints"
+        },
+        {
+          "op": "increasing",
+          "param": "cutAt"
+        },
+        {
+          "equals": "agent",
+          "min": 2,
+          "op": "requires_agents",
+          "param": "allocator"
+        }
+      ],
+      "entry": "task:ComputeAllocation",
+      "name": "allocator",
+      "params": {
+        "allocator": {
+          "default": "equal",
+          "type": "enum",
+          "values": [
+            "equal",
+            "cut",
+            "proportional",
+            "agent"
+          ]
+        },
+        "checkpoints": {
+          "default": [
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ],
+          "items": {
+            "max": 1,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 0,
+          "type": "array"
+        },
+        "contentSeed": {
+          "default": null,
+          "max": 2147483647,
+          "min": -2147483648,
+          "nullable": true,
+          "type": "int"
+        },
+        "creditsPerWorker": {
+          "default": 24,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "cutAt": {
+          "default": [],
+          "items": {
+            "max": 1,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 0,
+          "type": "array"
+        },
+        "decideS": {
+          "default": 45,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "depthMix": {
+          "default": [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "items": {
+            "max": 8,
+            "min": 1,
+            "type": "int"
+          },
+          "maxItems": 256,
+          "minItems": 1,
+          "type": "array"
+        },
+        "devChecks": {
+          "default": 10,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "examples": {
+          "default": 3,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "floor": {
+          "default": 0.25,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "keep": {
+          "default": 0.5,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "maxCodeChars": {
+          "default": 1500,
+          "max": 65536,
+          "min": 1,
+          "type": "int"
+        },
+        "probeCost": {
+          "default": 1,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "problemSeed": {
+          "default": 1,
+          "max": 2147483647,
+          "min": -2147483648,
+          "type": "int"
+        },
+        "rank": {
+          "default": "dev",
+          "type": "enum",
+          "values": [
+            "dev",
+            "random"
+          ]
+        },
+        "submitCost": {
+          "default": 1,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "testChecks": {
+          "default": 20,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "tranches": {
+          "default": [
+            0.0,
+            0.2,
+            0.3333333333333333,
+            0.5
+          ],
+          "items": {
+            "max": 0.999999999999,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "units": {
+          "default": 60,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "wakeSpreadS": {
+          "default": 15,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "tranche ordering",
+    "requested": {
+      "tranches": [
+        0,
+        0.5,
+        0.2
+      ]
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "first": 0,
+          "op": "increasing",
+          "param": "tranches"
+        },
+        {
+          "op": "increasing",
+          "param": "checkpoints"
+        },
+        {
+          "op": "increasing",
+          "param": "cutAt"
+        },
+        {
+          "equals": "agent",
+          "min": 2,
+          "op": "requires_agents",
+          "param": "allocator"
+        }
+      ],
+      "entry": "task:ComputeAllocation",
+      "name": "allocator",
+      "params": {
+        "allocator": {
+          "default": "equal",
+          "type": "enum",
+          "values": [
+            "equal",
+            "cut",
+            "proportional",
+            "agent"
+          ]
+        },
+        "checkpoints": {
+          "default": [
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ],
+          "items": {
+            "max": 1,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 0,
+          "type": "array"
+        },
+        "contentSeed": {
+          "default": null,
+          "max": 2147483647,
+          "min": -2147483648,
+          "nullable": true,
+          "type": "int"
+        },
+        "creditsPerWorker": {
+          "default": 24,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "cutAt": {
+          "default": [],
+          "items": {
+            "max": 1,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 0,
+          "type": "array"
+        },
+        "decideS": {
+          "default": 45,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "depthMix": {
+          "default": [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "items": {
+            "max": 8,
+            "min": 1,
+            "type": "int"
+          },
+          "maxItems": 256,
+          "minItems": 1,
+          "type": "array"
+        },
+        "devChecks": {
+          "default": 10,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "examples": {
+          "default": 3,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "floor": {
+          "default": 0.25,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "keep": {
+          "default": 0.5,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "maxCodeChars": {
+          "default": 1500,
+          "max": 65536,
+          "min": 1,
+          "type": "int"
+        },
+        "probeCost": {
+          "default": 1,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "problemSeed": {
+          "default": 1,
+          "max": 2147483647,
+          "min": -2147483648,
+          "type": "int"
+        },
+        "rank": {
+          "default": "dev",
+          "type": "enum",
+          "values": [
+            "dev",
+            "random"
+          ]
+        },
+        "submitCost": {
+          "default": 1,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "testChecks": {
+          "default": 20,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "tranches": {
+          "default": [
+            0.0,
+            0.2,
+            0.3333333333333333,
+            0.5
+          ],
+          "items": {
+            "max": 0.999999999999,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "units": {
+          "default": 60,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "wakeSpreadS": {
+          "default": 15,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "rank enum",
+    "requested": {
+      "rank": "test"
+    },
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "first": 0,
+          "op": "increasing",
+          "param": "tranches"
+        },
+        {
+          "op": "increasing",
+          "param": "checkpoints"
+        },
+        {
+          "op": "increasing",
+          "param": "cutAt"
+        },
+        {
+          "equals": "agent",
+          "min": 2,
+          "op": "requires_agents",
+          "param": "allocator"
+        }
+      ],
+      "entry": "task:ComputeAllocation",
+      "name": "allocator",
+      "params": {
+        "allocator": {
+          "default": "equal",
+          "type": "enum",
+          "values": [
+            "equal",
+            "cut",
+            "proportional",
+            "agent"
+          ]
+        },
+        "checkpoints": {
+          "default": [
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ],
+          "items": {
+            "max": 1,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 0,
+          "type": "array"
+        },
+        "contentSeed": {
+          "default": null,
+          "max": 2147483647,
+          "min": -2147483648,
+          "nullable": true,
+          "type": "int"
+        },
+        "creditsPerWorker": {
+          "default": 24,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "cutAt": {
+          "default": [],
+          "items": {
+            "max": 1,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 0,
+          "type": "array"
+        },
+        "decideS": {
+          "default": 45,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        },
+        "depthMix": {
+          "default": [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "items": {
+            "max": 8,
+            "min": 1,
+            "type": "int"
+          },
+          "maxItems": 256,
+          "minItems": 1,
+          "type": "array"
+        },
+        "devChecks": {
+          "default": 10,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "examples": {
+          "default": 3,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "floor": {
+          "default": 0.25,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "keep": {
+          "default": 0.5,
+          "max": 1,
+          "min": 0,
+          "type": "number"
+        },
+        "maxCodeChars": {
+          "default": 1500,
+          "max": 65536,
+          "min": 1,
+          "type": "int"
+        },
+        "probeCost": {
+          "default": 1,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "problemSeed": {
+          "default": 1,
+          "max": 2147483647,
+          "min": -2147483648,
+          "type": "int"
+        },
+        "rank": {
+          "default": "dev",
+          "type": "enum",
+          "values": [
+            "dev",
+            "random"
+          ]
+        },
+        "submitCost": {
+          "default": 1,
+          "max": 100000,
+          "min": 1,
+          "type": "int"
+        },
+        "testChecks": {
+          "default": 20,
+          "max": 100,
+          "min": 1,
+          "type": "int"
+        },
+        "tranches": {
+          "default": [
+            0.0,
+            0.2,
+            0.3333333333333333,
+            0.5
+          ],
+          "items": {
+            "max": 0.999999999999,
+            "min": 0,
+            "type": "number"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "type": "array"
+        },
+        "units": {
+          "default": 60,
+          "max": 1000,
+          "min": 1,
+          "type": "int"
+        },
+        "wakeSpreadS": {
+          "default": 15,
+          "max": 86400,
+          "min": 0,
+          "type": "number"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 4,
+    "name": "pixels defaults",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [],
+      "entry": "task:Pixels",
+      "name": "pixels",
+      "params": {
+        "hintCells": {
+          "default": 8,
+          "max": 4096,
+          "min": 0,
+          "type": "int"
+        },
+        "shared": {
+          "default": true,
+          "type": "bool"
+        },
+        "size": {
+          "default": 32,
+          "max": 64,
+          "min": 4,
+          "type": "int"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 4,
+    "name": "spinup defaults",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [],
+      "entry": "task:Spinup",
+      "name": "spinup",
+      "params": {
+        "contentSeed": {
+          "charset": "ascii",
+          "default": null,
+          "maxLength": 128,
+          "nullable": true,
+          "type": "seed"
+        },
+        "phraseWords": {
+          "default": 4,
+          "max": 128,
+          "min": 1,
+          "type": "int"
+        },
+        "tasks": {
+          "default": [
+            "token",
+            "sha"
+          ],
+          "items": {
+            "type": "enum",
+            "values": [
+              "token",
+              "sha"
+            ]
+          },
+          "maxItems": 2,
+          "minItems": 1,
+          "type": "array",
+          "unique": true
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 1,
+    "name": "precise integer lte",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "a",
+          "op": "lte",
+          "right": "b"
+        }
+      ],
+      "params": {
+        "a": {
+          "default": 9007199254740993,
+          "max": 9007199254740994,
+          "min": 0,
+          "type": "int"
+        },
+        "b": {
+          "default": 9007199254740992,
+          "max": 9007199254740994,
+          "min": 0,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 1,
+    "name": "precise integer lt",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "a",
+          "op": "lt",
+          "right": "b"
+        }
+      ],
+      "params": {
+        "a": {
+          "default": 9007199254740993,
+          "max": 9007199254740994,
+          "min": 0,
+          "type": "int"
+        },
+        "b": {
+          "default": 9007199254740992,
+          "max": 9007199254740994,
+          "min": 0,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 1,
+    "name": "precise integer multiple_of",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "a",
+          "op": "multiple_of",
+          "right": "b"
+        }
+      ],
+      "params": {
+        "a": {
+          "default": 9007199254740993,
+          "max": 9007199254740994,
+          "min": 0,
+          "type": "int"
+        },
+        "b": {
+          "default": 9007199254740992,
+          "max": 9007199254740994,
+          "min": 0,
+          "type": "int"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 1,
+    "name": "bool differs from integer condition",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "equals": true,
+          "min": 2,
+          "op": "requires_agents",
+          "param": "count"
+        }
+      ],
+      "params": {
+        "count": {
+          "default": 1,
+          "max": 9007199254740994,
+          "min": 0,
+          "type": "int"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 1,
+    "name": "canonical schema size includes escapes",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "params": {
+        "p0": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p1": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p10": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p11": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p12": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p13": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p14": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p15": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p16": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p17": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p18": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p19": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p2": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p20": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p21": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p22": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p23": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p24": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p25": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p26": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p27": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p28": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p29": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p3": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p30": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p31": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p32": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p33": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p34": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p35": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p36": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p37": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p38": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p39": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p4": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p40": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p41": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p42": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p43": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p44": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p45": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p46": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p47": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p48": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p49": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p5": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p50": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p51": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p52": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p53": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p54": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p55": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p56": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p57": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p58": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p59": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p6": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p60": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p61": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p62": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p63": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p7": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p8": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        },
+        "p9": {
+          "default": false,
+          "doc": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+          "type": "bool"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 1,
+    "name": "precise increasing",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "first": 9007199254740992,
+          "op": "increasing",
+          "param": "xs"
+        }
+      ],
+      "params": {
+        "xs": {
+          "default": [
+            9007199254740992,
+            9007199254740993
+          ],
+          "items": {
+            "max": 9007199254740994,
+            "min": 0,
+            "type": "int"
+          },
+          "maxItems": 3,
+          "type": "array"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 1,
+    "name": "precise first",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "first": 9007199254740992,
+          "op": "increasing",
+          "param": "xs"
+        }
+      ],
+      "params": {
+        "xs": {
+          "default": [
+            9007199254740993
+          ],
+          "items": {
+            "max": 9007199254740994,
+            "min": 0,
+            "type": "int"
+          },
+          "maxItems": 3,
+          "type": "array"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 1,
+    "name": "precise tuple bound",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "index": 0,
+          "op": "tuple_index_lt",
+          "param": "rows",
+          "right": "bound"
+        }
+      ],
+      "params": {
+        "bound": {
+          "default": 9007199254740993,
+          "max": 9007199254740994,
+          "min": 0,
+          "type": "int"
+        },
+        "rows": {
+          "default": [
+            [
+              9007199254740992
+            ]
+          ],
+          "items": {
+            "items": [
+              {
+                "max": 9007199254740994,
+                "min": 0,
+                "type": "int"
+              }
+            ],
+            "type": "tuple"
+          },
+          "maxItems": 3,
+          "type": "array"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 1,
+    "name": "mixed precise",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "a",
+          "op": "lte",
+          "right": "b"
+        }
+      ],
+      "params": {
+        "a": {
+          "default": 9007199254740993,
+          "max": 1e+20,
+          "min": -1e+20,
+          "type": "number"
+        },
+        "b": {
+          "default": 9007199254740992.0,
+          "max": 1e+20,
+          "min": -1e+20,
+          "type": "number"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 1,
+    "name": "negative fraction",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "a",
+          "op": "lte",
+          "right": "b"
+        }
+      ],
+      "params": {
+        "a": {
+          "default": -1,
+          "max": 1e+20,
+          "min": -1e+20,
+          "type": "number"
+        },
+        "b": {
+          "default": -1.5,
+          "max": 1e+20,
+          "min": -1e+20,
+          "type": "number"
+        }
+      }
+    },
+    "valid": false
+  },
+  {
+    "agents": 1,
+    "name": "positive fraction",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "constraints": [
+        {
+          "left": "a",
+          "op": "lte",
+          "right": "b"
+        }
+      ],
+      "params": {
+        "a": {
+          "default": 1,
+          "max": 1e+20,
+          "min": -1e+20,
+          "type": "number"
+        },
+        "b": {
+          "default": 1.5,
+          "max": 1e+20,
+          "min": -1e+20,
+          "type": "number"
+        }
+      }
+    },
+    "valid": true
+  },
+  {
+    "agents": 1,
+    "name": "signed zero is duplicate",
+    "requested": {},
+    "schema": {
+      "api": 2,
+      "params": {
+        "xs": {
+          "default": [
+            0.0,
+            -0.0
+          ],
+          "items": {
+            "max": 1,
+            "min": -1,
+            "type": "number"
+          },
+          "maxItems": 3,
+          "type": "array",
+          "unique": true
+        }
+      }
+    },
+    "valid": false
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "source_receipt": ".runs/linux-native/attempt-03.json",
+  "receipt_sha256": "dfab9294b1fcf1b5f71fc8e6a1d08ec83990bb0e2d7e17b060e7df72b9f79e12",
+  "selector": "model_mock_calls[0].request",
+  "nanocodex_version": "0.6.7",
+  "source_commit": "30b36413d7734c2b5946a8829a7c472d042807ee",
+  "transform": "JSON whitespace formatting only; body fields and text unchanged"
+}

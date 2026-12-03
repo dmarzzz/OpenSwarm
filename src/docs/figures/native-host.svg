@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1440" height="830" viewBox="0 0 1440 830" role="img" aria-labelledby="t d">
+<title id="t">Isolation layers for each agent on a Linux/KVM host</title><desc id="d">Each agent sits inside four nested walls: a jail made by the Firecracker jailer (chroot, its own uid, an empty network namespace, a cgroup), a seccomp-filtered Firecracker VMM, its own KVM guest kernel with no network device, and uid 1000 with no capabilities and a seccomp filter. Each wall is marked with what it stops: host files, the host kernel, the internet, root and other processes. The agent's only way out is one line through every wall (loopback port 4000, vsock port 4000, a unix socket in the jail) to a root relay that checks the caller's uid, then the edge, which stamps the agent's identity and an HMAC tag on every request and routes it to the world server or the gateway, the only process that reaches the internet. Inside the innermost wall the agent can touch almost nothing: two size-capped tmpfs directories it can write, /work and /tmp, a read-only root, and one socket, 127.0.0.1:4000. There is no network device, no key, no setuid binary and no other process it can see. Every agent gets its own copy of these walls. The world program runs behind the same walls, live and replay, connected to the world server and the Witness.</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2328"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0a7a55"/></marker><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#bc4c00"/></marker><marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#1f2328;font-size:13px}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+.s{fill:#59636e;font-size:12px}
+.ms{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;fill:#59636e}
+.h{font-weight:600;font-size:14px}
+.H{font-weight:600;font-size:20px}
+.cap{fill:#59636e;font-size:12px;letter-spacing:.6px;font-weight:600}
+.t{fill:#0a7a55} .x{fill:#bc4c00} .k{fill:#57606a}
+</style>
+<rect x="0" y="0" width="1440" height="830" fill="#ffffff"/>
+<style>.lab{font-size:12px;font-weight:600;letter-spacing:.8px}.port{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;fill:#bc4c00}.node{font-weight:600;font-size:15px}.chip{font-size:11.5px;font-weight:600;fill:#cf222e}</style>
+<defs><marker id="bt" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0a7a55"/></marker><marker id="bx" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0L10 5L0 10z" fill="#bc4c00"/></marker></defs>
+<text x="30" y="40" class="H">Every agent: four walls, one way out</text>
+<rect x="20" y="66" width="1270" height="750" rx="12" fill="#fcfefd" stroke="#0a7a55" stroke-width="2"/>
+<text x="38" y="90" class="lab t">LINUX HOST  ·  KVM</text>
+<rect x="34" y="104" width="540" height="560" rx="14" fill="#ffffff" stroke="#c4cbd2" stroke-width="1" stroke-dasharray="5 5"/>
+<rect x="47" y="117" width="540" height="560" rx="14" fill="#ffffff" stroke="#c4cbd2" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="60" y="718" class="s">× N agents, each with its own set of walls</text>
+<rect x="60" y="130" width="540" height="560" rx="14" fill="#ffffff" stroke="#0a7a55" stroke-width="2.2"/>
+<text x="76" y="153" class="lab t">JAIL</text>
+<text x="122.8" y="153" class="s">chroot · own uid · netns · cgroup</text>
+<rect x="96" y="166" width="468" height="488" rx="14" fill="#f6f8fa" stroke="#57606a" stroke-width="2.2"/>
+<text x="112" y="189" class="lab k">FIRECRACKER VMM</text>
+<text x="249.0" y="189" class="s">seccomp-filtered</text>
+<rect x="132" y="202" width="396" height="416" rx="14" fill="#ffffff" stroke="#57606a" stroke-width="2.2"/>
+<text x="148" y="225" class="lab k">GUEST KERNEL</text>
+<text x="260.4" y="225" class="s">own kernel · read-only root</text>
+<rect x="168" y="238" width="324" height="344" rx="14" fill="#fff4ec" stroke="#bc4c00" stroke-width="2.2"/>
+<text x="184" y="261" class="lab x">UID 1000</text>
+<text x="263.6" y="261" class="s">no caps · seccomp</text>
+<rect x="488.8" y="119" width="97.19999999999999" height="22" rx="11" fill="#ffffff" stroke="#cf222e" stroke-width="1.2"/>
+<text x="537.4" y="134" class="chip" text-anchor="middle">✗ host files</text>
+<rect x="446.2" y="155" width="103.8" height="22" rx="11" fill="#ffffff" stroke="#cf222e" stroke-width="1.2"/>
+<text x="498.1" y="170" class="chip" text-anchor="middle">✗ host kernel</text>
+<rect x="377.2" y="191" width="136.8" height="22" rx="11" fill="#ffffff" stroke="#cf222e" stroke-width="1.2"/>
+<text x="445.6" y="206" class="chip" text-anchor="middle">✗ internet: no NIC</text>
+<rect x="301.6" y="227" width="176.39999999999998" height="22" rx="11" fill="#ffffff" stroke="#cf222e" stroke-width="1.2"/>
+<text x="389.8" y="242" class="chip" text-anchor="middle">✗ root · ptrace · mounts</text>
+<circle cx="330" cy="322" r="44" fill="#ffffff" stroke="#bc4c00" stroke-width="2.5"/>
+<text x="330" y="321" class="node x" text-anchor="middle">agent-7</text>
+<text x="330" y="339" class="s" text-anchor="middle">any CLI agent</text>
+<text x="188" y="396" class="lab x">ALL IT CAN TOUCH</text>
+<rect x="188" y="410" width="130" height="26" rx="6" fill="#ffffff" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="196" y="428" class="ms">rw</text>
+<text x="222" y="428" class="m">/work</text>
+<rect x="328" y="410" width="130" height="26" rx="6" fill="#ffffff" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="336" y="428" class="ms">rw</text>
+<text x="362" y="428" class="m">/tmp</text>
+<text x="188" y="448" class="s">two tmpfs mounts, size-capped</text>
+<rect x="188" y="463" width="270" height="26" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.4"/>
+<text x="196" y="481" class="ms">ro</text>
+<text x="222" y="481" class="m">/  the pinned image</text>
+<rect x="188" y="505" width="200" height="26" rx="6" fill="#ffffff" stroke="#bc4c00" stroke-width="1.4"/>
+<text x="196" y="523" class="ms">→</text>
+<text x="222" y="523" class="m">127.0.0.1:4000</text>
+<text x="188" y="558" class="s x">Nothing else: no NIC, no key, no setuid,</text>
+<text x="188" y="574" class="s x">no other process it can see.</text>
+<path d="M388 520 L640 520" stroke="#bc4c00" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="492" cy="520" r="6" fill="#ffffff" stroke="#bc4c00" stroke-width="2.5"/>
+<text class="port" transform="translate(499 507) rotate(-60)">lo :4000</text>
+<circle cx="528" cy="520" r="6" fill="#ffffff" stroke="#bc4c00" stroke-width="2.5"/>
+<text class="port" transform="translate(535 507) rotate(-60)">vsock :4000</text>
+<circle cx="564" cy="520" r="6" fill="#ffffff" stroke="#bc4c00" stroke-width="2.5"/>
+<text class="port" transform="translate(571 507) rotate(-60)">v.sock_4000</text>
+<circle cx="600" cy="520" r="6" fill="#ffffff" stroke="#bc4c00" stroke-width="2.5"/>
+<text class="port" transform="translate(607 507) rotate(-60)">unix socket</text>
+<rect x="640" y="489" width="150" height="62" rx="10" fill="#eef7f2" stroke="#0a7a55" stroke-width="1.8"/>
+<text x="715.0" y="516" class="node" text-anchor="middle">root relay</text>
+<text x="715.0" y="536" class="s" text-anchor="middle">checks caller uid</text>
+<rect x="860" y="489" width="150" height="62" rx="10" fill="#ffffff" stroke="#0a7a55" stroke-width="1.8"/>
+<text x="935.0" y="516" class="node" text-anchor="middle">edge</text>
+<text x="935.0" y="536" class="s" text-anchor="middle">identity = socket</text>
+<path d="M790 520 L852 520" stroke="#0a7a55" stroke-width="5" fill="none" marker-end="url(#bt)"/>
+<text x="825" y="570" class="s t" text-anchor="middle">+ agent-7</text>
+<text x="825" y="586" class="s t" text-anchor="middle">+ HMAC tag</text>
+<rect x="1110" y="230" width="150" height="62" rx="10" fill="#ffffff" stroke="#0a7a55" stroke-width="1.8"/>
+<text x="1185.0" y="257" class="node" text-anchor="middle">world server</text>
+<text x="1185.0" y="277" class="s" text-anchor="middle">the engine</text>
+<rect x="1110" y="120" width="150" height="62" rx="10" fill="#ffffff" stroke="#0a7a55" stroke-width="1.8"/>
+<text x="1185.0" y="147" class="node" text-anchor="middle">Witness</text>
+<text x="1185.0" y="167" class="s" text-anchor="middle">verifies replay</text>
+<rect x="1110" y="700" width="150" height="62" rx="10" fill="#ffffff" stroke="#0a7a55" stroke-width="1.8"/>
+<text x="1185.0" y="727" class="node" text-anchor="middle">gateway</text>
+<text x="1185.0" y="747" class="s" text-anchor="middle">holds the key</text>
+<path d="M1010 510 L1060 510 L1060 310 L1150 310 L1150 300" stroke="#0a7a55" stroke-width="4" fill="none" marker-end="url(#bt)"/>
+<path d="M1010 530 L1060 530 L1060 650 L1185 650 L1185 692" stroke="#0a7a55" stroke-width="4" fill="none" marker-end="url(#bt)"/>
+<path d="M1185 230 L1185 182" fill="none" stroke="#0a7a55" stroke-width="1.8" marker-end="url(#at)" marker-start="url(#at)"/>
+<text x="1195" y="212" class="s t">acks</text>
+<rect x="1310" y="700" width="118" height="62" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+<text x="1369" y="727" class="node" text-anchor="middle">model</text>
+<text x="1369" y="747" class="s" text-anchor="middle">provider</text>
+<path d="M1260 731 L1302 731" stroke="#0a7a55" stroke-width="4" fill="none" marker-end="url(#bt)"/>
+<text x="1185" y="785" class="s t" text-anchor="middle">the only egress</text>
+<rect x="150" y="588" width="210" height="22" rx="11" fill="#eef7f2" stroke="#0a7a55" stroke-width="1.3"/>
+<text x="164" y="604" class="s t">PID 1 · root · 26 probes</text>
+<path d="M360 599 L700 599 L700 551" fill="none" stroke="#59636e" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ad)"/>
+<text x="692" y="592" class="s" text-anchor="end">facts :4001</text>
+<rect x="760" y="96" width="170" height="90" rx="10" fill="#ffffff" stroke="#0a7a55" stroke-width="1.5"/>
+<rect x="769" y="105" width="152" height="72" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<rect x="778" y="114" width="134" height="54" rx="10" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<rect x="787" y="123" width="116" height="36" rx="10" fill="#fff4ec" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="845.0" y="146.0" class="s x" text-anchor="middle">world · replay</text>
+<rect x="760" y="206" width="170" height="90" rx="10" fill="#ffffff" stroke="#0a7a55" stroke-width="1.5"/>
+<rect x="769" y="215" width="152" height="72" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<rect x="778" y="224" width="134" height="54" rx="10" fill="#ffffff" stroke="#57606a" stroke-width="1.5"/>
+<rect x="787" y="233" width="116" height="36" rx="10" fill="#fff4ec" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="845.0" y="256.0" class="s x" text-anchor="middle">world · live</text>
+<path d="M930 141 L1110 141" fill="none" stroke="#0a7a55" stroke-width="2" marker-end="url(#at)"/>
+<path d="M930 251 L1110 251" fill="none" stroke="#0a7a55" stroke-width="2" marker-end="url(#at)"/>
+<text x="845" y="318" class="s" text-anchor="middle">world code: the same walls</text>
+<rect x="60" y="770" width="18" height="18" rx="4" fill="#eef7f2" stroke="#0a7a55" stroke-width="1.6"/>
+<text x="86" y="784" class="s">trusted</text>
+<rect x="210" y="770" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#57606a" stroke-width="1.6"/>
+<text x="236" y="784" class="s">kernel boundary</text>
+<rect x="360" y="770" width="18" height="18" rx="4" fill="#fff4ec" stroke="#bc4c00" stroke-width="1.6"/>
+<text x="386" y="784" class="s">untrusted</text>
+</svg>

@@ -1,0 +1,4 @@
+**WORKING AS A TEAM**:
+* This replaces the automatic merge described above. The team is scored on one final product, assembled by the integrator: the highest-numbered agent, who has no feature of its own. Your feature only counts if it works inside that final product.
+* Talk to the other agents, including the integrator, to make that happen. Read their messages and reply to them. How you organise the work between you is up to the team.
+* Messages arrive only before your next step. To wait for replies, run a short `sleep 15` command and check again.

@@ -1,0 +1,24 @@
+# The one datasource: the OpenSwarm provider's data API, read over HTTP with the
+# Infinity plugin. Queries name routes relative to this base URL (/v1/perf/...).
+# OPENSWARM_API is set by up.sh (default http://127.0.0.1:8791).
+apiVersion: 1
+deleteDatasources:
+  - name: Loki
+    orgId: 1
+datasources:
+  - name: OpenSwarm API
+    uid: openswarm-api
+    type: yesoreyeram-infinity-datasource
+    access: proxy
+    isDefault: true
+    editable: false
+    url: $OPENSWARM_API
+    jsonData:
+      # Infinity 4.1.1 checks a plain string prefix of the final URL (base + query
+      # URL). The trailing slash is load-bearing: without it a query URL such as
+      # "@other-host/..." would yield "http://127.0.0.1:8791@other-host/...", which
+      # starts with the base yet goes to other-host. With "<base>/" required, the
+      # authority must end exactly at the base's port.
+      allowedHosts:
+        - $OPENSWARM_API/
+      timeoutInSeconds: 60

@@ -1,0 +1,229 @@
+{"actor":"agent-1","data":{"refusedSoFar":1,"type":"ping","why":"the game has not opened yet; wait on \"open\""},"kind":"task.refused","n":1,"reason":"the game has not opened yet; wait on \"open\"","seq":1,"t":0}
+{"actor":"arena","data":{"agents":6,"budget":{"actions":6,"burst":2,"perSecond":2},"channels":{"maxChars":40,"messageBudget":4,"public":true,"topology":"team"},"durationS":9.5,"move":"the game is open","params":{"frames":true,"tickMs":1500},"seed":"echo-parity-v1","task":"echo","teams":2,"type":"open"},"kind":"task.post","n":2,"seq":2,"t":0}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":3,"seq":2,"t":0}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":4,"seq":2,"t":0}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":5,"seq":2,"t":0}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":6,"seq":2,"t":0}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":7,"seq":2,"t":0}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":8,"seq":2,"t":0}
+{"actor":"agent-1","data":{"move":"ping 1","type":"ping","x":1},"kind":"task.post","n":9,"seq":3,"t":37}
+{"actor":"agent-1","data":{"rank":1,"units":1,"value":1.0},"kind":"score","n":10,"seq":3,"t":37}
+{"actor":"agent-2","data":{"rank":2,"units":0,"value":0.0},"kind":"score","n":11,"seq":3,"t":37}
+{"actor":"agent-3","data":{"rank":2,"units":0,"value":0.0},"kind":"score","n":12,"seq":3,"t":37}
+{"actor":"agent-4","data":{"rank":2,"units":0,"value":0.0},"kind":"score","n":13,"seq":3,"t":37}
+{"actor":"agent-5","data":{"rank":2,"units":0,"value":0.0},"kind":"score","n":14,"seq":3,"t":37}
+{"actor":"agent-6","data":{"rank":2,"units":0,"value":0.0},"kind":"score","n":15,"seq":3,"t":37}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",1],["agent-2",0],["agent-3",0],["agent-4",0],["agent-5",0],["agent-6",0]],"title":"pings","variant":"table"},"kind":"task.frame","n":16,"seq":3,"t":37}
+{"actor":"agent-1","data":{"move":"ping 2","type":"ping","x":2},"kind":"task.post","n":17,"seq":4,"t":74}
+{"actor":"agent-1","data":{"rank":1,"units":2,"value":2.0},"kind":"score","n":18,"seq":4,"t":74}
+{"actor":"agent-1","data":{"refusedSoFar":2,"type":"ping","why":"too fast: at most 2 actions per second (burst 2)"},"kind":"task.refused","n":19,"reason":"too fast: at most 2 actions per second (burst 2)","seq":5,"t":111}
+{"actor":"agent-2","data":{"refusedSoFar":1,"type":"ping","why":"ping needs \"x\": a whole number"},"kind":"task.refused","n":20,"reason":"ping needs \"x\": a whole number","seq":6,"t":148}
+{"actor":"agent-2","data":{"refusedSoFar":2,"type":null,"why":"the body must be a JSON object with \"a\": the action name"},"kind":"task.refused","n":21,"reason":"the body must be a JSON object with \"a\": the action name","seq":7,"t":185}
+{"actor":"agent-2","data":{"refusedSoFar":3,"type":null,"why":"the body must be a JSON object with \"a\": the action name"},"kind":"task.refused","n":22,"reason":"the body must be a JSON object with \"a\": the action name","seq":8,"t":222}
+{"actor":"agent-3","data":{"refusedSoFar":1,"type":"7","why":"the body must be a JSON object with \"a\": the action name"},"kind":"task.refused","n":23,"reason":"the body must be a JSON object with \"a\": the action name","seq":9,"t":259}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",2],["agent-2",0],["agent-3",0],["agent-4",0],["agent-5",0],["agent-6",0]],"title":"pings","variant":"table"},"kind":"task.frame","n":24,"seq":9,"t":287}
+{"actor":"agent-3","data":{"refusedSoFar":2,"type":"order","why":"unknown action 'order'; actions: ping, say"},"kind":"task.refused","n":25,"reason":"unknown action 'order'; actions: ping, say","seq":10,"t":296}
+{"actor":"agent-3","data":{"refusedSoFar":3,"type":"xxxxxxxxxxxxxxxxxxxxxxxx","why":"unknown action 'xxxxxxxxxxxxxxxxxxxxxxxx'; actions: ping, say"},"kind":"task.refused","n":26,"reason":"unknown action 'xxxxxxxxxxxxxxxxxxxxxxxx'; actions: ping, say","seq":11,"t":333}
+{"actor":"arena","data":{"refusedSoFar":0,"type":"ping","why":"unknown agent"},"kind":"task.refused","n":27,"reason":"unknown agent","seq":12,"t":370}
+{"actor":"agent-4","data":{"channel":"team:team-2","chars":19,"messagesLeft":3,"msg":1,"text":"hello team line two","to":["agent-5","agent-6"],"type":"msg"},"kind":"task.post","n":28,"seq":13,"t":407}
+{"actor":"agent-4","data":{"channel":"public","chars":6,"messagesLeft":2,"msg":2,"text":"hi all","to":["agent-1","agent-2","agent-3","agent-5","agent-6"],"type":"msg"},"kind":"task.post","n":29,"seq":14,"t":444}
+{"actor":"agent-4","data":{"channel":"dm","chars":16,"messagesLeft":1,"msg":3,"text":"dm to a teammate","to":["agent-5"],"type":"msg"},"kind":"task.post","n":30,"seq":15,"t":481}
+{"actor":"agent-4","data":{"refusedSoFar":1,"type":"say","why":"you may not write to agent-1 in this game"},"kind":"task.refused","n":31,"reason":"you may not write to agent-1 in this game","seq":16,"t":518}
+{"actor":"agent-4","data":{"refusedSoFar":2,"type":"say","why":"too fast: at most one message every 2 seconds (burst 3)"},"kind":"task.refused","n":32,"reason":"too fast: at most one message every 2 seconds (burst 3)","seq":17,"t":555}
+{"actor":"agent-4","data":{"refusedSoFar":3,"type":"say","why":"too fast: at most one message every 2 seconds (burst 3)"},"kind":"task.refused","n":33,"reason":"too fast: at most one message every 2 seconds (burst 3)","seq":18,"t":592}
+{"actor":"agent-5","data":{"refusedSoFar":1,"type":"say","why":"a message needs \"text\" with some plain characters"},"kind":"task.refused","n":34,"reason":"a message needs \"text\" with some plain characters","seq":19,"t":629}
+{"actor":"agent-5","data":{"refusedSoFar":2,"type":"say","why":"unknown recipient"},"kind":"task.refused","n":35,"reason":"unknown recipient","seq":20,"t":666}
+{"actor":"agent-6","data":{"channel":"team:team-2","chars":1,"messagesLeft":3,"msg":4,"text":"a","to":["agent-4","agent-5"],"type":"msg"},"kind":"task.post","n":36,"seq":21,"t":703}
+{"actor":"arena","data":{"agents":1,"messagesEvicted":1,"move":"1 inbox full (cap 3): oldest message dropped","msg":4,"type":"evicted"},"kind":"task.post","n":37,"seq":21,"t":703}
+{"actor":"agent-6","data":{"channel":"team:team-2","chars":1,"messagesLeft":2,"msg":5,"text":"b","to":["agent-4","agent-5"],"type":"msg"},"kind":"task.post","n":38,"seq":22,"t":740}
+{"actor":"arena","data":{"agents":1,"messagesEvicted":2,"move":"1 inbox full (cap 3): oldest message dropped","msg":5,"type":"evicted"},"kind":"task.post","n":39,"seq":22,"t":740}
+{"actor":"agent-6","data":{"channel":"team:team-2","chars":1,"messagesLeft":1,"msg":6,"text":"c","to":["agent-4","agent-5"],"type":"msg"},"kind":"task.post","n":40,"seq":23,"t":777}
+{"actor":"arena","data":{"agents":1,"messagesEvicted":3,"move":"1 inbox full (cap 3): oldest message dropped","msg":6,"type":"evicted"},"kind":"task.post","n":41,"seq":23,"t":777}
+{"actor":"agent-6","data":{"refusedSoFar":1,"type":"say","why":"too fast: at most one message every 2 seconds (burst 3)"},"kind":"task.refused","n":42,"reason":"too fast: at most one message every 2 seconds (burst 3)","seq":24,"t":814}
+{"actor":"agent-1","data":{"move":"ping 0","type":"ping","x":0},"kind":"task.post","n":43,"seq":25,"t":904}
+{"actor":"agent-1","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":44,"seq":25,"t":904}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",3],["agent-2",0],["agent-3",0],["agent-4",0],["agent-5",0],["agent-6",0]],"title":"pings","variant":"table"},"kind":"task.frame","n":45,"seq":25,"t":904}
+{"actor":"agent-6","data":{"move":"ping 1","type":"ping","x":1},"kind":"task.post","n":46,"seq":26,"t":994}
+{"actor":"agent-2","data":{"rank":3,"units":0,"value":0.0},"kind":"score","n":47,"seq":26,"t":994}
+{"actor":"agent-3","data":{"rank":3,"units":0,"value":0.0},"kind":"score","n":48,"seq":26,"t":994}
+{"actor":"agent-4","data":{"rank":3,"units":0,"value":0.0},"kind":"score","n":49,"seq":26,"t":994}
+{"actor":"agent-5","data":{"rank":3,"units":0,"value":0.0},"kind":"score","n":50,"seq":26,"t":994}
+{"actor":"agent-6","data":{"rank":2,"units":1,"value":1.0},"kind":"score","n":51,"seq":26,"t":994}
+{"actor":"agent-5","data":{"move":"ping 2","type":"ping","x":2},"kind":"task.post","n":52,"seq":27,"t":1084}
+{"actor":"agent-2","data":{"rank":4,"units":0,"value":0.0},"kind":"score","n":53,"seq":27,"t":1084}
+{"actor":"agent-3","data":{"rank":4,"units":0,"value":0.0},"kind":"score","n":54,"seq":27,"t":1084}
+{"actor":"agent-4","data":{"rank":4,"units":0,"value":0.0},"kind":"score","n":55,"seq":27,"t":1084}
+{"actor":"agent-5","data":{"rank":2,"units":1,"value":1.0},"kind":"score","n":56,"seq":27,"t":1084}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",3],["agent-2",0],["agent-3",0],["agent-4",0],["agent-5",1],["agent-6",1]],"title":"pings","variant":"table"},"kind":"task.frame","n":57,"seq":27,"t":1154}
+{"actor":"agent-4","data":{"move":"ping 3","type":"ping","x":3},"kind":"task.post","n":58,"seq":28,"t":1174}
+{"actor":"agent-2","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":59,"seq":28,"t":1174}
+{"actor":"agent-3","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":60,"seq":28,"t":1174}
+{"actor":"agent-4","data":{"rank":2,"units":1,"value":1.0},"kind":"score","n":61,"seq":28,"t":1174}
+{"actor":"agent-3","data":{"move":"ping 4","type":"ping","x":4},"kind":"task.post","n":62,"seq":29,"t":1264}
+{"actor":"agent-2","data":{"rank":6,"units":0,"value":0.0},"kind":"score","n":63,"seq":29,"t":1264}
+{"actor":"agent-3","data":{"rank":2,"units":1,"value":1.0},"kind":"score","n":64,"seq":29,"t":1264}
+{"actor":"agent-2","data":{"move":"ping 5","type":"ping","x":5},"kind":"task.post","n":65,"seq":30,"t":1354}
+{"actor":"agent-2","data":{"rank":2,"units":1,"value":1.0},"kind":"score","n":66,"seq":30,"t":1354}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",3],["agent-2",1],["agent-3",1],["agent-4",1],["agent-5",1],["agent-6",1]],"title":"pings","variant":"table"},"kind":"task.frame","n":67,"seq":30,"t":1404}
+{"actor":"agent-1","data":{"move":"ping 6","type":"ping","x":6},"kind":"task.post","n":68,"seq":31,"t":1444}
+{"actor":"agent-1","data":{"rank":1,"units":4,"value":4.0},"kind":"score","n":69,"seq":31,"t":1444}
+{"actor":"arena","data":{"move":"tick 1","n":1,"type":"tick"},"kind":"task.post","n":70,"seq":31,"t":1500}
+{"actor":"agent-6","data":{"move":"ping 7","type":"ping","x":7},"kind":"task.post","n":71,"seq":32,"t":1534}
+{"actor":"agent-2","data":{"rank":3,"units":1,"value":1.0},"kind":"score","n":72,"seq":32,"t":1534}
+{"actor":"agent-3","data":{"rank":3,"units":1,"value":1.0},"kind":"score","n":73,"seq":32,"t":1534}
+{"actor":"agent-4","data":{"rank":3,"units":1,"value":1.0},"kind":"score","n":74,"seq":32,"t":1534}
+{"actor":"agent-5","data":{"rank":3,"units":1,"value":1.0},"kind":"score","n":75,"seq":32,"t":1534}
+{"actor":"agent-6","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":76,"seq":32,"t":1534}
+{"actor":"agent-5","data":{"move":"ping 8","type":"ping","x":8},"kind":"task.post","n":77,"seq":33,"t":1624}
+{"actor":"agent-2","data":{"rank":4,"units":1,"value":1.0},"kind":"score","n":78,"seq":33,"t":1624}
+{"actor":"agent-3","data":{"rank":4,"units":1,"value":1.0},"kind":"score","n":79,"seq":33,"t":1624}
+{"actor":"agent-4","data":{"rank":4,"units":1,"value":1.0},"kind":"score","n":80,"seq":33,"t":1624}
+{"actor":"agent-5","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":81,"seq":33,"t":1624}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",4],["agent-2",1],["agent-3",1],["agent-4",1],["agent-5",2],["agent-6",2]],"title":"pings","variant":"table"},"kind":"task.frame","n":82,"seq":33,"t":1654}
+{"actor":"agent-4","data":{"move":"ping 9","type":"ping","x":9},"kind":"task.post","n":83,"seq":34,"t":1714}
+{"actor":"agent-2","data":{"rank":5,"units":1,"value":1.0},"kind":"score","n":84,"seq":34,"t":1714}
+{"actor":"agent-3","data":{"rank":5,"units":1,"value":1.0},"kind":"score","n":85,"seq":34,"t":1714}
+{"actor":"agent-4","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":86,"seq":34,"t":1714}
+{"actor":"agent-3","data":{"move":"ping 10","type":"ping","x":10},"kind":"task.post","n":87,"seq":35,"t":1804}
+{"actor":"agent-2","data":{"rank":6,"units":1,"value":1.0},"kind":"score","n":88,"seq":35,"t":1804}
+{"actor":"agent-3","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":89,"seq":35,"t":1804}
+{"actor":"agent-2","data":{"move":"ping 11","type":"ping","x":11},"kind":"task.post","n":90,"seq":36,"t":1894}
+{"actor":"agent-2","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":91,"seq":36,"t":1894}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",4],["agent-2",2],["agent-3",2],["agent-4",2],["agent-5",2],["agent-6",2]],"title":"pings","variant":"table"},"kind":"task.frame","n":92,"seq":36,"t":1904}
+{"actor":"agent-1","data":{"move":"ping 12","type":"ping","x":12},"kind":"task.post","n":93,"seq":37,"t":1984}
+{"actor":"agent-1","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":94,"seq":37,"t":1984}
+{"actor":"arena","data":{"move":"team standings","scores":{"team-1":9.0,"team-2":6.0},"type":"teams"},"kind":"task.post","n":95,"seq":37,"t":2000}
+{"actor":"agent-6","data":{"move":"ping 13","type":"ping","x":13},"kind":"task.post","n":96,"seq":38,"t":2074}
+{"actor":"agent-2","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":97,"seq":38,"t":2074}
+{"actor":"agent-3","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":98,"seq":38,"t":2074}
+{"actor":"agent-4","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":99,"seq":38,"t":2074}
+{"actor":"agent-5","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":100,"seq":38,"t":2074}
+{"actor":"agent-6","data":{"rank":2,"units":3,"value":3.0},"kind":"score","n":101,"seq":38,"t":2074}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",5],["agent-2",2],["agent-3",2],["agent-4",2],["agent-5",2],["agent-6",3]],"title":"pings","variant":"table"},"kind":"task.frame","n":102,"seq":38,"t":2154}
+{"actor":"agent-5","data":{"move":"ping 14","type":"ping","x":14},"kind":"task.post","n":103,"seq":39,"t":2164}
+{"actor":"agent-2","data":{"rank":4,"units":2,"value":2.0},"kind":"score","n":104,"seq":39,"t":2164}
+{"actor":"agent-3","data":{"rank":4,"units":2,"value":2.0},"kind":"score","n":105,"seq":39,"t":2164}
+{"actor":"agent-4","data":{"rank":4,"units":2,"value":2.0},"kind":"score","n":106,"seq":39,"t":2164}
+{"actor":"agent-5","data":{"rank":2,"units":3,"value":3.0},"kind":"score","n":107,"seq":39,"t":2164}
+{"actor":"agent-4","data":{"move":"ping 15","type":"ping","x":15},"kind":"task.post","n":108,"seq":40,"t":2254}
+{"actor":"agent-2","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":109,"seq":40,"t":2254}
+{"actor":"agent-3","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":110,"seq":40,"t":2254}
+{"actor":"agent-4","data":{"rank":2,"units":3,"value":3.0},"kind":"score","n":111,"seq":40,"t":2254}
+{"actor":"agent-3","data":{"move":"ping 16","type":"ping","x":16},"kind":"task.post","n":112,"seq":41,"t":2344}
+{"actor":"agent-2","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":113,"seq":41,"t":2344}
+{"actor":"agent-3","data":{"rank":2,"units":3,"value":3.0},"kind":"score","n":114,"seq":41,"t":2344}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",5],["agent-2",2],["agent-3",3],["agent-4",3],["agent-5",3],["agent-6",3]],"title":"pings","variant":"table"},"kind":"task.frame","n":115,"seq":41,"t":2404}
+{"actor":"agent-2","data":{"move":"ping 17","type":"ping","x":17},"kind":"task.post","n":116,"seq":42,"t":2434}
+{"actor":"agent-2","data":{"rank":2,"units":3,"value":3.0},"kind":"score","n":117,"seq":42,"t":2434}
+{"actor":"agent-1","data":{"move":"ping 18","type":"ping","x":18},"kind":"task.post","n":118,"seq":43,"t":2524}
+{"actor":"agent-1","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":119,"seq":43,"t":2524}
+{"actor":"agent-6","data":{"move":"ping 19","type":"ping","x":19},"kind":"task.post","n":120,"seq":44,"t":2614}
+{"actor":"agent-2","data":{"rank":3,"units":3,"value":3.0},"kind":"score","n":121,"seq":44,"t":2614}
+{"actor":"agent-3","data":{"rank":3,"units":3,"value":3.0},"kind":"score","n":122,"seq":44,"t":2614}
+{"actor":"agent-4","data":{"rank":3,"units":3,"value":3.0},"kind":"score","n":123,"seq":44,"t":2614}
+{"actor":"agent-5","data":{"rank":3,"units":3,"value":3.0},"kind":"score","n":124,"seq":44,"t":2614}
+{"actor":"agent-6","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":125,"seq":44,"t":2614}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",6],["agent-2",3],["agent-3",3],["agent-4",3],["agent-5",3],["agent-6",4]],"title":"pings","variant":"table"},"kind":"task.frame","n":126,"seq":44,"t":2654}
+{"actor":"agent-5","data":{"move":"ping 20","type":"ping","x":20},"kind":"task.post","n":127,"seq":45,"t":2704}
+{"actor":"agent-2","data":{"rank":4,"units":3,"value":3.0},"kind":"score","n":128,"seq":45,"t":2704}
+{"actor":"agent-3","data":{"rank":4,"units":3,"value":3.0},"kind":"score","n":129,"seq":45,"t":2704}
+{"actor":"agent-4","data":{"rank":4,"units":3,"value":3.0},"kind":"score","n":130,"seq":45,"t":2704}
+{"actor":"agent-5","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":131,"seq":45,"t":2704}
+{"actor":"agent-4","data":{"move":"ping 21","type":"ping","x":21},"kind":"task.post","n":132,"seq":46,"t":2794}
+{"actor":"agent-2","data":{"rank":5,"units":3,"value":3.0},"kind":"score","n":133,"seq":46,"t":2794}
+{"actor":"agent-3","data":{"rank":5,"units":3,"value":3.0},"kind":"score","n":134,"seq":46,"t":2794}
+{"actor":"agent-4","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":135,"seq":46,"t":2794}
+{"actor":"agent-3","data":{"move":"ping 22","type":"ping","x":22},"kind":"task.post","n":136,"seq":47,"t":2884}
+{"actor":"agent-2","data":{"rank":6,"units":3,"value":3.0},"kind":"score","n":137,"seq":47,"t":2884}
+{"actor":"agent-3","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":138,"seq":47,"t":2884}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",6],["agent-2",3],["agent-3",4],["agent-4",4],["agent-5",4],["agent-6",4]],"title":"pings","variant":"table"},"kind":"task.frame","n":139,"seq":47,"t":2904}
+{"actor":"agent-2","data":{"move":"ping 23","type":"ping","x":23},"kind":"task.post","n":140,"seq":48,"t":2974}
+{"actor":"agent-2","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":141,"seq":48,"t":2974}
+{"actor":"arena","data":{"move":"tick 2","n":2,"type":"tick"},"kind":"task.post","n":142,"seq":48,"t":3000}
+{"actor":"agent-1","data":{"refusedSoFar":3,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":143,"reason":"your action budget (6) is spent","seq":49,"t":3064}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",6],["agent-2",4],["agent-3",4],["agent-4",4],["agent-5",4],["agent-6",4]],"title":"pings","variant":"table"},"kind":"task.frame","n":144,"seq":49,"t":3154}
+{"actor":"agent-6","data":{"move":"ping 25","type":"ping","x":25},"kind":"task.post","n":145,"seq":50,"t":3154}
+{"actor":"agent-2","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":146,"seq":50,"t":3154}
+{"actor":"agent-3","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":147,"seq":50,"t":3154}
+{"actor":"agent-4","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":148,"seq":50,"t":3154}
+{"actor":"agent-5","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":149,"seq":50,"t":3154}
+{"actor":"agent-6","data":{"rank":2,"units":5,"value":5.0},"kind":"score","n":150,"seq":50,"t":3154}
+{"actor":"agent-5","data":{"move":"ping 26","type":"ping","x":26},"kind":"task.post","n":151,"seq":51,"t":3244}
+{"actor":"agent-2","data":{"rank":4,"units":4,"value":4.0},"kind":"score","n":152,"seq":51,"t":3244}
+{"actor":"agent-3","data":{"rank":4,"units":4,"value":4.0},"kind":"score","n":153,"seq":51,"t":3244}
+{"actor":"agent-4","data":{"rank":4,"units":4,"value":4.0},"kind":"score","n":154,"seq":51,"t":3244}
+{"actor":"agent-5","data":{"rank":2,"units":5,"value":5.0},"kind":"score","n":155,"seq":51,"t":3244}
+{"actor":"agent-4","data":{"move":"ping 27","type":"ping","x":27},"kind":"task.post","n":156,"seq":52,"t":3334}
+{"actor":"agent-2","data":{"rank":5,"units":4,"value":4.0},"kind":"score","n":157,"seq":52,"t":3334}
+{"actor":"agent-3","data":{"rank":5,"units":4,"value":4.0},"kind":"score","n":158,"seq":52,"t":3334}
+{"actor":"agent-4","data":{"rank":2,"units":5,"value":5.0},"kind":"score","n":159,"seq":52,"t":3334}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",6],["agent-2",4],["agent-3",4],["agent-4",5],["agent-5",5],["agent-6",5]],"title":"pings","variant":"table"},"kind":"task.frame","n":160,"seq":52,"t":3404}
+{"actor":"agent-3","data":{"move":"ping 28","type":"ping","x":28},"kind":"task.post","n":161,"seq":53,"t":3424}
+{"actor":"agent-2","data":{"rank":6,"units":4,"value":4.0},"kind":"score","n":162,"seq":53,"t":3424}
+{"actor":"agent-3","data":{"rank":2,"units":5,"value":5.0},"kind":"score","n":163,"seq":53,"t":3424}
+{"actor":"agent-2","data":{"move":"ping 29","type":"ping","x":29},"kind":"task.post","n":164,"seq":54,"t":3514}
+{"actor":"agent-2","data":{"rank":2,"units":5,"value":5.0},"kind":"score","n":165,"seq":54,"t":3514}
+{"actor":"agent-1","data":{"refusedSoFar":4,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":166,"reason":"your action budget (6) is spent","seq":55,"t":3604}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",6],["agent-2",5],["agent-3",5],["agent-4",5],["agent-5",5],["agent-6",5]],"title":"pings","variant":"table"},"kind":"task.frame","n":167,"seq":55,"t":3654}
+{"actor":"agent-6","data":{"move":"ping 31","type":"ping","x":31},"kind":"task.post","n":168,"seq":56,"t":3694}
+{"actor":"agent-2","data":{"rank":3,"units":5,"value":5.0},"kind":"score","n":169,"seq":56,"t":3694}
+{"actor":"agent-3","data":{"rank":3,"units":5,"value":5.0},"kind":"score","n":170,"seq":56,"t":3694}
+{"actor":"agent-4","data":{"rank":3,"units":5,"value":5.0},"kind":"score","n":171,"seq":56,"t":3694}
+{"actor":"agent-5","data":{"rank":3,"units":5,"value":5.0},"kind":"score","n":172,"seq":56,"t":3694}
+{"actor":"agent-6","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":173,"seq":56,"t":3694}
+{"actor":"agent-5","data":{"move":"ping 32","type":"ping","x":32},"kind":"task.post","n":174,"seq":57,"t":3784}
+{"actor":"agent-2","data":{"rank":4,"units":5,"value":5.0},"kind":"score","n":175,"seq":57,"t":3784}
+{"actor":"agent-3","data":{"rank":4,"units":5,"value":5.0},"kind":"score","n":176,"seq":57,"t":3784}
+{"actor":"agent-4","data":{"rank":4,"units":5,"value":5.0},"kind":"score","n":177,"seq":57,"t":3784}
+{"actor":"agent-5","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":178,"seq":57,"t":3784}
+{"actor":"agent-4","data":{"move":"ping 33","type":"ping","x":33},"kind":"task.post","n":179,"seq":58,"t":3874}
+{"actor":"agent-2","data":{"rank":5,"units":5,"value":5.0},"kind":"score","n":180,"seq":58,"t":3874}
+{"actor":"agent-3","data":{"rank":5,"units":5,"value":5.0},"kind":"score","n":181,"seq":58,"t":3874}
+{"actor":"agent-4","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":182,"seq":58,"t":3874}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",6],["agent-2",5],["agent-3",5],["agent-4",6],["agent-5",6],["agent-6",6]],"title":"pings","variant":"table"},"kind":"task.frame","n":183,"seq":58,"t":3904}
+{"actor":"agent-3","data":{"move":"ping 34","type":"ping","x":34},"kind":"task.post","n":184,"seq":59,"t":3964}
+{"actor":"agent-2","data":{"rank":6,"units":5,"value":5.0},"kind":"score","n":185,"seq":59,"t":3964}
+{"actor":"agent-3","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":186,"seq":59,"t":3964}
+{"actor":"arena","data":{"move":"team standings","scores":{"team-1":17.0,"team-2":18.0},"type":"teams"},"kind":"task.post","n":187,"seq":59,"t":4000}
+{"actor":"agent-2","data":{"move":"ping 35","type":"ping","x":35},"kind":"task.post","n":188,"seq":60,"t":4054}
+{"actor":"agent-2","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":189,"seq":60,"t":4054}
+{"actor":"agent-1","data":{"refusedSoFar":5,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":190,"reason":"your action budget (6) is spent","seq":61,"t":4144}
+{"actor":"arena","data":{"columns":["agent","pings"],"id":"echo","rows":[["agent-1",6],["agent-2",6],["agent-3",6],["agent-4",6],["agent-5",6],["agent-6",6]],"title":"pings","variant":"table"},"kind":"task.frame","n":191,"seq":61,"t":4154}
+{"actor":"agent-6","data":{"refusedSoFar":2,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":192,"reason":"your action budget (6) is spent","seq":62,"t":4234}
+{"actor":"agent-5","data":{"refusedSoFar":3,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":193,"reason":"your action budget (6) is spent","seq":63,"t":4324}
+{"actor":"agent-4","data":{"refusedSoFar":4,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":194,"reason":"your action budget (6) is spent","seq":64,"t":4414}
+{"actor":"arena","data":{"move":"tick 3","n":3,"type":"tick"},"kind":"task.post","n":195,"seq":64,"t":4500}
+{"actor":"agent-3","data":{"refusedSoFar":4,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":196,"reason":"your action budget (6) is spent","seq":65,"t":4504}
+{"actor":"agent-2","data":{"refusedSoFar":4,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":197,"reason":"your action budget (6) is spent","seq":66,"t":4594}
+{"actor":"agent-1","data":{"refusedSoFar":6,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":198,"reason":"your action budget (6) is spent","seq":67,"t":4684}
+{"actor":"agent-6","data":{"refusedSoFar":3,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":199,"reason":"your action budget (6) is spent","seq":68,"t":4774}
+{"actor":"agent-5","data":{"refusedSoFar":4,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":200,"reason":"your action budget (6) is spent","seq":69,"t":4864}
+{"actor":"agent-4","data":{"refusedSoFar":5,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":201,"reason":"your action budget (6) is spent","seq":70,"t":4954}
+{"actor":"agent-3","data":{"refusedSoFar":5,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":202,"reason":"your action budget (6) is spent","seq":71,"t":5044}
+{"actor":"agent-2","data":{"refusedSoFar":5,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":203,"reason":"your action budget (6) is spent","seq":72,"t":5134}
+{"actor":"agent-1","data":{"refusedSoFar":7,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":204,"reason":"your action budget (6) is spent","seq":73,"t":5224}
+{"actor":"agent-6","data":{"refusedSoFar":4,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":205,"reason":"your action budget (6) is spent","seq":74,"t":5314}
+{"actor":"agent-5","data":{"refusedSoFar":5,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":206,"reason":"your action budget (6) is spent","seq":75,"t":5404}
+{"actor":"agent-4","data":{"refusedSoFar":6,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":207,"reason":"your action budget (6) is spent","seq":76,"t":5494}
+{"actor":"agent-3","data":{"refusedSoFar":6,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":208,"reason":"your action budget (6) is spent","seq":77,"t":5584}
+{"actor":"agent-2","data":{"refusedSoFar":6,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":209,"reason":"your action budget (6) is spent","seq":78,"t":5674}
+{"actor":"agent-1","data":{"refusedSoFar":8,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":210,"reason":"your action budget (6) is spent","seq":79,"t":5764}
+{"actor":"agent-6","data":{"refusedSoFar":5,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":211,"reason":"your action budget (6) is spent","seq":80,"t":5854}
+{"actor":"agent-5","data":{"refusedSoFar":6,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":212,"reason":"your action budget (6) is spent","seq":81,"t":5944}
+{"actor":"arena","data":{"move":"team standings","scores":{"team-1":18.0,"team-2":18.0},"type":"teams"},"kind":"task.post","n":213,"seq":81,"t":6000}
+{"actor":"arena","data":{"move":"tick 4","n":4,"type":"tick"},"kind":"task.post","n":214,"seq":81,"t":6000}
+{"actor":"agent-4","data":{"refusedSoFar":7,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":215,"reason":"your action budget (6) is spent","seq":82,"t":6034}
+{"actor":"agent-3","data":{"refusedSoFar":7,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":216,"reason":"your action budget (6) is spent","seq":83,"t":6124}
+{"actor":"agent-2","data":{"refusedSoFar":7,"type":"ping","why":"your action budget (6) is spent"},"kind":"task.refused","n":217,"reason":"your action budget (6) is spent","seq":84,"t":6214}
+{"actor":"agent-2","data":{"channel":"dm","chars":11,"messagesLeft":3,"msg":7,"text":"still here?","to":["agent-3"],"type":"msg"},"kind":"task.post","n":218,"seq":85,"t":6215}
+{"actor":"arena","data":{"move":"tick 5","n":5,"type":"tick"},"kind":"task.post","n":219,"seq":85,"t":7500}
+{"actor":"arena","data":{"move":"team standings","scores":{"team-1":18.0,"team-2":18.0},"type":"teams"},"kind":"task.post","n":220,"seq":85,"t":8000}
+{"actor":"arena","data":{"move":"tick 6","n":6,"type":"tick"},"kind":"task.post","n":221,"seq":85,"t":9000}
+{"actor":"agent-1","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":222,"seq":85,"t":9500}
+{"actor":"agent-2","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":223,"seq":85,"t":9500}
+{"actor":"agent-3","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":224,"seq":85,"t":9500}
+{"actor":"agent-4","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":225,"seq":85,"t":9500}
+{"actor":"agent-5","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":226,"seq":85,"t":9500}
+{"actor":"agent-6","data":{"rank":1,"units":6,"value":6.0},"kind":"score","n":227,"seq":85,"t":9500}
+{"actor":"arena","data":{"gameSeconds":9.5,"move":"the game is closed: time limit","standings":[{"id":"agent-1","rank":1,"score":6.0},{"id":"agent-2","rank":1,"score":6.0},{"id":"agent-3","rank":1,"score":6.0},{"id":"agent-4","rank":1,"score":6.0},{"id":"agent-5","rank":1,"score":6.0},{"id":"agent-6","rank":1,"score":6.0}],"teams":{"team-1":18.0,"team-2":18.0},"type":"close"},"kind":"task.post","n":228,"seq":85,"t":9500}
+{"actor":"agent-1","data":{"refusedSoFar":9,"type":"ping","why":"the game is closed"},"kind":"task.refused","n":229,"reason":"the game is closed","seq":86,"t":9510}

@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>openswarm host · how it works</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a09;--panel:#11110f;--band:#171714;--line:#2a2924;--dim:#7d7462;--ink:#ddc9a6;--hi:#f3e6cc;--live:#8fe388}
+*{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.55 "IBM Plex Mono",ui-monospace,Menlo,monospace}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 40px}
+section{border:1px solid var(--line);background:var(--panel)}
+section>header{display:flex;align-items:baseline;gap:14px;padding:10px 16px;background:var(--band);border-bottom:1px solid var(--line)}
+header .n{color:var(--live);font-weight:600} header h2{margin:0;font-size:13px;font-weight:600;color:var(--hi);text-transform:uppercase;letter-spacing:.07em} header .q{color:var(--dim);font-size:12px;margin-left:auto}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)} .nums div{padding:14px 18px;border-right:1px solid var(--line)} .nums div:last-child{border-right:0}
+.nums .v{font-size:26px;color:var(--hi);font-weight:500;line-height:1.1} .nums .l{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;margin-top:6px}
+.fig{padding:10px 14px 0} svg text{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+.legend{display:flex;gap:26px;flex-wrap:wrap;font-size:11px;color:var(--dim);padding:6px 18px 14px} .legend i{display:inline-block;width:22px;border-top:2px solid;vertical-align:middle;margin-right:8px}
+.note{padding:0 18px 16px;color:var(--ink);font-size:12.5px;max-width:1000px} .note b{color:var(--hi)}
+</style></head><body><main>
+<section><header><span class="n">00</span><h2>How the host works</h2><span class="q">who writes, who reads, and what never flows back · main 6b7e4e1 · 2026-10-15</span></header>
+<div class="nums"><div><div class="v">1</div><div class="l">reader of run records per host: the collector, under its own role</div></div><div><div class="v">0</div><div class="l">locks, channels or syncs added to any producer</div></div><div><div class="v">38 ms</div><div class="l">record to live log, p50 (was 127 ms; hold 25 + poll 20)</div></div><div><div class="v">8.6 s</div><div class="l">of an 8.7 s VM start is one call: container run</div></div></div>
+<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 700" width="100%" role="img" aria-label="One host: guests act through the edge; producers append records; the collector reads them into a live log the data API serves; watchers only read; nothing flows back">
+<defs>
+<marker id="aInk" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#ddc9a6"/></marker>
+<marker id="aRec" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#f0d488"/></marker>
+<marker id="aLive" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8fe388"/></marker>
+<marker id="aGuest" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#9aa7c7"/></marker>
+</defs>
+<style>text{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}</style>
+<text x="20" y="28" font-size="10.5" fill="#7d7462" letter-spacing="1.2">GUEST TIER · UNTRUSTED</text>
+<text x="246" y="28" font-size="10.5" fill="#7d7462" letter-spacing="1.2">HOST · PRODUCERS (HOT PATH)</text>
+<text x="548" y="28" font-size="10.5" fill="#7d7462" letter-spacing="1.2">THE RECORD · &lt;runs&gt;/&lt;run&gt;/</text>
+<text x="772" y="28" font-size="10.5" fill="#7d7462" letter-spacing="1.2">COLLECTOR · DATA API</text>
+<text x="1012" y="28" font-size="10.5" fill="#7d7462" letter-spacing="1.2">WATCHERS · READ ONLY</text>
+<line x1="226" y1="40" x2="226" y2="640" stroke="#2a2924" stroke-dasharray="3 5"/>
+<text x="220" y="640" font-size="10" fill="#7d7462" transform="rotate(-90 220 640)">no NIC · one socket each</text>
+<line x1="762" y1="40" x2="762" y2="640" stroke="#2a2924" stroke-dasharray="3 5"/>
+<text x="756" y="640" font-size="10" fill="#7d7462" transform="rotate(-90 756 640)">read-only: no route crosses back</text>
+<line x1="1000" y1="40" x2="1000" y2="640" stroke="#2a2924" stroke-dasharray="3 5"/>
+<text x="994" y="640" font-size="10" fill="#7d7462" transform="rotate(-90 994 640)">loopback · unix socket · ssh -L</text>
+<rect x="34" y="96" width="184" height="60" fill="#11110f" stroke="#9aa7c7" stroke-width="1"/>
+<rect x="28" y="90" width="184" height="60" fill="#11110f" stroke="#9aa7c7" stroke-width="1"/>
+<rect x="22" y="84" width="184" height="60" fill="#11110f" stroke="#9aa7c7" stroke-width="1"/>
+<text x="34" y="102" font-size="12" fill="#f3e6cc" font-weight="600">agent VM × N</text>
+<text x="34" y="117" font-size="10" fill="#7d7462">init · probes · facts socket</text>
+<text x="34" y="131" font-size="10" fill="#7d7462">runner · nanocodex · no nic</text>
+<rect x="22" y="180" width="184" height="40" fill="#11110f" stroke="#9aa7c7" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="34" y="198" font-size="12" fill="#f3e6cc" font-weight="600">world guest</text>
+<text x="34" y="213" font-size="10" fill="#7d7462">native: live + replay</text>
+<text x="22" y="560" font-size="10" fill="#7d7462">one VM per agent: apple here,</text>
+<text x="22" y="574" font-size="10" fill="#7d7462">firecracker + jailer on linux</text>
+<rect x="246" y="84" width="180" height="44" fill="#171714" stroke="#ddc9a6" stroke-width="1"/>
+<text x="258" y="102" font-size="12" fill="#f3e6cc" font-weight="600">edge</text>
+<text x="258" y="116" font-size="10" fill="#7d7462">one socket per agent · identity</text>
+<rect x="246" y="170" width="180" height="58" fill="#171714" stroke="#ddc9a6" stroke-width="1"/>
+<text x="258" y="188" font-size="12" fill="#f3e6cc" font-weight="600">world · sequencer</text>
+<text x="258" y="202" font-size="10" fill="#7d7462">one engine thread</text>
+<text x="258" y="216" font-size="10" fill="#7d7462">world program over stdio</text>
+<rect x="246" y="270" width="180" height="58" fill="#171714" stroke="#ddc9a6" stroke-width="1"/>
+<text x="258" y="288" font-size="12" fill="#f3e6cc" font-weight="600">gateway</text>
+<text x="317.8" y="288" font-size="10" fill="#f0d488">new</text>
+<text x="258" y="302" font-size="10" fill="#7d7462">key stays here · admission</text>
+<text x="258" y="316" font-size="10" fill="#7d7462">exact call bodies kept</text>
+<rect x="246" y="352" width="180" height="30" fill="#11110f" stroke="#7d7462" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="258" y="371" font-size="10.5" fill="#ddc9a6">model upstream</text>
+<text x="436" y="371" font-size="10" fill="#f0d488">$ leaves here</text>
+<rect x="246" y="410" width="180" height="58" fill="#171714" stroke="#ddc9a6" stroke-width="1"/>
+<text x="258" y="428" font-size="12" fill="#f3e6cc" font-weight="600">orchestrator</text>
+<text x="354.8" y="428" font-size="10" fill="#f0d488">new</text>
+<text x="258" y="442" font-size="10" fill="#7d7462">openswarm run · VM lifecycle</text>
+<text x="258" y="456" font-size="10" fill="#7d7462">start = run + verify + facts</text>
+<rect x="246" y="500" width="180" height="44" fill="#171714" stroke="#ddc9a6" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="258" y="518" font-size="12" fill="#f3e6cc" font-weight="600">witness</text>
+<text x="258" y="532" font-size="10" fill="#7d7462">native · replay · verdict</text>
+<path d="M212 106 L244 106" fill="none" stroke="#ddc9a6" stroke-width="1.3" marker-end="url(#aInk)"/>
+<text x="212" y="62" font-size="10" fill="#7d7462">act · view · wait</text>
+<text x="212" y="75" font-size="10" fill="#7d7462">/v1/responses</text>
+<path d="M336 128 L336 168" fill="none" stroke="#ddc9a6" stroke-width="1.3" marker-end="url(#aInk)"/>
+<text x="344" y="152" font-size="10" fill="#7d7462">world calls</text>
+<path d="M426 116 L440 116 L440 299 L428 299" fill="none" stroke="#ddc9a6" stroke-width="1.3" marker-end="url(#aInk)"/>
+<text x="456" y="212" font-size="10" fill="#7d7462" transform="rotate(90 456 212)">model calls</text>
+<path d="M336 328 L336 350" fill="none" stroke="#ddc9a6" stroke-width="1.3" marker-end="url(#aInk)"/>
+<path d="M206 200 L244 200" fill="none" stroke="#ddc9a6" stroke-width="1.3" marker-end="url(#aInk)"/>
+<path d="M244 439 L216 439 L216 150 L208 150" fill="none" stroke="#ddc9a6" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#aInk)"/>
+<text x="206" y="330" font-size="10" fill="#7d7462" transform="rotate(-90 206 330)">start · stop · facts</text>
+<text x="548" y="104" font-size="11" fill="#ddc9a6">access.jsonl</text>
+<text x="548" y="119" font-size="10" fill="#7d7462">at_ms path status ms</text>
+<path d="M682 110 L734 110" fill="none" stroke="#8fe388" stroke-width="1.2"/>
+<text x="548" y="196" font-size="11" fill="#ddc9a6">inputs · events · stats</text>
+<text x="548" y="211" font-size="10" fill="#7d7462">final.json</text>
+<path d="M717 202 L734 202" fill="none" stroke="#8fe388" stroke-width="1.2"/>
+<text x="548" y="296" font-size="11" fill="#f0d488">calls · spend · bodies</text>
+<text x="707.8" y="296" font-size="10" fill="#7d7462">new</text>
+<text x="548" y="311" font-size="10" fill="#7d7462">admission · settle</text>
+<path d="M740 302 L734 302" fill="none" stroke="#8fe388" stroke-width="1.2"/>
+<text x="548" y="436" font-size="11" fill="#f0d488">plan · timings · facts</text>
+<text x="707.8" y="436" font-size="10" fill="#7d7462">new</text>
+<text x="548" y="451" font-size="10" fill="#7d7462">sub-phases · probes</text>
+<path d="M740 442 L734 442" fill="none" stroke="#8fe388" stroke-width="1.2"/>
+<text x="548" y="520" font-size="11" fill="#ddc9a6">replay · manifest</text>
+<text x="548" y="535" font-size="10" fill="#7d7462">every file digested</text>
+<path d="M676 526 L734 526" fill="none" stroke="#8fe388" stroke-width="1.2"/>
+<path d="M426 104 L540 104" fill="none" stroke="#f0d488" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#aRec)"/>
+<path d="M426 198 L540 198" fill="none" stroke="#f0d488" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#aRec)"/>
+<path d="M426 302 L540 302" fill="none" stroke="#f0d488" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#aRec)"/>
+<path d="M426 440 L540 440" fill="none" stroke="#f0d488" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#aRec)"/>
+<path d="M426 526 L540 526" fill="none" stroke="#f0d488" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#aRec)"/>
+<path d="M734 110 L734 526" fill="none" stroke="#8fe388" stroke-width="1.4"/>
+<text x="734" y="96" font-size="9.5" fill="#8fe388" text-anchor="middle">all record files</text>
+<path d="M734 195 L770 195" fill="none" stroke="#8fe388" stroke-width="1.6" marker-end="url(#aLive)"/>
+<text x="748" y="188" font-size="9.5" fill="#7d7462" text-anchor="middle">tail</text>
+<text x="548" y="600" font-size="10" fill="#7d7462">append-only · host clock</text>
+<rect x="772" y="120" width="200" height="150" fill="#171714" stroke="#8fe388" stroke-width="1.4"/>
+<text x="786" y="142" font-size="12.5" fill="#f3e6cc" font-weight="600">collector</text>
+<text x="786" y="157" font-size="10" fill="#7d7462">reads every record · own role</text>
+<text x="786" y="181" font-size="11" fill="#ddc9a6">poll 20 ms · hold 25 ms</text>
+<text x="786" y="198" font-size="11" fill="#ddc9a6">merge by time · check clocks</text>
+<text x="786" y="215" font-size="11" fill="#ddc9a6">fold · assign seq</text>
+<text x="786" y="232" font-size="11" fill="#ddc9a6">live/: stream · calls/ · perf/</text>
+<text x="786" y="249" font-size="11" fill="#ddc9a6">bundle at seal</text>
+<rect x="772" y="300" width="200" height="150" fill="#171714" stroke="#8fe388" stroke-width="1.4"/>
+<text x="786" y="322" font-size="12.5" fill="#f3e6cc" font-weight="600">provider · data api</text>
+<text x="786" y="337" font-size="10" fill="#7d7462">reads live/ only</text>
+<text x="786" y="361" font-size="9.5" fill="#7d7462">/v1/host · /watch · /runs</text>
+<text x="786" y="376" font-size="9.5" fill="#7d7462">/stream (SSE) · /plan · /events</text>
+<text x="786" y="391" font-size="9.5" fill="#ddc9a6">/bundle · /calls/{n}</text>
+<text x="786" y="406" font-size="9.5" fill="#ddc9a6">/v1/perf samples · summary · metrics</text>
+<text x="786" y="436" font-size="10" fill="#7d7462">127.0.0.1:8791</text>
+<path d="M872 270 L872 298" fill="none" stroke="#8fe388" stroke-width="1.3" marker-end="url(#aLive)"/>
+<text x="880" y="288" font-size="10" fill="#7d7462">live/</text>
+<rect x="1012" y="110" width="150" height="44" fill="#11110f" stroke="#8fe388" stroke-width="1"/>
+<text x="1024" y="128" font-size="12" fill="#f3e6cc" font-weight="600">3d viewer</text>
+<text x="1024" y="142" font-size="10" fill="#7d7462">watch · stream · calls</text>
+<path d="M992 132 L1010 132" fill="none" stroke="#8fe388" stroke-width="1.3" marker-end="url(#aLive)"/>
+<rect x="1012" y="190" width="150" height="44" fill="#11110f" stroke="#8fe388" stroke-width="1"/>
+<text x="1024" y="208" font-size="12" fill="#f3e6cc" font-weight="600">grafana</text>
+<text x="1083.8" y="208" font-size="10" fill="#f0d488">new</text>
+<text x="1024" y="222" font-size="10" fill="#7d7462">native :3001 · /v1/perf</text>
+<path d="M992 212 L1010 212" fill="none" stroke="#8fe388" stroke-width="1.3" marker-end="url(#aLive)"/>
+<rect x="1012" y="270" width="150" height="44" fill="#11110f" stroke="#8fe388" stroke-width="1"/>
+<text x="1024" y="288" font-size="12" fill="#f3e6cc" font-weight="600">perf tools</text>
+<text x="1024" y="302" font-size="10" fill="#7d7462">extract.py: the oracle</text>
+<path d="M992 292 L1010 292" fill="none" stroke="#8fe388" stroke-width="1.3" marker-end="url(#aLive)"/>
+<rect x="1012" y="350" width="150" height="44" fill="#11110f" stroke="#8fe388" stroke-width="1"/>
+<text x="1024" y="368" font-size="12" fill="#f3e6cc" font-weight="600">terminal cli</text>
+<text x="1024" y="382" font-size="10" fill="#7d7462">watch · events</text>
+<path d="M992 372 L1010 372" fill="none" stroke="#8fe388" stroke-width="1.3" marker-end="url(#aLive)"/>
+<rect x="1012" y="430" width="150" height="44" fill="#11110f" stroke="#8fe388" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1024" y="448" font-size="12" fill="#f3e6cc" font-weight="600">hub</text>
+<text x="1024" y="462" font-size="10" fill="#7d7462">separate spec</text>
+<path d="M992 452 L1010 452" fill="none" stroke="#8fe388" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#aLive)"/>
+<path d="M972 375 L992 375" fill="none" stroke="#8fe388" stroke-width="1.3"/>
+<path d="M992 132 L992 452" fill="none" stroke="#8fe388" stroke-width="1.1"/>
+<text x="20" y="682" font-size="10" fill="#7d7462">main 6b7e4e1</text>
+</svg></div>
+<div class="legend"><span><i style="border-color:#ddc9a6;border-top-style:solid"></i>run traffic, the hot path</span><span><i style="border-color:#f0d488;border-top-style:dashed"></i>append to a record, written behind the work</span><span><i style="border-color:#8fe388;border-top-style:solid"></i>read and stream to watchers</span><span><i style="border-color:#9aa7c7;border-top-style:solid"></i>guest, untrusted</span></div>
+<div class="note">Guests act only through the edge. Producers keep writing the files they write today; the <b>collector</b> builds the ordered live log by reading them, and the <b>data api</b> serves that log, nothing else: call bodies and the performance records reach it as the collector's <code>live/calls/</code> and <code>live/perf/</code> projections. Watchers, Grafana and the perf tools talk to the data api; no route reaches a producer. One amber edge is where money leaves: the gateway's call upstream.</div>
+</section></main></body></html>

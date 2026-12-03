@@ -1,0 +1,23 @@
+{
+  "recordKind": "play",
+  "outcome": {
+    "ok": true
+  },
+  "world": {
+    "name": "world/world.py:Civilization",
+    "kind": "file",
+    "via": "play",
+    "source_sha256": "sha256:84446c187c55019db92139e040b50d5bff5db374e02bbf623ae39db439eef947",
+    "bundle_sha256": "b0efc113eda327c3beef9e3509f07fe2da9c93716d330585d48b8d6c887a3f32"
+  },
+  "files": {
+    "config.json": "sha256:323c23959dba6bcf0b1f30bedb627ef48a3894a188f077886253679a2cd62061",
+    "events.jsonl": "sha256:160baa70f2cdba12f96c907cb0cc817ac1547e0bb1f8138bf6646e51850550e6",
+    "final.json": "sha256:7c75b890d094fd0de33e38abc356b56b825c3ffadb0e28c9bbd6526e7932b208",
+    "inputs.jsonl": "sha256:3c5cc796c1ee33dfc6013718df8b5df3f794f332bd9e8ae2ff6fbde65f1ff054",
+    "lineage.json": "sha256:045fdbfad9208ee1299404d382a12bcf0e30e6a48629bcd09cab92ef3304aff4",
+    "play.json": "sha256:50e835053915ec2e3b3b783fab7ffff32c8ccf771a9c309255f3fa9fee93dfc1",
+    "spec.toml": "sha256:113053ce2ebe6d394c9c40d33ed244ed02452668ddb67cdd3304318763ca5ca5",
+    "world.json": "sha256:823bb5726e1f3ea2c84c6a14b94d898c93281d682686d44194903d58b4c797bf"
+  }
+}

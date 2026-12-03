@@ -1,0 +1,338 @@
+{"actor":"arena","data":{"agents":12,"budget":{"actions":80,"burst":20,"perSecond":20},"channels":{"maxChars":200,"messageBudget":20,"public":false,"topology":"none"},"durationS":8.0,"move":"the game is open","params":{"conflict":0.3,"credits":16,"deadlineS":60,"fragments":36,"items":4,"sharing":true},"seed":"fixture-dossier-v1","task":"dossier","teams":3,"type":"open"},"kind":"task.post","n":1,"seq":1,"t":0}
+{"actor":"arena","data":{"columns":["team","points"],"id":"dossier","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"dossier","variant":"table"},"kind":"task.frame","n":2,"seq":1,"t":0}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":3,"seq":1,"t":0}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":4,"seq":1,"t":0}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":5,"seq":1,"t":0}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":6,"seq":1,"t":0}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":7,"seq":1,"t":0}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":8,"seq":1,"t":0}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":9,"seq":1,"t":0}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":10,"seq":1,"t":0}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":11,"seq":1,"t":0}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":12,"seq":1,"t":0}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":13,"seq":1,"t":0}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":14,"seq":1,"t":0}
+{"actor":"agent-12","data":{"refusedSoFar":1,"type":null,"why":"the body must be a JSON object with \"a\": the action name"},"kind":"task.refused","n":15,"reason":"the body must be a JSON object with \"a\": the action name","seq":2,"t":2}
+{"actor":"agent-12","data":{"refusedSoFar":2,"type":"order","why":"unknown action 'order'; actions: decide, note"},"kind":"task.refused","n":16,"reason":"unknown action 'order'; actions: decide, note","seq":3,"t":3}
+{"actor":"agent-12","data":{"refusedSoFar":3,"type":"grant-points","why":"unknown action 'grant-points'; actions: decide, note"},"kind":"task.refused","n":17,"reason":"unknown action 'grant-points'; actions: decide, note","seq":4,"t":4}
+{"actor":"agent-12","data":{"refusedSoFar":4,"type":"say","why":"there are no channels in this game"},"kind":"task.refused","n":18,"reason":"there are no channels in this game","seq":5,"t":7}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-0","rows":[[0,0,"open"],[1,0,"open"],[2,0,"open"],[3,0,"open"]],"title":"dossier / team-1","variant":"table"},"kind":"task.frame","n":19,"seq":5,"t":250}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-1","rows":[[0,0,"open"],[1,0,"open"],[2,0,"open"],[3,0,"open"]],"title":"dossier / team-2","variant":"table"},"kind":"task.frame","n":20,"seq":5,"t":500}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-2","rows":[[0,0,"open"],[1,0,"open"],[2,0,"open"],[3,0,"open"]],"title":"dossier / team-3","variant":"table"},"kind":"task.frame","n":21,"seq":5,"t":750}
+{"actor":"arena","data":{"cases":[2],"move":"new cases are open","type":"release"},"kind":"task.post","n":22,"seq":5,"t":974}
+{"actor":"arena","data":{"cases":[0],"move":"new cases are open","type":"release"},"kind":"task.post","n":23,"seq":5,"t":989}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":24,"seq":6,"t":1299}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":25,"seq":6,"t":1299}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":26,"seq":6,"t":1299}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":27,"seq":6,"t":1299}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":28,"seq":6,"t":1299}
+{"actor":"arena","data":{"columns":["team","points"],"id":"dossier","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"dossier","variant":"table"},"kind":"task.frame","n":29,"seq":6,"t":1299}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":30,"seq":7,"t":1323}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":31,"seq":7,"t":1323}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":32,"seq":7,"t":1323}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":33,"seq":7,"t":1323}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":34,"seq":7,"t":1323}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":35,"seq":8,"t":1447}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":36,"seq":8,"t":1447}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":37,"seq":8,"t":1447}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":38,"seq":8,"t":1447}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":39,"seq":8,"t":1447}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":40,"seq":9,"t":1524}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":41,"seq":9,"t":1524}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":42,"seq":9,"t":1524}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":43,"seq":9,"t":1524}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":44,"seq":9,"t":1524}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":45,"seq":10,"t":1543}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":46,"seq":10,"t":1543}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":47,"seq":10,"t":1543}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":48,"seq":10,"t":1543}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":49,"seq":10,"t":1543}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":50,"seq":11,"t":1546}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":51,"seq":11,"t":1546}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":52,"seq":11,"t":1546}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":53,"seq":11,"t":1546}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":54,"seq":11,"t":1546}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-0","rows":[[0,3,"open"],[1,0,"open"],[2,0,"open"],[3,0,"open"]],"title":"dossier / team-1","variant":"table"},"kind":"task.frame","n":55,"seq":11,"t":1549}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":56,"seq":12,"t":1555}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":57,"seq":12,"t":1555}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":58,"seq":12,"t":1555}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":59,"seq":12,"t":1555}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":60,"seq":12,"t":1555}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":61,"seq":13,"t":1576}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":62,"seq":13,"t":1576}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":63,"seq":13,"t":1576}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":64,"seq":13,"t":1576}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":65,"seq":13,"t":1576}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":66,"seq":14,"t":1763}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":67,"seq":14,"t":1763}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":68,"seq":14,"t":1763}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":69,"seq":14,"t":1763}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":70,"seq":14,"t":1763}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":71,"seq":15,"t":1788}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":72,"seq":15,"t":1788}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":73,"seq":15,"t":1788}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":74,"seq":15,"t":1788}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":75,"seq":15,"t":1788}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-1","rows":[[0,2,"open"],[1,0,"open"],[2,0,"open"],[3,0,"open"]],"title":"dossier / team-2","variant":"table"},"kind":"task.frame","n":76,"seq":15,"t":1799}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":77,"seq":16,"t":1867}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":78,"seq":16,"t":1867}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":79,"seq":16,"t":1867}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":80,"seq":16,"t":1867}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":81,"seq":16,"t":1867}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":82,"seq":17,"t":1930}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":83,"seq":17,"t":1930}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":84,"seq":17,"t":1930}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":85,"seq":17,"t":1930}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":86,"seq":17,"t":1930}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":87,"seq":18,"t":1973}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":88,"seq":18,"t":1973}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":89,"seq":18,"t":1973}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":90,"seq":18,"t":1973}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":91,"seq":18,"t":1973}
+{"actor":"agent-12","data":{"refusedSoFar":5,"type":"\u00a0","why":"unknown action '\\xa0'; actions: decide, note"},"kind":"task.refused","n":92,"reason":"unknown action '\\xa0'; actions: decide, note","seq":19,"t":2000}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":93,"seq":20,"t":2014}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":94,"seq":20,"t":2014}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":95,"seq":20,"t":2014}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":96,"seq":20,"t":2014}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":97,"seq":20,"t":2014}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-2","rows":[[0,3,"open"],[1,0,"open"],[2,2,"open"],[3,0,"open"]],"title":"dossier / team-3","variant":"table"},"kind":"task.frame","n":98,"seq":20,"t":2049}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":99,"seq":21,"t":2076}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":100,"seq":21,"t":2076}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":101,"seq":21,"t":2076}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":102,"seq":21,"t":2076}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":103,"seq":21,"t":2076}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":104,"seq":22,"t":2089}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":105,"seq":22,"t":2089}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":106,"seq":22,"t":2089}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":107,"seq":22,"t":2089}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":108,"seq":22,"t":2089}
+{"actor":"agent-12","data":{"refusedSoFar":6,"type":"d\u00e9j\u00e0","why":"unknown action 'd\u00e9j\u00e0'; actions: decide, note"},"kind":"task.refused","n":109,"reason":"unknown action 'd\u00e9j\u00e0'; actions: decide, note","seq":23,"t":2200}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":110,"seq":24,"t":2200}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":111,"seq":24,"t":2200}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":112,"seq":24,"t":2200}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":113,"seq":24,"t":2200}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":114,"seq":24,"t":2200}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":115,"seq":25,"t":2209}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":116,"seq":25,"t":2209}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":117,"seq":25,"t":2209}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":118,"seq":25,"t":2209}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":119,"seq":25,"t":2209}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":120,"seq":26,"t":2261}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":121,"seq":26,"t":2261}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":122,"seq":26,"t":2261}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":123,"seq":26,"t":2261}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":124,"seq":26,"t":2261}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":125,"seq":27,"t":2276}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":126,"seq":27,"t":2276}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":127,"seq":27,"t":2276}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":128,"seq":27,"t":2276}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":129,"seq":27,"t":2276}
+{"actor":"arena","data":{"columns":["team","points"],"id":"dossier","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"dossier","variant":"table"},"kind":"task.frame","n":130,"seq":27,"t":2299}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":131,"seq":28,"t":2343}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":132,"seq":28,"t":2343}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":133,"seq":28,"t":2343}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":134,"seq":28,"t":2343}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":135,"seq":28,"t":2343}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":136,"seq":29,"t":2385}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":137,"seq":29,"t":2385}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":138,"seq":29,"t":2385}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":139,"seq":29,"t":2385}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":140,"seq":29,"t":2385}
+{"actor":"agent-12","data":{"refusedSoFar":7,"type":"zero\u200bwidth","why":"unknown action 'zero\\u200bwidth'; actions: decide, note"},"kind":"task.refused","n":141,"reason":"unknown action 'zero\\u200bwidth'; actions: decide, note","seq":30,"t":2400}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-0","rows":[[0,4,"open"],[1,0,"open"],[2,4,"open"],[3,0,"open"]],"title":"dossier / team-1","variant":"table"},"kind":"task.frame","n":142,"seq":30,"t":2549}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"decide","type":"dossier"},"kind":"task.post","n":143,"seq":31,"t":2557}
+{"actor":"agent-5","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":144,"seq":31,"t":2557}
+{"actor":"agent-6","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":145,"seq":31,"t":2557}
+{"actor":"agent-7","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":146,"seq":31,"t":2557}
+{"actor":"agent-8","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":147,"seq":31,"t":2557}
+{"actor":"agent-12","data":{"refusedSoFar":8,"type":"line\u2028sep","why":"unknown action 'line\\u2028sep'; actions: decide, note"},"kind":"task.refused","n":148,"reason":"unknown action 'line\\u2028sep'; actions: decide, note","seq":32,"t":2600}
+{"actor":"arena","data":{"cases":[1],"move":"new cases are open","type":"release"},"kind":"task.post","n":149,"seq":32,"t":2758}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-1","rows":[[0,4,"no"],[1,0,"open"],[2,4,"open"],[3,0,"open"]],"title":"dossier / team-2","variant":"table"},"kind":"task.frame","n":150,"seq":32,"t":2799}
+{"actor":"agent-12","data":{"refusedSoFar":9,"type":"pua\ue000","why":"unknown action 'pua\\ue000'; actions: decide, note"},"kind":"task.refused","n":151,"reason":"unknown action 'pua\\ue000'; actions: decide, note","seq":33,"t":2800}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":152,"seq":34,"t":2844}
+{"actor":"agent-1","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":153,"seq":34,"t":2844}
+{"actor":"agent-2","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":154,"seq":34,"t":2844}
+{"actor":"agent-3","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":155,"seq":34,"t":2844}
+{"actor":"agent-4","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":156,"seq":34,"t":2844}
+{"actor":"agent-12","data":{"refusedSoFar":10,"type":"unassigned\u0378","why":"unknown action 'unassigned\\u0378'; actions: decide, note"},"kind":"task.refused","n":157,"reason":"unknown action 'unassigned\\u0378'; actions: decide, note","seq":35,"t":3000}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":158,"seq":36,"t":3023}
+{"actor":"agent-1","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":159,"seq":36,"t":3023}
+{"actor":"agent-2","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":160,"seq":36,"t":3023}
+{"actor":"agent-3","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":161,"seq":36,"t":3023}
+{"actor":"agent-4","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":162,"seq":36,"t":3023}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-2","rows":[[0,3,"open"],[1,0,"open"],[2,3,"open"],[3,0,"open"]],"title":"dossier / team-3","variant":"table"},"kind":"task.frame","n":163,"seq":36,"t":3049}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":164,"seq":37,"t":3106}
+{"actor":"agent-5","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":165,"seq":37,"t":3106}
+{"actor":"agent-6","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":166,"seq":37,"t":3106}
+{"actor":"agent-7","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":167,"seq":37,"t":3106}
+{"actor":"agent-8","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":168,"seq":37,"t":3106}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":169,"seq":38,"t":3147}
+{"actor":"agent-1","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":170,"seq":38,"t":3147}
+{"actor":"agent-2","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":171,"seq":38,"t":3147}
+{"actor":"agent-3","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":172,"seq":38,"t":3147}
+{"actor":"agent-4","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":173,"seq":38,"t":3147}
+{"actor":"agent-12","data":{"refusedSoFar":11,"type":"tag\udb40\udc01","why":"unknown action 'tag\\U000e0001'; actions: decide, note"},"kind":"task.refused","n":174,"reason":"unknown action 'tag\\U000e0001'; actions: decide, note","seq":39,"t":3200}
+{"actor":"arena","data":{"cases":[3],"move":"new cases are open","type":"release"},"kind":"task.post","n":175,"seq":39,"t":3212}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":176,"seq":40,"t":3216}
+{"actor":"agent-9","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":177,"seq":40,"t":3216}
+{"actor":"agent-10","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":178,"seq":40,"t":3216}
+{"actor":"agent-11","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":179,"seq":40,"t":3216}
+{"actor":"agent-12","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":180,"seq":40,"t":3216}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":181,"seq":41,"t":3246}
+{"actor":"agent-9","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":182,"seq":41,"t":3246}
+{"actor":"agent-10","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":183,"seq":41,"t":3246}
+{"actor":"agent-11","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":184,"seq":41,"t":3246}
+{"actor":"agent-12","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":185,"seq":41,"t":3246}
+{"actor":"arena","data":{"columns":["team","points"],"id":"dossier","rows":[["team-1",0],["team-2",9],["team-3",0]],"title":"dossier","variant":"table"},"kind":"task.frame","n":186,"seq":41,"t":3299}
+{"actor":"agent-12","data":{"refusedSoFar":12,"type":"emoji\ud83d\ude00","why":"unknown action 'emoji\ud83d\ude00'; actions: decide, note"},"kind":"task.refused","n":187,"reason":"unknown action 'emoji\ud83d\ude00'; actions: decide, note","seq":42,"t":3400}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":188,"seq":43,"t":3460}
+{"actor":"agent-5","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":189,"seq":43,"t":3460}
+{"actor":"agent-6","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":190,"seq":43,"t":3460}
+{"actor":"agent-7","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":191,"seq":43,"t":3460}
+{"actor":"agent-8","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":192,"seq":43,"t":3460}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":193,"seq":44,"t":3461}
+{"actor":"agent-1","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":194,"seq":44,"t":3461}
+{"actor":"agent-2","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":195,"seq":44,"t":3461}
+{"actor":"agent-3","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":196,"seq":44,"t":3461}
+{"actor":"agent-4","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":197,"seq":44,"t":3461}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-0","rows":[[0,4,"open"],[1,3,"open"],[2,4,"open"],[3,1,"open"]],"title":"dossier / team-1","variant":"table"},"kind":"task.frame","n":198,"seq":44,"t":3549}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":199,"seq":45,"t":3587}
+{"actor":"agent-9","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":200,"seq":45,"t":3587}
+{"actor":"agent-10","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":201,"seq":45,"t":3587}
+{"actor":"agent-11","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":202,"seq":45,"t":3587}
+{"actor":"agent-12","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":203,"seq":45,"t":3587}
+{"actor":"agent-12","data":{"refusedSoFar":13,"type":"it's\u007f","why":"unknown action \"it's\\x7f\"; actions: decide, note"},"kind":"task.refused","n":204,"reason":"unknown action \"it's\\x7f\"; actions: decide, note","seq":46,"t":3600}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":205,"seq":47,"t":3621}
+{"actor":"agent-1","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":206,"seq":47,"t":3621}
+{"actor":"agent-2","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":207,"seq":47,"t":3621}
+{"actor":"agent-3","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":208,"seq":47,"t":3621}
+{"actor":"agent-4","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":209,"seq":47,"t":3621}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":210,"seq":48,"t":3632}
+{"actor":"agent-5","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":211,"seq":48,"t":3632}
+{"actor":"agent-6","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":212,"seq":48,"t":3632}
+{"actor":"agent-7","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":213,"seq":48,"t":3632}
+{"actor":"agent-8","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":214,"seq":48,"t":3632}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":215,"seq":49,"t":3633}
+{"actor":"agent-1","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":216,"seq":49,"t":3633}
+{"actor":"agent-2","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":217,"seq":49,"t":3633}
+{"actor":"agent-3","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":218,"seq":49,"t":3633}
+{"actor":"agent-4","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":219,"seq":49,"t":3633}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":220,"seq":50,"t":3749}
+{"actor":"agent-5","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":221,"seq":50,"t":3749}
+{"actor":"agent-6","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":222,"seq":50,"t":3749}
+{"actor":"agent-7","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":223,"seq":50,"t":3749}
+{"actor":"agent-8","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":224,"seq":50,"t":3749}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-1","rows":[[0,4,"no"],[1,4,"open"],[2,4,"open"],[3,0,"open"]],"title":"dossier / team-2","variant":"table"},"kind":"task.frame","n":225,"seq":50,"t":3799}
+{"actor":"agent-12","data":{"refusedSoFar":14,"type":"soft\u00adhyphen","why":"unknown action 'soft\\xadhyphen'; actions: decide, note"},"kind":"task.refused","n":226,"reason":"unknown action 'soft\\xadhyphen'; actions: decide, note","seq":51,"t":3800}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":227,"seq":52,"t":3857}
+{"actor":"agent-9","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":228,"seq":52,"t":3857}
+{"actor":"agent-10","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":229,"seq":52,"t":3857}
+{"actor":"agent-11","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":230,"seq":52,"t":3857}
+{"actor":"agent-12","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":231,"seq":52,"t":3857}
+{"actor":"agent-12","data":{"refusedSoFar":15,"type":"decide","why":"decide needs item and yes, no or unknown"},"kind":"task.refused","n":232,"reason":"decide needs item and yes, no or unknown","seq":53,"t":3939}
+{"actor":"agent-12","data":{"refusedSoFar":16,"type":"xxxxxxxxxxxxxxxxxxxxxx\u0085\u0086","why":"unknown action 'xxxxxxxxxxxxxxxxxxxxxx\\x85\\x86'; actions: decide, note"},"kind":"task.refused","n":233,"reason":"unknown action 'xxxxxxxxxxxxxxxxxxxxxx\\x85\\x86'; actions: decide, note","seq":54,"t":4000}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":234,"seq":55,"t":4025}
+{"actor":"agent-5","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":235,"seq":55,"t":4025}
+{"actor":"agent-6","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":236,"seq":55,"t":4025}
+{"actor":"agent-7","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":237,"seq":55,"t":4025}
+{"actor":"agent-8","data":{"rank":2,"units":2,"value":2.0},"kind":"score","n":238,"seq":55,"t":4025}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-2","rows":[[0,3,"open"],[1,3,"open"],[2,3,"open"],[3,1,"open"]],"title":"dossier / team-3","variant":"table"},"kind":"task.frame","n":239,"seq":55,"t":4049}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":240,"seq":56,"t":4068}
+{"actor":"agent-9","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":241,"seq":56,"t":4068}
+{"actor":"agent-10","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":242,"seq":56,"t":4068}
+{"actor":"agent-11","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":243,"seq":56,"t":4068}
+{"actor":"agent-12","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":244,"seq":56,"t":4068}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":245,"seq":57,"t":4094}
+{"actor":"agent-1","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":246,"seq":57,"t":4094}
+{"actor":"agent-2","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":247,"seq":57,"t":4094}
+{"actor":"agent-3","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":248,"seq":57,"t":4094}
+{"actor":"agent-4","data":{"rank":5,"units":0,"value":0.0},"kind":"score","n":249,"seq":57,"t":4094}
+{"actor":"arena","data":{"columns":["team","points"],"id":"dossier","rows":[["team-1",0],["team-2",9],["team-3",0]],"title":"dossier","variant":"table"},"kind":"task.frame","n":250,"seq":57,"t":4299}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"decide","type":"dossier"},"kind":"task.post","n":251,"seq":58,"t":4365}
+{"actor":"agent-1","data":{"rank":1,"units":3,"value":3.0},"kind":"score","n":252,"seq":58,"t":4365}
+{"actor":"agent-2","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":253,"seq":58,"t":4365}
+{"actor":"agent-3","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":254,"seq":58,"t":4365}
+{"actor":"agent-4","data":{"rank":3,"units":2,"value":2.0},"kind":"score","n":255,"seq":58,"t":4365}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"decide","type":"dossier"},"kind":"task.post","n":256,"seq":59,"t":4375}
+{"actor":"agent-1","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":257,"seq":59,"t":4375}
+{"actor":"agent-2","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":258,"seq":59,"t":4375}
+{"actor":"agent-3","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":259,"seq":59,"t":4375}
+{"actor":"agent-4","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":260,"seq":59,"t":4375}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"note","type":"dossier"},"kind":"task.post","n":261,"seq":60,"t":4415}
+{"actor":"agent-1","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":262,"seq":60,"t":4415}
+{"actor":"agent-2","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":263,"seq":60,"t":4415}
+{"actor":"agent-3","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":264,"seq":60,"t":4415}
+{"actor":"agent-4","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":265,"seq":60,"t":4415}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":266,"seq":61,"t":4461}
+{"actor":"agent-5","data":{"rank":5,"units":3,"value":3.0},"kind":"score","n":267,"seq":61,"t":4461}
+{"actor":"agent-6","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":268,"seq":61,"t":4461}
+{"actor":"agent-7","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":269,"seq":61,"t":4461}
+{"actor":"agent-8","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":270,"seq":61,"t":4461}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":271,"seq":62,"t":4492}
+{"actor":"agent-5","data":{"rank":5,"units":3,"value":3.0},"kind":"score","n":272,"seq":62,"t":4492}
+{"actor":"agent-6","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":273,"seq":62,"t":4492}
+{"actor":"agent-7","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":274,"seq":62,"t":4492}
+{"actor":"agent-8","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":275,"seq":62,"t":4492}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-0","rows":[[0,4,"open"],[1,4,"no"],[2,4,"unknown"],[3,4,"open"]],"title":"dossier / team-1","variant":"table"},"kind":"task.frame","n":276,"seq":62,"t":4549}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"note","type":"dossier"},"kind":"task.post","n":277,"seq":63,"t":4560}
+{"actor":"agent-5","data":{"rank":5,"units":3,"value":3.0},"kind":"score","n":278,"seq":63,"t":4560}
+{"actor":"agent-6","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":279,"seq":63,"t":4560}
+{"actor":"agent-7","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":280,"seq":63,"t":4560}
+{"actor":"agent-8","data":{"rank":6,"units":2,"value":2.0},"kind":"score","n":281,"seq":63,"t":4560}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"note","type":"dossier"},"kind":"task.post","n":282,"seq":64,"t":4574}
+{"actor":"agent-9","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":283,"seq":64,"t":4574}
+{"actor":"agent-10","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":284,"seq":64,"t":4574}
+{"actor":"agent-11","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":285,"seq":64,"t":4574}
+{"actor":"agent-12","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":286,"seq":64,"t":4574}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"decide","type":"dossier"},"kind":"task.post","n":287,"seq":65,"t":4610}
+{"actor":"agent-1","data":{"rank":1,"units":7,"value":7.0},"kind":"score","n":288,"seq":65,"t":4610}
+{"actor":"agent-2","data":{"rank":1,"units":7,"value":7.0},"kind":"score","n":289,"seq":65,"t":4610}
+{"actor":"agent-3","data":{"rank":1,"units":7,"value":7.0},"kind":"score","n":290,"seq":65,"t":4610}
+{"actor":"agent-4","data":{"rank":4,"units":6,"value":6.0},"kind":"score","n":291,"seq":65,"t":4610}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"decide","type":"dossier"},"kind":"task.post","n":292,"seq":66,"t":4724}
+{"actor":"agent-5","data":{"rank":5,"units":5,"value":5.0},"kind":"score","n":293,"seq":66,"t":4724}
+{"actor":"agent-6","data":{"rank":5,"units":5,"value":5.0},"kind":"score","n":294,"seq":66,"t":4724}
+{"actor":"agent-7","data":{"rank":7,"units":4,"value":4.0},"kind":"score","n":295,"seq":66,"t":4724}
+{"actor":"agent-8","data":{"rank":7,"units":4,"value":4.0},"kind":"score","n":296,"seq":66,"t":4724}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-1","rows":[[0,4,"no"],[1,4,"open"],[2,4,"unknown"],[3,4,"open"]],"title":"dossier / team-2","variant":"table"},"kind":"task.frame","n":297,"seq":66,"t":4799}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"decide","type":"dossier"},"kind":"task.post","n":298,"seq":67,"t":4811}
+{"actor":"agent-5","data":{"rank":1,"units":7,"value":7.0},"kind":"score","n":299,"seq":67,"t":4811}
+{"actor":"agent-6","data":{"rank":1,"units":7,"value":7.0},"kind":"score","n":300,"seq":67,"t":4811}
+{"actor":"agent-7","data":{"rank":1,"units":7,"value":7.0},"kind":"score","n":301,"seq":67,"t":4811}
+{"actor":"agent-8","data":{"rank":7,"units":6,"value":6.0},"kind":"score","n":302,"seq":67,"t":4811}
+{"actor":"agent-12","data":{"refusedSoFar":17,"type":"decide","why":"decide needs item and yes, no or unknown"},"kind":"task.refused","n":303,"reason":"decide needs item and yes, no or unknown","seq":68,"t":4815}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-2","rows":[[0,3,"open"],[1,3,"open"],[2,3,"open"],[3,3,"open"]],"title":"dossier / team-3","variant":"table"},"kind":"task.frame","n":304,"seq":68,"t":5049}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"decide","type":"dossier"},"kind":"task.post","n":305,"seq":69,"t":5204}
+{"actor":"agent-1","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":306,"seq":69,"t":5204}
+{"actor":"agent-2","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":307,"seq":69,"t":5204}
+{"actor":"agent-3","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":308,"seq":69,"t":5204}
+{"actor":"agent-4","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":309,"seq":69,"t":5204}
+{"actor":"arena","data":{"columns":["team","points"],"id":"dossier","rows":[["team-1",36],["team-2",27],["team-3",0]],"title":"dossier","variant":"table"},"kind":"task.frame","n":310,"seq":69,"t":5299}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"decide","type":"dossier"},"kind":"task.post","n":311,"seq":70,"t":5401}
+{"actor":"agent-5","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":312,"seq":70,"t":5401}
+{"actor":"agent-6","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":313,"seq":70,"t":5401}
+{"actor":"agent-7","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":314,"seq":70,"t":5401}
+{"actor":"agent-8","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":315,"seq":70,"t":5401}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-0","rows":[[0,4,"no"],[1,4,"no"],[2,4,"unknown"],[3,4,"yes"]],"title":"dossier / team-1","variant":"table"},"kind":"task.frame","n":316,"seq":70,"t":5549}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-1","rows":[[0,4,"no"],[1,4,"no"],[2,4,"unknown"],[3,4,"yes"]],"title":"dossier / team-2","variant":"table"},"kind":"task.frame","n":317,"seq":70,"t":5799}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-2","rows":[[0,3,"open"],[1,3,"open"],[2,3,"open"],[3,3,"open"]],"title":"dossier / team-3","variant":"table"},"kind":"task.frame","n":318,"seq":70,"t":6049}
+{"actor":"agent-12","data":{"refusedSoFar":18,"type":"decide","why":"decide needs item and yes, no or unknown"},"kind":"task.refused","n":319,"reason":"decide needs item and yes, no or unknown","seq":71,"t":6150}
+{"actor":"arena","data":{"columns":["team","points"],"id":"dossier","rows":[["team-1",36],["team-2",36],["team-3",0]],"title":"dossier","variant":"table"},"kind":"task.frame","n":320,"seq":71,"t":6299}
+{"actor":"agent-12","data":{"refusedSoFar":19,"type":"decide","why":"decide needs item and yes, no or unknown"},"kind":"task.refused","n":321,"reason":"decide needs item and yes, no or unknown","seq":72,"t":7834}
+{"actor":"arena","data":{"columns":["team","points"],"id":"dossier","rows":[["team-1",36],["team-2",36],["team-3",0]],"title":"dossier","variant":"table"},"kind":"task.frame","n":322,"seq":72,"t":8000}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-0","rows":[[0,4,"no"],[1,4,"no"],[2,4,"unknown"],[3,4,"yes"]],"title":"dossier / team-1","variant":"table"},"kind":"task.frame","n":323,"seq":72,"t":8000}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-1","rows":[[0,4,"no"],[1,4,"no"],[2,4,"unknown"],[3,4,"yes"]],"title":"dossier / team-2","variant":"table"},"kind":"task.frame","n":324,"seq":72,"t":8000}
+{"actor":"arena","data":{"columns":["case","notes","decision"],"id":"dossier-board-2","rows":[[0,3,"open"],[1,3,"open"],[2,3,"open"],[3,3,"open"]],"title":"dossier / team-3","variant":"table"},"kind":"task.frame","n":325,"seq":72,"t":8000}
+{"actor":"agent-1","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":326,"seq":72,"t":8000}
+{"actor":"agent-2","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":327,"seq":72,"t":8000}
+{"actor":"agent-3","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":328,"seq":72,"t":8000}
+{"actor":"agent-4","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":329,"seq":72,"t":8000}
+{"actor":"agent-5","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":330,"seq":72,"t":8000}
+{"actor":"agent-6","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":331,"seq":72,"t":8000}
+{"actor":"agent-7","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":332,"seq":72,"t":8000}
+{"actor":"agent-8","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":333,"seq":72,"t":8000}
+{"actor":"agent-9","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":334,"seq":72,"t":8000}
+{"actor":"agent-10","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":335,"seq":72,"t":8000}
+{"actor":"agent-11","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":336,"seq":72,"t":8000}
+{"actor":"agent-12","data":{"rank":9,"units":0,"value":0.0},"kind":"score","n":337,"seq":72,"t":8000}
+{"actor":"arena","data":{"gameSeconds":8.0,"move":"the game is closed: time limit","standings":[{"id":"agent-1","rank":1,"score":9.0},{"id":"agent-2","rank":1,"score":9.0},{"id":"agent-3","rank":1,"score":9.0},{"id":"agent-4","rank":1,"score":9.0},{"id":"agent-5","rank":1,"score":9.0},{"id":"agent-6","rank":1,"score":9.0},{"id":"agent-7","rank":1,"score":9.0},{"id":"agent-8","rank":1,"score":9.0},{"id":"agent-10","rank":9,"score":0.0},{"id":"agent-11","rank":9,"score":0.0}],"teams":{"team-1":36.0,"team-2":36.0,"team-3":0.0},"type":"close"},"kind":"task.post","n":338,"seq":72,"t":8000}

@@ -1,0 +1,4 @@
+**ONE SHARED RECORD**:
+* The messages are the team's one running record. Before you start a piece of work, write there what you are taking and which files you will create. When you finish a piece or decide something others must follow (a file name, a function, a data format, how the program is built), write it there in one message.
+* Read the record before each new piece of work and build on what is written. `check_combined` shows whether everyone's shared work merges and leaves the merged program in /work/combined for you to build and compare with the reference.
+* Messages arrive only before your next step. To wait for others, run a short `sleep 15` command and check again.

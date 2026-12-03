@@ -1,0 +1,1410 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/dmarzzz/openswarm-prototype",
+  "commit": "146fd68fe3ccb7b07bfd5cb4513556a89a314616",
+  "tree": "d02ad12706592c98197f59e8e70ccf229471c28b",
+  "history_ref": "refs/imports/openswarm-prototype/146fd68",
+  "classification": "reviewed source import; no security or release acceptance",
+  "files": [
+    {
+      "source": ".config/nextest.toml",
+      "destination": "src/rust/.config/nextest.toml",
+      "blob": "0b8afe3f9eb315234d5e85470263dc9e268c97fc",
+      "mode": "100644",
+      "sha256": "f1019f953b2b3c26f23674bc409a1203aa2ae1cc8e0f746456f3efa4f887acce",
+      "size": 117
+    },
+    {
+      "source": "CHANGELOG.md",
+      "destination": "src/rust/CHANGELOG.md",
+      "blob": "5e5ca30072426c06c344f90c835a9a301a483f6e",
+      "mode": "100644",
+      "sha256": "d54e4e4ffdf314459317354eed5e2ecec2bb4c840affef23937bb1266f043dd3",
+      "size": 1256
+    },
+    {
+      "source": "CODE_OF_CONDUCT.md",
+      "destination": "src/rust/CODE_OF_CONDUCT.md",
+      "blob": "019b2a469eadb687be763fd367c343253841ba46",
+      "mode": "100644",
+      "sha256": "c4889b1b4dbd879f6c939c6df087b6e12b857b08e2a7cb5e30a159d829aaecf1",
+      "size": 321
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "destination": "src/rust/CONTRIBUTING.md",
+      "blob": "0ba56242da4b7e09e310b120a0c328d6285290da",
+      "mode": "100644",
+      "sha256": "4099030da3adf2ffc5093e5e678fcfe84e99833a175889e1f183725e3b9fbd88",
+      "size": 3275
+    },
+    {
+      "source": "Cargo.lock",
+      "destination": "src/rust/Cargo.lock",
+      "blob": "7ebd82115f260b612981fdcb491087027663f5b2",
+      "mode": "100644",
+      "sha256": "e58174f61335f953fc89ddc94a8a282261c48364bf68b619d8557ce72f4b3116",
+      "size": 32144
+    },
+    {
+      "source": "Cargo.toml",
+      "destination": "src/rust/Cargo.toml",
+      "blob": "a089614288ba52b6e4eb8477fcde9a02e6be3173",
+      "mode": "100644",
+      "sha256": "f186bc60852039a882126c3261659b0e8f46b1e047237cd243e70a466539e394",
+      "size": 1900
+    },
+    {
+      "source": "README.md",
+      "destination": "src/rust/README.md",
+      "blob": "f12a6fcfb8d9e56b976d5ec38a71b38ffcc96434",
+      "mode": "100644",
+      "sha256": "bec2fe9147668ec8d8347c284d1508fd842d34cb4e5a669c31e58d17f57cde0e",
+      "size": 11211
+    },
+    {
+      "source": "SECURITY.md",
+      "destination": "src/rust/SECURITY.md",
+      "blob": "f6ab46e62b05387b3c633fed58477a015fcd8cf3",
+      "mode": "100644",
+      "sha256": "e8dcb4a189fb491184fb547321ba86fb7ac1d823a72692b16de607ac4eb3957f",
+      "size": 2705
+    },
+    {
+      "source": "assets/openswarm-banner.svg",
+      "destination": "src/rust/assets/openswarm-banner.svg",
+      "blob": "3eee2f6f584b1b3ef1e2dd916512587520513ac9",
+      "mode": "100644",
+      "sha256": "e25678fbf3332f88342c7ddab1957d592efe9220ea76252ca1ed7d0828593a5d",
+      "size": 5164
+    },
+    {
+      "source": "bin/openswarm/Cargo.toml",
+      "destination": "src/rust/bin/openswarm/Cargo.toml",
+      "blob": "7f681ce76c6ff187edd126829d5d7eeede899b31",
+      "mode": "100644",
+      "sha256": "691f4dbdac996db6c0ab6ccb7a8f015dd4894de0ca450d9aa09e823b6dd01aed",
+      "size": 715
+    },
+    {
+      "source": "bin/openswarm/build.rs",
+      "destination": "src/rust/bin/openswarm/build.rs",
+      "blob": "51af6f6c6a5fe9307a6d53e7f64c78fc120d5e79",
+      "mode": "100644",
+      "sha256": "9f56d2613e5c09cdd91809826e04714d25dd3a8d681062ea8003772f75f5fca6",
+      "size": 421
+    },
+    {
+      "source": "bin/openswarm/src/doctor.rs",
+      "destination": "src/rust/bin/openswarm/src/doctor.rs",
+      "blob": "5e6e990cf8b2f29270a844dac540096d8fd14567",
+      "mode": "100644",
+      "sha256": "b0602245745f916ef00811028307947a19d06907ec21c769ed8b258b449fa9c0",
+      "size": 6642
+    },
+    {
+      "source": "bin/openswarm/src/main.rs",
+      "destination": "src/rust/bin/openswarm/src/main.rs",
+      "blob": "1d5d2f20055bcdfd96baf09b9518c39a9a35446d",
+      "mode": "100644",
+      "sha256": "556be0fe2e7e7f28521db8db08e6d1cc2294bd6a216fc6a5ba5d91cc43a63f15",
+      "size": 10351
+    },
+    {
+      "source": "bin/openswarm/src/run.rs",
+      "destination": "src/rust/bin/openswarm/src/run.rs",
+      "blob": "819cf2e65f65db9b564ad1cc4b1ab7ff029b48af",
+      "mode": "100644",
+      "sha256": "3e8878a4fa0107298791c2068b696380e6f9bc99359b8f77c93a5ffa623f6ef9",
+      "size": 50462
+    },
+    {
+      "source": "bin/openswarm/src/uds.rs",
+      "destination": "src/rust/bin/openswarm/src/uds.rs",
+      "blob": "57f0ca44907aa100d423494c837cd4afc3627d50",
+      "mode": "100644",
+      "sha256": "7421162501a1910e97d4860c10cefad1fe62ff7f5043681b718c9b79a89b1f92",
+      "size": 3692
+    },
+    {
+      "source": "bin/openswarm/src/world_test.rs",
+      "destination": "src/rust/bin/openswarm/src/world_test.rs",
+      "blob": "106dfdedce6e1a8fc173a2a62b33c927320e5ed2",
+      "mode": "100644",
+      "sha256": "300120857e6219d8a20d3bbcd497e8c3cded04fb2be15fa41c0b010d54e58a4d",
+      "size": 3652
+    },
+    {
+      "source": "bin/openswarm/tests/doctor_cli.rs",
+      "destination": "src/rust/bin/openswarm/tests/doctor_cli.rs",
+      "blob": "a66f7e97fd7eabec37f1e9890272c84b40b2a28d",
+      "mode": "100644",
+      "sha256": "94324d59be8be126b0e894fa5168d4f618ae2a1fdfd93de3b511d2e0de235bf9",
+      "size": 2170
+    },
+    {
+      "source": "bin/openswarm/tests/edge_cli.rs",
+      "destination": "src/rust/bin/openswarm/tests/edge_cli.rs",
+      "blob": "17d3f19900e4f3a5e907347f06629601879b4dad",
+      "mode": "100644",
+      "sha256": "fc76526b7826672b9f22a57996f7176c5badd1f97fdd9b474cecd09aa5a127b1",
+      "size": 3774
+    },
+    {
+      "source": "bin/openswarm/tests/edge_gateway.rs",
+      "destination": "src/rust/bin/openswarm/tests/edge_gateway.rs",
+      "blob": "5f8194e5f70a8263764ebded1af8e0742d1db67c",
+      "mode": "100644",
+      "sha256": "dcbaa893ab7a3ed7e4642c32d571f3724e846c348db78c68891246c8fb7caa21",
+      "size": 3956
+    },
+    {
+      "source": "bin/openswarm/tests/gateway_cli.rs",
+      "destination": "src/rust/bin/openswarm/tests/gateway_cli.rs",
+      "blob": "912d428914b582f6a0f242e4eed692257882f321",
+      "mode": "100644",
+      "sha256": "793d64a191694514762cbf1dc34d04eec6d54194372527c3586196e629b5cad2",
+      "size": 3485
+    },
+    {
+      "source": "bin/openswarm/tests/nanocodex_loop.rs",
+      "destination": "src/rust/bin/openswarm/tests/nanocodex_loop.rs",
+      "blob": "2e001c94f64ca37b01ef27ca4e36473052ef4d25",
+      "mode": "100644",
+      "sha256": "8a52ecb2955343e40c8bb493e502f6b327f2e37a488327be9c2e51f66e56c010",
+      "size": 7697
+    },
+    {
+      "source": "bin/openswarm/tests/world_cli.rs",
+      "destination": "src/rust/bin/openswarm/tests/world_cli.rs",
+      "blob": "15f11d6b599f2842a6ff191b08517d6101af0ba4",
+      "mode": "100644",
+      "sha256": "9efc6746b37f2fb482c48b2226d8c14d4e852ade15e6196cc1c51c991e3d2583",
+      "size": 32204
+    },
+    {
+      "source": "crates/openswarm-edge/Cargo.toml",
+      "destination": "src/rust/crates/openswarm-edge/Cargo.toml",
+      "blob": "329d4a1901866bbd7cd26cec2a2db76141d60bf2",
+      "mode": "100644",
+      "sha256": "0a0dea8ba9b05b7c933cfc19c187a6d64c994cb7ed533e07fa186576027b64d6",
+      "size": 363
+    },
+    {
+      "source": "crates/openswarm-edge/src/config.rs",
+      "destination": "src/rust/crates/openswarm-edge/src/config.rs",
+      "blob": "dad3f7f0cdb42db5051dd95edcc964491eefdda9",
+      "mode": "100644",
+      "sha256": "2990d150d181e5c15b2b88d8aee72f577af05a6b10c1be9bdd00d28f42c7a906",
+      "size": 10489
+    },
+    {
+      "source": "crates/openswarm-edge/src/http.rs",
+      "destination": "src/rust/crates/openswarm-edge/src/http.rs",
+      "blob": "75d46185c5152d7aa712c6a273faf1e2a32b6355",
+      "mode": "100644",
+      "sha256": "946c36b08e827d0b4821f93cbf049b520e9013d4d0fded104635b4b1b7d82193",
+      "size": 10711
+    },
+    {
+      "source": "crates/openswarm-edge/src/lib.rs",
+      "destination": "src/rust/crates/openswarm-edge/src/lib.rs",
+      "blob": "f7186d5f93fc502b4d1e273d469ff5a3c7806269",
+      "mode": "100644",
+      "sha256": "341b72a10ac033424155fdb4844734eb39f373c55b31ebc7c1e69bb53d064783",
+      "size": 36474
+    },
+    {
+      "source": "crates/openswarm-edge/tests/edge.rs",
+      "destination": "src/rust/crates/openswarm-edge/tests/edge.rs",
+      "blob": "d01516f3c76781462835703daa97491189644354",
+      "mode": "100644",
+      "sha256": "bcc9133af5115b8dde13e3406464060ea7b88fbce403685a36df81be4e6247bd",
+      "size": 38154
+    },
+    {
+      "source": "crates/openswarm-engine/Cargo.toml",
+      "destination": "src/rust/crates/openswarm-engine/Cargo.toml",
+      "blob": "d2918eeacb0cf2476f8868576d0919b9011fb3a8",
+      "mode": "100644",
+      "sha256": "56caa2792aab6b92bd795c758200ecd91f71f8a08704ca9a2b306e424106c064",
+      "size": 292
+    },
+    {
+      "source": "crates/openswarm-engine/src/channels.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/channels.rs",
+      "blob": "c933c437ae844a796ec7d367d318f4e1a0d8607c",
+      "mode": "100644",
+      "sha256": "43645be5fa0ba5200b2677ed4f962e98e8cd64e9dda1da1c70ddcdb0fc85aa92",
+      "size": 14958
+    },
+    {
+      "source": "crates/openswarm-engine/src/config.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/config.rs",
+      "blob": "81908e482ea44b852caa1e7a194c75e280d71e0e",
+      "mode": "100644",
+      "sha256": "b53490227b9009e0c88165f521e9a9248e29fc66fd4b0bb76b4d3c9833e7688b",
+      "size": 4356
+    },
+    {
+      "source": "crates/openswarm-engine/src/echo.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/echo.rs",
+      "blob": "b6656e31a2792128f0bd45d1ddf1c0d87b4e1bb6",
+      "mode": "100644",
+      "sha256": "b830521498a25f2eafb5aa70c1a6cf09506829b481bc60570625d86a89dbbff7",
+      "size": 5405
+    },
+    {
+      "source": "crates/openswarm-engine/src/engine.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/engine.rs",
+      "blob": "4827419a8aafe6c257dd6c9aec2505200eb07dd4",
+      "mode": "100644",
+      "sha256": "55e9d930afb227536835ca66c45d9ef4259ed4dffc6812459ce4ee004b69b3b6",
+      "size": 52353
+    },
+    {
+      "source": "crates/openswarm-engine/src/frames.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/frames.rs",
+      "blob": "d2250eff8014e89a6905a8c9881b609a02cd6ba4",
+      "mode": "100644",
+      "sha256": "1bfde9ddc3ab1e671444d00d3a9fdfe2ce963669908930d41a777793fbd9d120",
+      "size": 18865
+    },
+    {
+      "source": "crates/openswarm-engine/src/lib.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/lib.rs",
+      "blob": "53e13028fd6e03185969c647ab790139b6b474e3",
+      "mode": "100644",
+      "sha256": "504dbf2a7cec6a2f08d9dc4cb1de0fa7d14ebed7798f1e4b006a4bdd9b9d00db",
+      "size": 2169
+    },
+    {
+      "source": "crates/openswarm-engine/src/program.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/program.rs",
+      "blob": "7bc2fc9f51a0b0c807633b8e4da6c0de28a10b1c",
+      "mode": "100644",
+      "sha256": "0a96ed7d8ac6fc10b1b32b7d8848fdb596f48204942a9c80a3e8c8afe81edb7d",
+      "size": 24885
+    },
+    {
+      "source": "crates/openswarm-engine/src/py.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/py.rs",
+      "blob": "ba78358718b0cf673585d0417fd99ee9afdbbc88",
+      "mode": "100644",
+      "sha256": "f278cc4b358a2cf20773098ef675d250ab838c366c37ad951ac14c02b51d4227",
+      "size": 6812
+    },
+    {
+      "source": "crates/openswarm-engine/src/py_printable.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/py_printable.rs",
+      "blob": "6d6e8f8714fd0cb1d01898162b802f76ae7cfa53",
+      "mode": "100644",
+      "sha256": "5905bcb55879e4cbe6614d40a29b7b414be2c97114fbf0c6f208288b6d706519",
+      "size": 14278
+    },
+    {
+      "source": "crates/openswarm-engine/src/replay.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/replay.rs",
+      "blob": "c8d61be0d4d460140411cfb888ea378ca9ca89af",
+      "mode": "100644",
+      "sha256": "81139527f888507b2a2485ecbe2ab98aced7cdecdfda2c8735951fb80b0f1011",
+      "size": 2700
+    },
+    {
+      "source": "crates/openswarm-engine/src/world.rs",
+      "destination": "src/rust/crates/openswarm-engine/src/world.rs",
+      "blob": "ce8f26944ca057a4e44dca882ff645537e703067",
+      "mode": "100644",
+      "sha256": "fbb72b2788c9f87ead9707ee7e23395ed7e6d109e96f16c68febb308527b0fa5",
+      "size": 6999
+    },
+    {
+      "source": "crates/openswarm-engine/tests/engine.rs",
+      "destination": "src/rust/crates/openswarm-engine/tests/engine.rs",
+      "blob": "43374d1b6bf2d7875f4b24a7d023b702247dbe3e",
+      "mode": "100644",
+      "sha256": "4de6dfb61cd1e0efa20422acd0cdeebec1c0d436e6e0ad4a4af74b44a27bfdd7",
+      "size": 25120
+    },
+    {
+      "source": "crates/openswarm-engine/tests/fixtures/README.md",
+      "destination": "src/rust/crates/openswarm-engine/tests/fixtures/README.md",
+      "blob": "e09a00d95814f81b3920166afe3fc461e67519b0",
+      "mode": "100644",
+      "sha256": "e8855965a8fabe0bf7ad886b7589d4afa9e1a9cffb1b2a4e6cd0bed5c23891eb",
+      "size": 2454
+    },
+    {
+      "source": "crates/openswarm-engine/tests/fixtures/echo-parity/config.json",
+      "destination": "src/rust/crates/openswarm-engine/tests/fixtures/echo-parity/config.json",
+      "blob": "c6d772993de50b445cc355a04db97f28751557b3",
+      "mode": "100644",
+      "sha256": "8ac610be76660d9795f5b9689d632665795b487d77cf1df604bc0528120f2d94",
+      "size": 307
+    },
+    {
+      "source": "crates/openswarm-engine/tests/fixtures/echo-parity/events.jsonl",
+      "destination": "src/rust/crates/openswarm-engine/tests/fixtures/echo-parity/events.jsonl",
+      "blob": "94f7dff0da5f72610c47beeb20e8b0db1b2bb239",
+      "mode": "100644",
+      "sha256": "98eabc40c087bb144e69dec79ea74a1527b4d541f938dd9789a5e172c7747272",
+      "size": 31395
+    },
+    {
+      "source": "crates/openswarm-engine/tests/fixtures/echo-parity/final.json",
+      "destination": "src/rust/crates/openswarm-engine/tests/fixtures/echo-parity/final.json",
+      "blob": "d137eeeeefa3a3cf864071f2e9f400ab46d20098",
+      "mode": "100644",
+      "sha256": "0da2303078a9b81bc7170dbc6393f81cd188025719ce617676853fd671d6326e",
+      "size": 1023
+    },
+    {
+      "source": "crates/openswarm-engine/tests/fixtures/echo-parity/inputs.jsonl",
+      "destination": "src/rust/crates/openswarm-engine/tests/fixtures/echo-parity/inputs.jsonl",
+      "blob": "cd2a568eba9326ac36e38eb8e38af5864e186fc6",
+      "mode": "100644",
+      "sha256": "c558ae2065e57c421b8cc53d8e1258d5bb29c947a2021500496dd468878088b3",
+      "size": 6687
+    },
+    {
+      "source": "crates/openswarm-engine/tests/fixtures/echo-parity/reads.json",
+      "destination": "src/rust/crates/openswarm-engine/tests/fixtures/echo-parity/reads.json",
+      "blob": "7667361487d2d3fb5ce5b2f0b97a2ba24b47e19a",
+      "mode": "100644",
+      "sha256": "05701fa77d9a621472c6c146d9186392ca5609492b6e21798e3a005be30dc820",
+      "size": 1508
+    },
+    {
+      "source": "crates/openswarm-engine/tests/fixtures/gen_echo_parity.py",
+      "destination": "src/rust/crates/openswarm-engine/tests/fixtures/gen_echo_parity.py",
+      "blob": "8fdef3d47d0c8fef1774d6f0d925d08fb6c47d21",
+      "mode": "100644",
+      "sha256": "07ceddb763d5af4afed980ff010bd5d08349b75d45fe540d18c6d685a5a028f6",
+      "size": 6297
+    },
+    {
+      "source": "crates/openswarm-engine/tests/parity.rs",
+      "destination": "src/rust/crates/openswarm-engine/tests/parity.rs",
+      "blob": "f548f635d7dee17a264213b902e32fb7f169077c",
+      "mode": "100644",
+      "sha256": "ac15f93bdd7c99f11be9cd32718242db685239128200a6158ca90bfc4a73c3cb",
+      "size": 5220
+    },
+    {
+      "source": "crates/openswarm-engine/tests/program.rs",
+      "destination": "src/rust/crates/openswarm-engine/tests/program.rs",
+      "blob": "3c6de367e14ddb43265eba8948ab722505427ef5",
+      "mode": "100644",
+      "sha256": "b18b9e43bda50c972ab93e863c8aed4d3cf9dc76a2ec90d8e19a3ed475c8ad2a",
+      "size": 17954
+    },
+    {
+      "source": "crates/openswarm-gateway/Cargo.toml",
+      "destination": "src/rust/crates/openswarm-gateway/Cargo.toml",
+      "blob": "8a97f0d771c54a1bd8e142b88f86deb8ef8fa3bf",
+      "mode": "100644",
+      "sha256": "ad5b4b276d6254cd7fd6a7bd665dadf9e771f1bb0f6fa1be47af0ec10b30b2f4",
+      "size": 644
+    },
+    {
+      "source": "crates/openswarm-gateway/src/books.rs",
+      "destination": "src/rust/crates/openswarm-gateway/src/books.rs",
+      "blob": "de28db39b78acdefa4437b8dda869d278515e96b",
+      "mode": "100644",
+      "sha256": "27bdd10f3b75ff41b5ad847806a4ba42b2c3cbbf0fdc7cb7359df410f446c0b4",
+      "size": 8092
+    },
+    {
+      "source": "crates/openswarm-gateway/src/config.rs",
+      "destination": "src/rust/crates/openswarm-gateway/src/config.rs",
+      "blob": "d491c52d4b4e47ff86451c7147e077638ddb5eef",
+      "mode": "100644",
+      "sha256": "c6e431e533f4ac5ae357ac08ba54b0d114493cc731c8c9aa432a8a86bc46a028",
+      "size": 9170
+    },
+    {
+      "source": "crates/openswarm-gateway/src/lib.rs",
+      "destination": "src/rust/crates/openswarm-gateway/src/lib.rs",
+      "blob": "29fe0caef342685353701373ef29f150f0320808",
+      "mode": "100644",
+      "sha256": "7421a031c79c3e26748daedcc0dd931302eb89e2ae2b10f8c26eee1b8e2b08d0",
+      "size": 941
+    },
+    {
+      "source": "crates/openswarm-gateway/src/mock.rs",
+      "destination": "src/rust/crates/openswarm-gateway/src/mock.rs",
+      "blob": "d1a85bc374f749257bb7c5b54b34b2317c714981",
+      "mode": "100644",
+      "sha256": "d8031cdbbf661e7068697fc936535f6c76c0c6b62338b2b79399754c304cb49a",
+      "size": 25904
+    },
+    {
+      "source": "crates/openswarm-gateway/src/policy.rs",
+      "destination": "src/rust/crates/openswarm-gateway/src/policy.rs",
+      "blob": "c5d33fdf1617bd2fde271890642f7201adb94106",
+      "mode": "100644",
+      "sha256": "785a5afceafe436a7fe3a41db1a5efd1638566fb7f0839667aa1e8ad1f38ebc1",
+      "size": 21002
+    },
+    {
+      "source": "crates/openswarm-gateway/src/prices.json",
+      "destination": "src/rust/crates/openswarm-gateway/src/prices.json",
+      "blob": "4f1e7355080e72297cf5c1a8b8f7120a4ee9c298",
+      "mode": "100644",
+      "sha256": "6180d039a2a63fcc3e7b3dc57cb66b4322d03c19044f2bcee2fefc2af422fa72",
+      "size": 859
+    },
+    {
+      "source": "crates/openswarm-gateway/src/prices.rs",
+      "destination": "src/rust/crates/openswarm-gateway/src/prices.rs",
+      "blob": "578b205edad62058e521a7f0600a4f0471b7b077",
+      "mode": "100644",
+      "sha256": "946d515e0e4e598475dfd5197cecb4897e1ab5758a0032e4b2796daa665bec8b",
+      "size": 3384
+    },
+    {
+      "source": "crates/openswarm-gateway/src/server.rs",
+      "destination": "src/rust/crates/openswarm-gateway/src/server.rs",
+      "blob": "f8cdcf3a163521dfceea6e6ebb31a25e8ff9b068",
+      "mode": "100644",
+      "sha256": "973b36729a3cd1faaac8e8eff6f3da9fcb3f8f9d43818718923a5d9c59413336",
+      "size": 25533
+    },
+    {
+      "source": "crates/openswarm-gateway/src/usage.rs",
+      "destination": "src/rust/crates/openswarm-gateway/src/usage.rs",
+      "blob": "63391f68467b7fb97f43fecb35f67432ca0caeba",
+      "mode": "100644",
+      "sha256": "7e5311f373249a402f1ffdc366f03950439385438b202fc231313c322a666e5f",
+      "size": 12257
+    },
+    {
+      "source": "crates/openswarm-gateway/tests/common/mod.rs",
+      "destination": "src/rust/crates/openswarm-gateway/tests/common/mod.rs",
+      "blob": "5144a83772078e220c3118a258f6e7212c92a02c",
+      "mode": "100644",
+      "sha256": "eb06fd392e899b2f63b0f06742d062574dbb9e99df007665c09198e25c8f5f18",
+      "size": 8359
+    },
+    {
+      "source": "crates/openswarm-gateway/tests/gateway.rs",
+      "destination": "src/rust/crates/openswarm-gateway/tests/gateway.rs",
+      "blob": "284e87e835aecb4afb564ac11a8ab3df7dd0fcd0",
+      "mode": "100644",
+      "sha256": "895a7646df1a8379604d66a8c514929a34b50ce3cb18f44cfa2b835b13a7b6e3",
+      "size": 26766
+    },
+    {
+      "source": "crates/openswarm-gateway/tests/key_hygiene.rs",
+      "destination": "src/rust/crates/openswarm-gateway/tests/key_hygiene.rs",
+      "blob": "6b8d17b627710fc85205e84f9c96678f76a3b803",
+      "mode": "100644",
+      "sha256": "6e15ba67ce7d88dde7b59598ae8b163c747d2895a89b8b79e7f112ad0cdb2575",
+      "size": 3782
+    },
+    {
+      "source": "crates/openswarm-gateway/tests/latency.rs",
+      "destination": "src/rust/crates/openswarm-gateway/tests/latency.rs",
+      "blob": "18727bc7ae6cb5aaae87ab8a0c4179794412260d",
+      "mode": "100644",
+      "sha256": "a3a3264e2d77e0be0b21f280681b17569d4db8633bb7a67adef9baa79180a4ca",
+      "size": 4370
+    },
+    {
+      "source": "crates/openswarm-proto/Cargo.toml",
+      "destination": "src/rust/crates/openswarm-proto/Cargo.toml",
+      "blob": "0eaefcdff11b0910e3a2865ac4f6720e2af942c6",
+      "mode": "100644",
+      "sha256": "dab0c6892a97710e0c6313dbc601faa8703a76ed7e7420e1e4ffb32ef53ed1f5",
+      "size": 345
+    },
+    {
+      "source": "crates/openswarm-proto/src/lib.rs",
+      "destination": "src/rust/crates/openswarm-proto/src/lib.rs",
+      "blob": "430b834264765a254ea2733feb5d974d146d1ef9",
+      "mode": "100644",
+      "sha256": "2af3ebc0339affd9f2f2eee7c6328f71fb78db27e8cc71e93bed63675d4d4417",
+      "size": 6479
+    },
+    {
+      "source": "crates/openswarm-proto/src/pyjson.rs",
+      "destination": "src/rust/crates/openswarm-proto/src/pyjson.rs",
+      "blob": "2fc0bea7c34ccbdfac2c0b9e4d12ea8a8e72c231",
+      "mode": "100644",
+      "sha256": "df830102a2cf175dde8d7b0d0f38cf267285accd1cb2fd9b04c2827e5781c364",
+      "size": 6497
+    },
+    {
+      "source": "crates/openswarm-proto/src/spec.rs",
+      "destination": "src/rust/crates/openswarm-proto/src/spec.rs",
+      "blob": "7832afa890925db77f830b69dd8787b16c554ce5",
+      "mode": "100644",
+      "sha256": "91bd1a6dc0e79016fcbcf1b09042a3048d59290242aa47391d69b8975b42871f",
+      "size": 5965
+    },
+    {
+      "source": "crates/openswarm-proto/src/tag.rs",
+      "destination": "src/rust/crates/openswarm-proto/src/tag.rs",
+      "blob": "ad7ff1be90ee3cda803af66379fe8ddf1e8977de",
+      "mode": "100644",
+      "sha256": "ab9d4a30ee610a36cfd43130d25fb37f3734efaccdb9cb313aff6d6bfb4dec5e",
+      "size": 3766
+    },
+    {
+      "source": "crates/openswarm-record/Cargo.toml",
+      "destination": "src/rust/crates/openswarm-record/Cargo.toml",
+      "blob": "a1bc2084436f4c6daaf8c0c0cbb64c484df895fa",
+      "mode": "100644",
+      "sha256": "a2aab427a072f6f0e66a8201af3114f44e627bbb563315d16bbbc64332fd4c7e",
+      "size": 493
+    },
+    {
+      "source": "crates/openswarm-record/src/digest.rs",
+      "destination": "src/rust/crates/openswarm-record/src/digest.rs",
+      "blob": "f718bf850b42f72093b28d6984fdc88e1af871ba",
+      "mode": "100644",
+      "sha256": "38894730ce8bc5afc34aea9fd6fd656dbe8f48e931841f05cc79a5c1e0174891",
+      "size": 3312
+    },
+    {
+      "source": "crates/openswarm-record/src/lib.rs",
+      "destination": "src/rust/crates/openswarm-record/src/lib.rs",
+      "blob": "e3222ec958d6fbfe4cd18585cdd777c98494e41e",
+      "mode": "100644",
+      "sha256": "7f84e06b3d96a54711295c200ed6b4873a5466013250f6b487343d7267c89dfa",
+      "size": 6179
+    },
+    {
+      "source": "crates/openswarm-record/src/replay.rs",
+      "destination": "src/rust/crates/openswarm-record/src/replay.rs",
+      "blob": "a3365eadb0571407fcff6cf6fe08528126cc4f8c",
+      "mode": "100644",
+      "sha256": "c7c8608a86949740b9db017f69100ea7de879453daa6207b285be8dee81bea63",
+      "size": 5015
+    },
+    {
+      "source": "crates/openswarm-record/src/report.rs",
+      "destination": "src/rust/crates/openswarm-record/src/report.rs",
+      "blob": "03deef95d4977f6d049a85e2e8c7a482e93f72e6",
+      "mode": "100644",
+      "sha256": "55ac79713305dabf603223b2a125fdb706fac9006e449ce358470380dce5275c",
+      "size": 13785
+    },
+    {
+      "source": "crates/openswarm-record/src/world.rs",
+      "destination": "src/rust/crates/openswarm-record/src/world.rs",
+      "blob": "75116c5fd20e9cba4d400cb0f575416ede1f1861",
+      "mode": "100644",
+      "sha256": "b54287bd55a35705b15530a108c78b434e4f6b37b7719b1a1571180963414704",
+      "size": 6855
+    },
+    {
+      "source": "crates/openswarm-sandbox/Cargo.toml",
+      "destination": "src/rust/crates/openswarm-sandbox/Cargo.toml",
+      "blob": "38b9c5c4887ec6fcee94ddc0e08bdfbea89fb612",
+      "mode": "100644",
+      "sha256": "eb28e08b4aa75c2e3d6ee242bf6b2df964a92f0b58758af386fc417d17e9e5cd",
+      "size": 482
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/apple.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/apple.rs",
+      "blob": "fd46e5c9d563732d38f4ec7dcc9400ddcc5da19f",
+      "mode": "100644",
+      "sha256": "ff778230b02b453942b7f3ae71d08ebfaca989d4f2b22e5932e84ca39342c2b7",
+      "size": 15206
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/cli.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/cli.rs",
+      "blob": "c0c54b1bb1a576075d2354c093820e2172cf2991",
+      "mode": "100644",
+      "sha256": "7c1796bf2642714e5a1b7467ecb06d356946c3a4f361c827093a272ceb3d3549",
+      "size": 4487
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/docker.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/docker.rs",
+      "blob": "0995e460190062a156a925698e4719f3378cbb03",
+      "mode": "100644",
+      "sha256": "e40a73c70e1bb9cdf0164e929246e2652e8c4da83806b030ff5683474c275e48",
+      "size": 15753
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/doctor.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/doctor.rs",
+      "blob": "19a13e3a096d63509f33629b11665a67123d851a",
+      "mode": "100644",
+      "sha256": "e4c4bb97b5820c1faa69edf2cd41e8d93b6f8b41ec66d9281877c69bef6fd902",
+      "size": 8922
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/facts.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/facts.rs",
+      "blob": "0fd3eac98887370454d8ed97bd88040bf4ca6b46",
+      "mode": "100644",
+      "sha256": "bfde25dd27312c480584ad3721b75328d6fc942fd794e636a813ea5eef7f98db",
+      "size": 12162
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/firecracker.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/firecracker.rs",
+      "blob": "67e47c91ea5f8671e29164fa236ef711fdfeb7c3",
+      "mode": "100644",
+      "sha256": "da89c1f83a1bffc968e9b6e42092d9f3949d68ba37408acd631760a103319ad8",
+      "size": 35020
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/lib.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/lib.rs",
+      "blob": "44cb1a7b1e3fae67ef660a83c7fdf4ad1addb4b7",
+      "mode": "100644",
+      "sha256": "1f8a1f147897d14e797fedfaeee30fdbe881d119ff171a75d2da10dcbcac4d45",
+      "size": 11083
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/process.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/process.rs",
+      "blob": "94d184c31549ff633186639e0af7e5f7b3e63d17",
+      "mode": "100644",
+      "sha256": "1e9a79f4378e84110b026f9a009180088576c232f035307896d5ac16e0b4a57f",
+      "size": 12908
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/sys.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/sys.rs",
+      "blob": "484d5459c70e4f296207184eefa21d204f0727fe",
+      "mode": "100644",
+      "sha256": "504c3041e128b0a4f032060afc5e9bc4991201a6902b7d26467df6d36e31fb8f",
+      "size": 1596
+    },
+    {
+      "source": "crates/openswarm-sandbox/tests/apple.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/tests/apple.rs",
+      "blob": "a406489cae4d2d1aa0d3c54d9e1ab41e5efa5372",
+      "mode": "100644",
+      "sha256": "3bdd9a3b45d8a5a9f02a89fc91b3d5a5c1fbff836c99947961a2eaa34ccdf092",
+      "size": 7551
+    },
+    {
+      "source": "crates/openswarm-sandbox/tests/common/mod.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/tests/common/mod.rs",
+      "blob": "70ff2e440ae73a5ff37a3320d07f7c12cbc1a42a",
+      "mode": "100644",
+      "sha256": "5e2df826d46506e6361ebb81d30dfe6c7fd7ce8a9d5be3771b440220b3380d6a",
+      "size": 14822
+    },
+    {
+      "source": "crates/openswarm-sandbox/tests/docker.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/tests/docker.rs",
+      "blob": "b599273c2dc7163c7048ecabd58b3ca8b8b04419",
+      "mode": "100644",
+      "sha256": "637c4b8b267487e5303b13423e3977d39479b555ef0e5685cd859de099ca1a90",
+      "size": 2398
+    },
+    {
+      "source": "crates/openswarm-sandbox/tests/firecracker.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/tests/firecracker.rs",
+      "blob": "54747632dd7a5c47f424f9b08df7fd245b5fc0b9",
+      "mode": "100644",
+      "sha256": "d01fddf2bdd3c09c9fcf1c550a3aed60885937e80e2aae227da1f264e06d6b5e",
+      "size": 8693
+    },
+    {
+      "source": "crates/openswarm-sandbox/tests/process.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/tests/process.rs",
+      "blob": "667a04c73b25adf4622e4f8cb37f8066aec2a084",
+      "mode": "100644",
+      "sha256": "3d8e94ace78db96c11a53fe4c57db40b55597048829c0892097d8ed330153416",
+      "size": 3750
+    },
+    {
+      "source": "crates/openswarm-world/Cargo.toml",
+      "destination": "src/rust/crates/openswarm-world/Cargo.toml",
+      "blob": "4b77e89a593465984434c7881dc59bf3496a074d",
+      "mode": "100644",
+      "sha256": "89af0e3f6de6c4647f456c56dd04b8998aab70693edb61ec343045d3ec518fbc",
+      "size": 507
+    },
+    {
+      "source": "crates/openswarm-world/src/agent.rs",
+      "destination": "src/rust/crates/openswarm-world/src/agent.rs",
+      "blob": "f867953148f29e1091727a0ecb55beacc818e877",
+      "mode": "100644",
+      "sha256": "1e5d67861926cc5becbf7bc8d927230bde4d3fbab2c1a6145d6d7f857113fba4",
+      "size": 9103
+    },
+    {
+      "source": "crates/openswarm-world/src/control.rs",
+      "destination": "src/rust/crates/openswarm-world/src/control.rs",
+      "blob": "5edadbfe60fe1dad7cf67cca61e9b376614acce5",
+      "mode": "100644",
+      "sha256": "c1a6f3a5a96d9f71e4329bfd2938cad756639e587908539632a0fed740cf40e5",
+      "size": 3054
+    },
+    {
+      "source": "crates/openswarm-world/src/core.rs",
+      "destination": "src/rust/crates/openswarm-world/src/core.rs",
+      "blob": "81d3a04f6502bb865985de16da540125912734e9",
+      "mode": "100644",
+      "sha256": "d0b4d7fb1cb9c26fca91a9252037d434e071de21561f61a4c8ee3b6edb5e3402",
+      "size": 27445
+    },
+    {
+      "source": "crates/openswarm-world/src/http.rs",
+      "destination": "src/rust/crates/openswarm-world/src/http.rs",
+      "blob": "5e46d8501ae6a9e6a94e5dd9f84683934e65b409",
+      "mode": "100644",
+      "sha256": "25de98fc4b93bd38041e96c5cd5e44b8e28aec5190a19c7d73fdab0ee5927b45",
+      "size": 7941
+    },
+    {
+      "source": "crates/openswarm-world/src/lib.rs",
+      "destination": "src/rust/crates/openswarm-world/src/lib.rs",
+      "blob": "84c2ce10952fed2352d26c21ec73d60804aae402",
+      "mode": "100644",
+      "sha256": "ee59acde2a572eb592cca3786027068aa3ccce997f56bb10faa492ca9468d581",
+      "size": 12006
+    },
+    {
+      "source": "crates/openswarm-world/src/log.rs",
+      "destination": "src/rust/crates/openswarm-world/src/log.rs",
+      "blob": "0d3cbb20febfd92ab6185f7f7f8856b5966cf1fd",
+      "mode": "100644",
+      "sha256": "9713ec6299448284514646a163b58949e981cd3ec19b4734e3a5a9d8b6480171",
+      "size": 6165
+    },
+    {
+      "source": "crates/openswarm-world/src/mcp.rs",
+      "destination": "src/rust/crates/openswarm-world/src/mcp.rs",
+      "blob": "c4c2f7a5d8ace9024d0778e364e4822e50ebbdf7",
+      "mode": "100644",
+      "sha256": "f45d9e77727980ab0cbf7b25a31e94b8758e5af685ddc260faeb53d83eabbaed",
+      "size": 7270
+    },
+    {
+      "source": "crates/openswarm-world/src/observer.rs",
+      "destination": "src/rust/crates/openswarm-world/src/observer.rs",
+      "blob": "d47892b74a7c77afd811a5f8f5f37fc6dbc4bac3",
+      "mode": "100644",
+      "sha256": "15d6a07ae08911672bd11ed9371047fc887d25c1f44514e227b345209403a880",
+      "size": 4396
+    },
+    {
+      "source": "deny.toml",
+      "destination": "src/rust/deny.toml",
+      "blob": "fc17b73ced03730f0579b9e4525643cca134eec4",
+      "mode": "100644",
+      "sha256": "0c0ba777b88be9ccf4be15ad47caaaa7ed8595da7e2d357258d1bed1b5fd90e2",
+      "size": 452
+    },
+    {
+      "source": "docs/EDGE.md",
+      "destination": "src/rust/docs/EDGE.md",
+      "blob": "8b95e165911abc45f8d85c74c9b94969d896e44c",
+      "mode": "100644",
+      "sha256": "9cce6afa6689c3f8365170dc7a5be3f40a01f3ab29ca61011daefda2f93cbf97",
+      "size": 9277
+    },
+    {
+      "source": "docs/GATEWAY.md",
+      "destination": "src/rust/docs/GATEWAY.md",
+      "blob": "70207dc9cc1276f3777319bd4a2712ec7649a5f7",
+      "mode": "100644",
+      "sha256": "fa4089452802788173cbe3a69ecce5c0caf4b51c02da28301f0d4b48ca0341bb",
+      "size": 14653
+    },
+    {
+      "source": "docs/GUEST.md",
+      "destination": "src/rust/docs/GUEST.md",
+      "blob": "f018513fbce744e075f41d8b1c3f64900a371871",
+      "mode": "100644",
+      "sha256": "66f8ebc447fd555fb7e82fa37e4925aca8143b52f7b402df1f75fc2391637653",
+      "size": 13278
+    },
+    {
+      "source": "docs/HANDOFF.md",
+      "destination": "src/rust/docs/HANDOFF.md",
+      "blob": "1fb51e147dedd9c5f012f90c53258f47e8a4345f",
+      "mode": "100644",
+      "sha256": "5c54b7bc9a8f20ca67f4bb6d5763b63b64bd0fbdb8104452edd3f1c5ee610fbc",
+      "size": 3486
+    },
+    {
+      "source": "docs/INSTALL.md",
+      "destination": "src/rust/docs/INSTALL.md",
+      "blob": "dc0e5c715269cb7b4a8e7636e45424ac1e1fa951",
+      "mode": "100644",
+      "sha256": "457bc68f9934fb5b31859802a928b12f7d4941c38fa98c523e457338d99cad3a",
+      "size": 4766
+    },
+    {
+      "source": "docs/README.md",
+      "destination": "src/rust/docs/README.md",
+      "blob": "cde9923f063389fa1e265496f4da5f0ab4f5b273",
+      "mode": "100644",
+      "sha256": "660154306b855a234a4c3adf7aecaa26cfc7fa0a80b33c560c91a1ff7e926f37",
+      "size": 2507
+    },
+    {
+      "source": "docs/RELEASING.md",
+      "destination": "src/rust/docs/RELEASING.md",
+      "blob": "fc71062d0ac533aecb11bed2f4be749c93ff959d",
+      "mode": "100644",
+      "sha256": "bcbd487c89dab2b1c729d85f50b4506e108ede3164b9e0cd87c6e1b979e77e4b",
+      "size": 4694
+    },
+    {
+      "source": "docs/ROADMAP.md",
+      "destination": "src/rust/docs/ROADMAP.md",
+      "blob": "fae9945392905957d584bc5adad425cec68dead5",
+      "mode": "100644",
+      "sha256": "11b29522866bf73b44561884e361564d56c9ac33e76921370e6778c2f92179cf",
+      "size": 2988
+    },
+    {
+      "source": "docs/RUNNING.md",
+      "destination": "src/rust/docs/RUNNING.md",
+      "blob": "bce23ad6be84ea6db53c79aa6deca67e88e30fc6",
+      "mode": "100644",
+      "sha256": "589ed7ccd8780c734d9824aab16d089857c31c7f2b5006390d7b2679e690e3d2",
+      "size": 10589
+    },
+    {
+      "source": "docs/SANDBOXES.md",
+      "destination": "src/rust/docs/SANDBOXES.md",
+      "blob": "12c59b22a345e2c9e80dbdb3dd2de76c9ce22bd4",
+      "mode": "100644",
+      "sha256": "8f82b50ea31fa43a35ee08f9569dcbca2af0ec8e35eb9cd47f27b2d8305ef3e8",
+      "size": 18561
+    },
+    {
+      "source": "docs/SECURITY.md",
+      "destination": "src/rust/docs/SECURITY.md",
+      "blob": "1c3a93e538a83bfb44ed1b778416f97ff8e9198c",
+      "mode": "100644",
+      "sha256": "e0ac3894bd50bc8b5df75add6224f837c3bdb9740019ed48e8956d88b390dee0",
+      "size": 5424
+    },
+    {
+      "source": "docs/SPEC.md",
+      "destination": "src/rust/docs/SPEC.md",
+      "blob": "29836d595c4ed032e9964be51406143b506c1a2d",
+      "mode": "100644",
+      "sha256": "30e01e137ada54e05b57c23357592f35bd9f6dd5cd09e7dc94bc1f56c2b7cc8f",
+      "size": 30415
+    },
+    {
+      "source": "docs/WORLD-SERVER.md",
+      "destination": "src/rust/docs/WORLD-SERVER.md",
+      "blob": "b91b39e4d65746422957fc18d9f8b20ade3b4822",
+      "mode": "100644",
+      "sha256": "0bd27201b343907635f6aa876b92f02e821ef3a4d80c57a0b68caeedcf12178a",
+      "size": 9679
+    },
+    {
+      "source": "docs/WORLDS.md",
+      "destination": "src/rust/docs/WORLDS.md",
+      "blob": "df0a6956f4467eeea984ef914addc6177e129f32",
+      "mode": "100644",
+      "sha256": "c45f73af1d0203e300cbac1e356792674ada54e208e417bd4c0ac33b6460a8d8",
+      "size": 12412
+    },
+    {
+      "source": "docs/adr/0001-rust-core-python-worlds.md",
+      "destination": "src/rust/docs/adr/0001-rust-core-python-worlds.md",
+      "blob": "bd05f414cd088d6c708a74bd9a057a248c886799",
+      "mode": "100644",
+      "sha256": "e9e560d97ecf6d14fd2b5b3d1f99234757f1ee2f17be655fce58b7de9ea0192a",
+      "size": 1077
+    },
+    {
+      "source": "docs/adr/0002-no-network-in-guests.md",
+      "destination": "src/rust/docs/adr/0002-no-network-in-guests.md",
+      "blob": "0581f1e9c0869e78c484d1c3876d73a20f80c5a8",
+      "mode": "100644",
+      "sha256": "dc3d82528ae39379cdc6a551e08f05baa470350f3eb1c236c3155bc8c28471e7",
+      "size": 1324
+    },
+    {
+      "source": "docs/adr/0003-own-gateway.md",
+      "destination": "src/rust/docs/adr/0003-own-gateway.md",
+      "blob": "3a728e76721474692fa3dd337cc4b76a8fef97e6",
+      "mode": "100644",
+      "sha256": "b66c33894a0d69b8b34a45cf82b5ecdadbbd20259fee8b52170e34a5ad9c848d",
+      "size": 1054
+    },
+    {
+      "source": "docs/design-note.md",
+      "destination": "src/rust/docs/design-note.md",
+      "blob": "a07e07026e08521a810a740d57c1a5d81914afae",
+      "mode": "100644",
+      "sha256": "987b7b827a3e40bdb856a64fbf00bb06ad52c641a2c4afbc200b008704011fc8",
+      "size": 52188
+    },
+    {
+      "source": "docs/fig/architecture.svg",
+      "destination": "src/rust/docs/fig/architecture.svg",
+      "blob": "7861ed9d213090e3e0d4df96d1749358db2e7170",
+      "mode": "100644",
+      "sha256": "f2ca5460ad496f8b7c8f578b87ae0e09f3330039e43b267700d1ec672973499c",
+      "size": 7517
+    },
+    {
+      "source": "examples/market-8-linux.toml",
+      "destination": "src/rust/examples/market-8-linux.toml",
+      "blob": "ce1af02431a69054c648240c518decf3fe97bbbf",
+      "mode": "100644",
+      "sha256": "bb80c99f7a4a6fd0077473ea16bc098a4a45565b700f460d2d206529cbbd8a56",
+      "size": 264
+    },
+    {
+      "source": "examples/market-8.toml",
+      "destination": "src/rust/examples/market-8.toml",
+      "blob": "40578b9232822886f8a23d346229f7c542cecbdb",
+      "mode": "100644",
+      "sha256": "c449b7e896d989fc44d17a549655ef5fc513649c9f754a4ebf588b95bd03d985",
+      "size": 281
+    },
+    {
+      "source": "examples/nanocodex-4.toml",
+      "destination": "src/rust/examples/nanocodex-4.toml",
+      "blob": "6450f23f2dc2a8c6a717b853666a643b0be64071",
+      "mode": "100644",
+      "sha256": "4438e03a3e74e1b319da54f8594320ba5208602d512b175ffc5f40f58deeca5a",
+      "size": 503
+    },
+    {
+      "source": "examples/rehearsal-50.toml",
+      "destination": "src/rust/examples/rehearsal-50.toml",
+      "blob": "ce8e5e4faccb39a2e664c560b3d1970a739286d4",
+      "mode": "100644",
+      "sha256": "02db3406a2222e5460918c7b274cdd2d339e531111043e49ab3e039b9571132e",
+      "size": 324
+    },
+    {
+      "source": "guest/Dockerfile",
+      "destination": "src/rust/guest/Dockerfile",
+      "blob": "0c879a327a2faa97366b1ec8b8288b2da7e1b8b0",
+      "mode": "100644",
+      "sha256": "0a9967f9956e198610a868182632e7ace06ef04308ffbc8cf6ea8ae95f7e6c5f",
+      "size": 3108
+    },
+    {
+      "source": "guest/swarm-init/Cargo.toml",
+      "destination": "src/rust/guest/swarm-init/Cargo.toml",
+      "blob": "8fed41e0191346a28bb69564013ab75e67b9f6b4",
+      "mode": "100644",
+      "sha256": "2bbdb2d5165f6b409100407c5016c11ca4ab99e716463ac905126edeff4e2a6e",
+      "size": 285
+    },
+    {
+      "source": "guest/swarm-init/src/cohort.rs",
+      "destination": "src/rust/guest/swarm-init/src/cohort.rs",
+      "blob": "89dba1dfb122979be8c83d8fd925fd62f4945bfd",
+      "mode": "100644",
+      "sha256": "27c6cec451f601ffec02e88c2f820d6743a3024d982404a9b1f8dd8254999477",
+      "size": 2449
+    },
+    {
+      "source": "guest/swarm-init/src/facts.rs",
+      "destination": "src/rust/guest/swarm-init/src/facts.rs",
+      "blob": "47eb3ca5e8ea8e696b2aa0553fe0c9b419389635",
+      "mode": "100644",
+      "sha256": "a1be56e082a07eebba7d0055c93c04eb3ec915af1b02b743dedef9571bebef82",
+      "size": 7008
+    },
+    {
+      "source": "guest/swarm-init/src/forward.rs",
+      "destination": "src/rust/guest/swarm-init/src/forward.rs",
+      "blob": "90498ac929127767a1d9f20b8aa6119e8b99462a",
+      "mode": "100644",
+      "sha256": "e1451cbaacc9249ed22dcf7064f83ca730738d166e910f769633a7c54eba7ecc",
+      "size": 3891
+    },
+    {
+      "source": "guest/swarm-init/src/main.rs",
+      "destination": "src/rust/guest/swarm-init/src/main.rs",
+      "blob": "011c60834d774cd20df855a5140608d32694e59a",
+      "mode": "100644",
+      "sha256": "fa844259da5cf2dd99cf6e3d3f71f8f81f2ebb6ffae8c5a6cecf61b82ddc3f36",
+      "size": 16622
+    },
+    {
+      "source": "guest/swarm-init/src/probes.rs",
+      "destination": "src/rust/guest/swarm-init/src/probes.rs",
+      "blob": "bbe39271f5af03d657fef317441b15548e2474a9",
+      "mode": "100644",
+      "sha256": "9111b5ae9d40319f4ca9fefa3d22202139515bb9bfae9f001b0aa7f4196bd814",
+      "size": 13728
+    },
+    {
+      "source": "guest/swarm-init/src/settings.rs",
+      "destination": "src/rust/guest/swarm-init/src/settings.rs",
+      "blob": "2563f694e6c060310bb4b604098dfb293f18df6d",
+      "mode": "100644",
+      "sha256": "cbbfdf53485bc8358a5a92ed849b3d2082dda4a4e64d70e0102b494fd6afc6b6",
+      "size": 14864
+    },
+    {
+      "source": "guest/swarm-init/src/sys.rs",
+      "destination": "src/rust/guest/swarm-init/src/sys.rs",
+      "blob": "0dc7612a9c484298162fb777aa2729cae14887b6",
+      "mode": "100644",
+      "sha256": "fed608e576c3cb53f7292dd67bf5afa8a99bb24c1283f8d1ea40ddda711719f9",
+      "size": 12138
+    },
+    {
+      "source": "guest/swarm/Cargo.toml",
+      "destination": "src/rust/guest/swarm/Cargo.toml",
+      "blob": "e19f693505c389934b90315595b4ac806bb253b7",
+      "mode": "100644",
+      "sha256": "9d26ea835b7f182966d61c7ea5570acff8bf0b0954bbef58c6d1242616a496bc",
+      "size": 280
+    },
+    {
+      "source": "guest/swarm/src/cli.rs",
+      "destination": "src/rust/guest/swarm/src/cli.rs",
+      "blob": "8bb0d226fae9195559c1f01603561e4606f0afec",
+      "mode": "100644",
+      "sha256": "726b0b124b0c7fd6446732b9e71a352fa98f6dcc3d8038df9cdeea5191722851",
+      "size": 9472
+    },
+    {
+      "source": "guest/swarm/src/edge.rs",
+      "destination": "src/rust/guest/swarm/src/edge.rs",
+      "blob": "2ead72e36d9e1a6c4a146cd83c0a0b163287fee8",
+      "mode": "100644",
+      "sha256": "5c4ab28460d0815ab2030e43b3f6daaf9fbc913773f33a3648692d72a57a5c19",
+      "size": 5202
+    },
+    {
+      "source": "guest/swarm/src/http.rs",
+      "destination": "src/rust/guest/swarm/src/http.rs",
+      "blob": "c1704ee31a31208aa576dcd92be36389aace1431",
+      "mode": "100644",
+      "sha256": "806a6acc49193b6ad97ae90abff6fffb368d26a21c257647c7026b9f4d62815b",
+      "size": 5944
+    },
+    {
+      "source": "guest/swarm/src/main.rs",
+      "destination": "src/rust/guest/swarm/src/main.rs",
+      "blob": "7236284eeb1b60a9736c99f097a3915954ff17df",
+      "mode": "100644",
+      "sha256": "87aed0cab6c75fe906bc55762c38fb2fe92c54d4763003e3069d971958aa58f0",
+      "size": 1618
+    },
+    {
+      "source": "guest/swarm/src/out.rs",
+      "destination": "src/rust/guest/swarm/src/out.rs",
+      "blob": "833fb42871832806f3a2266b5aa1e0f98aff34fd",
+      "mode": "100644",
+      "sha256": "1e3aa1b60f54896629c486ce21d206286a53efc429380eb65c62ba6cfbf94b2d",
+      "size": 2850
+    },
+    {
+      "source": "guest/swarm/src/prompt.rs",
+      "destination": "src/rust/guest/swarm/src/prompt.rs",
+      "blob": "8c6577fabc5e725526d1b7dfbd6ca58955f606ff",
+      "mode": "100644",
+      "sha256": "ff2be98e6bfdf8c933221ed2931d8bd2526af068e58c2dc7825e1f931d8f3b21",
+      "size": 8488
+    },
+    {
+      "source": "guest/swarm/src/runner.rs",
+      "destination": "src/rust/guest/swarm/src/runner.rs",
+      "blob": "22cb8837ebde240fda9e933d42e0d4cd4285fce8",
+      "mode": "100644",
+      "sha256": "d3c845de3bb3584fa8ef6fe411ef13a7c7c01d3cfed6a18862a2641c69e39be2",
+      "size": 25031
+    },
+    {
+      "source": "guest/swarm/src/sys.rs",
+      "destination": "src/rust/guest/swarm/src/sys.rs",
+      "blob": "41244ed9e4ef19118d92e7f4c1d45ddfc800b417",
+      "mode": "100644",
+      "sha256": "cdf559144583a8858b5d767191d4d2b82a22b5ff44979c7d691a80253b84dbf3",
+      "size": 514
+    },
+    {
+      "source": "justfile",
+      "destination": "src/rust/justfile",
+      "blob": "6829aefbaf58b01540586b2dd9692ece04706a94",
+      "mode": "100644",
+      "sha256": "f8c84262553558aee2b6039eba9b79e2d95d16c47114a4b9f1877edade6163e4",
+      "size": 2218
+    },
+    {
+      "source": "py/openswarm/pyproject.toml",
+      "destination": "src/rust/py/openswarm/pyproject.toml",
+      "blob": "22a1061dd66c781a0a3b436b410198ef19e6accd",
+      "mode": "100644",
+      "sha256": "8702e7bd15abbbf8bce8fdacae3722ea79efef04a9a91b7ba0192751b8198f38",
+      "size": 443
+    },
+    {
+      "source": "py/openswarm/src/openswarm/__init__.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/__init__.py",
+      "blob": "fc55ada22ececb99bf0c7b5924b322022288487f",
+      "mode": "100644",
+      "sha256": "4d81cdcd6a2893960d2465583a110379cda47fd86e1c9448abbaf034b93efa49",
+      "size": 87
+    },
+    {
+      "source": "py/openswarm/src/openswarm/det.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/det.py",
+      "blob": "f23776f7cd7f7359f6119b45fa6807f9769786a7",
+      "mode": "100644",
+      "sha256": "e5e41658ad8341dd64ff6c3ba6ed608cf12d6f7b60165ef3fe642297e0dff6cf",
+      "size": 1820
+    },
+    {
+      "source": "py/openswarm/src/openswarm/host.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/host.py",
+      "blob": "d0deedd570136b6deda400d0c5bb05354c561abf",
+      "mode": "100644",
+      "sha256": "9b49ca7782c25702d8b9899dce1a3b7e64d2c546e2102932ccda627b364903f7",
+      "size": 9860
+    },
+    {
+      "source": "py/openswarm/src/openswarm/observer.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/observer.py",
+      "blob": "306e4e82f9b19c543b6864f42428afa62e64708b",
+      "mode": "100644",
+      "sha256": "a1226a0e227f9eb7a276bfe51fa84a579e557aa6838c1bbbc37f1fb15791225d",
+      "size": 2409
+    },
+    {
+      "source": "py/openswarm/src/openswarm/testing.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/testing.py",
+      "blob": "66e8114bcc028c66538426c91b11e482e99dbc40",
+      "mode": "100644",
+      "sha256": "05d393221c13485e87a1859ae16c6cc57795fdf40d6cb5d8f4750b8f60da9e95",
+      "size": 12049
+    },
+    {
+      "source": "py/openswarm/src/openswarm/world.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/world.py",
+      "blob": "2bc5b5a7e6c688e1676a867cff2bbe00d9a44642",
+      "mode": "100644",
+      "sha256": "42992a25c92eee036e1670e07910af4a19df96d44f4d9e9a6d0520daa9794b47",
+      "size": 13994
+    },
+    {
+      "source": "py/openswarm/src/openswarm/worlds/__init__.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/worlds/__init__.py",
+      "blob": "40160cb3e8d78ae66bc1102316ed4882e1684b74",
+      "mode": "100644",
+      "sha256": "dff10239e67e035335a13ee242b717bf9a0173f4abd609f7def1d46837410bd2",
+      "size": 353
+    },
+    {
+      "source": "py/openswarm/src/openswarm/worlds/commons.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/worlds/commons.py",
+      "blob": "17616bc9b84ca0d9c5c26db9f7fdd74253982c96",
+      "mode": "100644",
+      "sha256": "71e1c37be92f97765d08674b4a81c01662af2fce948fa6b41e2dfa02c83acfc6",
+      "size": 8828
+    },
+    {
+      "source": "py/openswarm/src/openswarm/worlds/echo.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/worlds/echo.py",
+      "blob": "2bb0272cbbbb490109182328c7176f25b006becb",
+      "mode": "100644",
+      "sha256": "bf6efdac3f868ed8a29968c415631dc1b0f28863076d87d8fd4f9767fcabf71d",
+      "size": 2085
+    },
+    {
+      "source": "py/openswarm/src/openswarm/worlds/market.py",
+      "destination": "src/rust/py/openswarm/src/openswarm/worlds/market.py",
+      "blob": "b1adb17928d2d209d0c7f6d657be6e3348657363",
+      "mode": "100644",
+      "sha256": "fca51432150ccef9e157fa1d6cf84b19a4f27b9c1cb369613c9273861633545e",
+      "size": 14902
+    },
+    {
+      "source": "py/openswarm/tests/conftest.py",
+      "destination": "src/rust/py/openswarm/tests/conftest.py",
+      "blob": "dba87b38bdc5ec8414c4ed4c29eb5e512d223739",
+      "mode": "100644",
+      "sha256": "2f021120fa47fc74fa097f40f7add14ef5b28d05d3767ceea102f865ea85f764",
+      "size": 655
+    },
+    {
+      "source": "py/openswarm/tests/test_det.py",
+      "destination": "src/rust/py/openswarm/tests/test_det.py",
+      "blob": "83db1bba217b41ff04ae9e86860a00ec2f164146",
+      "mode": "100644",
+      "sha256": "4119dd7c7d99fc7d4f993c23cde4081a028b4c4e516d4c55d05fd5e9e67d7041",
+      "size": 1105
+    },
+    {
+      "source": "py/openswarm/tests/test_host.py",
+      "destination": "src/rust/py/openswarm/tests/test_host.py",
+      "blob": "2978a22ad365feaec17de692358a20e4f58317ab",
+      "mode": "100644",
+      "sha256": "7f95a3b6a48b21742cf4ee0248f4958d7f265de1c5eea1a8af302e2482a6a76f",
+      "size": 5323
+    },
+    {
+      "source": "py/openswarm/tests/test_observer.py",
+      "destination": "src/rust/py/openswarm/tests/test_observer.py",
+      "blob": "29282d4ee388c0ad92833358c58323b7452a4411",
+      "mode": "100644",
+      "sha256": "3264d8272be2ecf5b4ab34e4452ba5812597012e2bfb4da91e61b79f007783a1",
+      "size": 2581
+    },
+    {
+      "source": "py/openswarm/tests/test_version.py",
+      "destination": "src/rust/py/openswarm/tests/test_version.py",
+      "blob": "bedead64cd5f98e4b58c75f2c4fae0c8e191117b",
+      "mode": "100644",
+      "sha256": "0c5e6fa1a6e47c3f91a15d5800ee4a29faaf7c26646994276ea4f16de1e30608",
+      "size": 90
+    },
+    {
+      "source": "py/openswarm/tests/test_worlds.py",
+      "destination": "src/rust/py/openswarm/tests/test_worlds.py",
+      "blob": "c8fe1729bdaa035c23ebfcc8d8224ae9b3f6b3ca",
+      "mode": "100644",
+      "sha256": "124b5e080a33c588b31fd10cea42a7a313873185363e1c2d288fe599c988cc84",
+      "size": 9676
+    },
+    {
+      "source": "pyproject.toml",
+      "destination": "src/rust/pyproject.toml",
+      "blob": "31daaf1eccfe74c1601b230027b8bad621bcecbb",
+      "mode": "100644",
+      "sha256": "2a55b258b95d74335c25760557098fb23d884e1d7f5a8435f3fc2029f7d761b0",
+      "size": 262
+    },
+    {
+      "source": "rust-toolchain.toml",
+      "destination": "src/rust/rust-toolchain.toml",
+      "blob": "caa46989b31bda864b2b5b5535e402dc1801f1b9",
+      "mode": "100644",
+      "sha256": "6137dd264d56fa74a1cd1a4d974879e62ef5ce655d1efc9acb5c00bdc219e4ff",
+      "size": 136
+    },
+    {
+      "source": "rustfmt.toml",
+      "destination": "src/rust/rustfmt.toml",
+      "blob": "c775577eef481cfd45e72979cc28b4b3b193dccf",
+      "mode": "100644",
+      "sha256": "93ed1668bb2ca659e88711456b72320bf2f53369ecf278c4a61af0cb63cc3a1e",
+      "size": 45
+    },
+    {
+      "source": "scripts/build-guest.sh",
+      "destination": "src/rust/scripts/build-guest.sh",
+      "blob": "1281cffef2ca6a07296b062b8d3df6f3277fe0de",
+      "mode": "100755",
+      "sha256": "95710e4cf7336a196ce30e00fbb88f080ca816f64e531cbd320737dbc7151845",
+      "size": 3858
+    },
+    {
+      "source": "scripts/build-rootfs.sh",
+      "destination": "src/rust/scripts/build-rootfs.sh",
+      "blob": "82f376b505ced59c1be7850f88f2d2a690914b2f",
+      "mode": "100755",
+      "sha256": "97a3dc344dbce0db4cc4bcd24b40bc1a08834f631109ef643798c2f101293aff",
+      "size": 3304
+    },
+    {
+      "source": "scripts/gen-py-printable.py",
+      "destination": "src/rust/scripts/gen-py-printable.py",
+      "blob": "e003d74381d3aaeffb83d916f5c2607115302c85",
+      "mode": "100755",
+      "sha256": "b38a68e7e5a1e1e6b2711ae1fed4dfbd8abd5668228e174371c422f8d19bdbae",
+      "size": 1821
+    },
+    {
+      "source": "tests/e2e/conftest.py",
+      "destination": "src/rust/tests/e2e/conftest.py",
+      "blob": "51aafe4c1640fffb611a6ee3d5176944ce938013",
+      "mode": "100644",
+      "sha256": "3331d835a7ddc54eea78a912885e90c6e3fec89cccb13a05194a617f12c8951b",
+      "size": 3126
+    },
+    {
+      "source": "tests/e2e/test_guest_container.py",
+      "destination": "src/rust/tests/e2e/test_guest_container.py",
+      "blob": "e11808f76e0d7b23b82d540b9ae2d40d29dc43a4",
+      "mode": "100644",
+      "sha256": "0454d53f291d2111418a675ddbfd03f004bee7e2d9979d81d67cc85d4dbca8b7",
+      "size": 12908
+    },
+    {
+      "source": "tests/e2e/test_orchestrator.py",
+      "destination": "src/rust/tests/e2e/test_orchestrator.py",
+      "blob": "8f2b79b20ccadacfa1fa729e636e8b243d257642",
+      "mode": "100644",
+      "sha256": "8b2c7f23c3db10bb04a5a42d9c780e10e12c8a3a37f28173cc284d01380d5e2e",
+      "size": 8883
+    },
+    {
+      "source": "tests/fixtures/lab-market-8/DIFFERENCES.md",
+      "destination": "src/rust/tests/fixtures/lab-market-8/DIFFERENCES.md",
+      "blob": "52f732d0322739fd7c4edc743686a6010a4837f5",
+      "mode": "100644",
+      "sha256": "6a12e716006e0cceb9c5b8eda6a18a06a48175894cb58b0a69dc0899d51ff5e3",
+      "size": 2202
+    },
+    {
+      "source": "tests/fixtures/lab-market-8/config.json",
+      "destination": "src/rust/tests/fixtures/lab-market-8/config.json",
+      "blob": "18b5cedb422d9231795794341c8a9d99a5e9f784",
+      "mode": "100644",
+      "sha256": "a6f47655b27308fa35858f60550df71316966a87121013bd3061d74af36ee7c9",
+      "size": 223
+    },
+    {
+      "source": "tests/fixtures/lab-market-8/events.jsonl",
+      "destination": "src/rust/tests/fixtures/lab-market-8/events.jsonl",
+      "blob": "7a65c2e127730b4a3d276e8bb4239a0a54be2ac9",
+      "mode": "100644",
+      "sha256": "30ef02fa24ce508614079c166390024de8ca618f9185cc3a259f8bf5c54a390d",
+      "size": 48564
+    },
+    {
+      "source": "tests/fixtures/lab-market-8/final.json",
+      "destination": "src/rust/tests/fixtures/lab-market-8/final.json",
+      "blob": "1dc807692e7b3807b92e43988ed1dfddf96e0d87",
+      "mode": "100644",
+      "sha256": "514ebe2b5817d2bc2ebff3e604b535399ca12fc4e265e82567a210f07180cdb3",
+      "size": 1651
+    },
+    {
+      "source": "tests/fixtures/lab-market-8/inputs.jsonl",
+      "destination": "src/rust/tests/fixtures/lab-market-8/inputs.jsonl",
+      "blob": "7acab5e4e80dc4d52c7cc45144ce98c8f20c0c21",
+      "mode": "100644",
+      "sha256": "22caeda3f1b616bf251d8af1902f97f09f6452a14fe265d2f5c9b0b53eb3a9aa",
+      "size": 10348
+    },
+    {
+      "source": "tests/parity/record_lab.py",
+      "destination": "src/rust/tests/parity/record_lab.py",
+      "blob": "438a52be3c38317cf410296c6ea1e8ad3f3baf3e",
+      "mode": "100644",
+      "sha256": "9fb81a70e6e0d4723b8766ed5d74acd8b8010bdd441babace0258d7a78b170bc",
+      "size": 12206
+    },
+    {
+      "source": "typos.toml",
+      "destination": "src/rust/typos.toml",
+      "blob": "bf9cc73330f080d2650527127d5880395fad75e1",
+      "mode": "100644",
+      "sha256": "e77fe2a6550a0d44b58af3811ea17f988a9f63ac5164ed5e1e742070cecbf2c0",
+      "size": 204
+    },
+    {
+      "source": "uv.lock",
+      "destination": "src/rust/uv.lock",
+      "blob": "1ef696e0844aaa167f0f5ac3be6c949047dd99cc",
+      "mode": "100644",
+      "sha256": "b595dfd762ec6d17912e2ec3643bb4aa477d39fb372cc80bcc511deaff8a0802",
+      "size": 4704
+    }
+  ]
+}

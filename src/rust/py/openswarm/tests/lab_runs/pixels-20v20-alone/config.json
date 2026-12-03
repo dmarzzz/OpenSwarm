@@ -1,0 +1,40 @@
+{
+ "agents": [
+  "agent-1",
+  "agent-2",
+  "agent-3",
+  "agent-4",
+  "agent-5",
+  "agent-6",
+  "agent-7",
+  "agent-8",
+  "agent-9",
+  "agent-10",
+  "agent-11",
+  "agent-12",
+  "agent-13",
+  "agent-14",
+  "agent-15",
+  "agent-16",
+  "agent-17",
+  "agent-18",
+  "agent-19",
+  "agent-20"
+ ],
+ "budget": {
+  "actions": 60,
+  "burst": 3,
+  "perSecond": 1
+ },
+ "channels": {
+  "topology": "none"
+ },
+ "durationS": 180,
+ "params": {
+  "shared": false,
+  "size": 32
+ },
+ "seed": "pixels-20v20-alone",
+ "standingsEveryS": 10,
+ "task": "pixels"
+}

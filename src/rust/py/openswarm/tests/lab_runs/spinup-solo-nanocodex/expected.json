@@ -1,0 +1,29 @@
+{
+ "scores": {
+  "agent-1": 2,
+  "agent-2": 2,
+  "agent-3": 2,
+  "agent-4": 2
+ },
+ "source": {
+  "attempt": "experiments/spinup-harness-solo/runs/nanocodex/r1/a1",
+  "dropped": "say actions (messages never reach the world)",
+  "inputsDropped": 0,
+  "inputsKept": 9,
+  "labBundle": "c58d3f758de48b253b50bed57f95ca795ce4445a14ac1845977e4e222d520124",
+  "sha256": {
+   "arena-config.json": "49a03d85e4e16cc71c1be73127dcf3aa8411361ca4893597eaf619d41e6d90a1",
+   "arena-final.json": "f38c55de8e4e9c22e89f5580a03c0876870b5278e82360e2832768e32c529bd3",
+   "arena-inputs.jsonl": "8d8767ee6e7e50577ef30dd85256b1732ebaad2308527c4bba95e1413ee8049b"
+  }
+ },
+ "taskFinal": {
+  "shaPct": 100.0,
+  "solveMaxS": 6.063,
+  "solveP50S": 6.025,
+  "solveP95S": 6.063,
+  "solvedPct": 100.0,
+  "tokenPct": 100.0
+ },
+ "world": "spinup"
+}

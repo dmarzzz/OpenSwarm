@@ -1,0 +1,18 @@
+{
+ "agents": 12,
+ "budget": {
+  "actions": 80,
+  "burst": 20,
+  "perSecond": 20
+ },
+ "durationS": 8,
+ "params": {
+  "conflict": 0.3,
+  "deadlineS": 60,
+  "fragments": 36,
+  "items": 4
+ },
+ "seed": "fixture-dossier-v1",
+ "task": "dossier",
+ "teams": "3x4"
+}

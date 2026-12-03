@@ -1,0 +1,26 @@
+# market (built in) / native smoke: three mock-gateway agents on the native firecracker path. A built-in
+# world takes no world drive; the same kit runs it (src/docs/WORLD_DRIVES.md). No provider calls.
+name = "market-native-smoke-3-mock"
+
+[world]
+name = "market"
+seed = "hello"
+duration_s = 120
+standings_every_s = 10
+
+[agents]
+count = 3
+client = "nanocodex"
+model = "gpt-6-luna"
+episodes = 2
+episode_timeout_s = 120
+
+[sandbox]
+kind = "firecracker"
+start_parallel = 8
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

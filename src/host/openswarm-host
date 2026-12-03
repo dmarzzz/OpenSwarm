@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Entry point for the OpenSwarm host workflow (src/docs/DEPLOY.md).
+
+Run with `python3 -I src/host/openswarm-host <verb> ...`. Isolated mode drops the script
+directory from sys.path, so this file adds its own source directory explicitly.
+"""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from oswhost.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    sys.exit(main())

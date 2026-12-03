@@ -1,0 +1,11 @@
+play: market (built-in world, typed, 10 knobs), 4 scripted agents (greedy), 30 s simulated
+dev: the world runs in a host subprocess (the SDK this openswarm carries, with this machine's python3), not in a world guest: built-in, catalog or your own code only
+rank  agent        score
+   1  agent-4      181.0
+   2  agent-2      168.0
+   2  agent-3      168.0
+   4  agent-1      109.0
+game: 36 actions accepted, 0 refused, 98 events, closed: time limit
+determinism: PASS (PYTHONHASHSEED=0 and =1 gave the same 98 events and final state)
+replay: PASS (37 inputs replayed through a fresh world give every event and the final state)
+time: games 0.21 s and 0.21 s (in parallel), replay 0.15 s, total 0.42 s

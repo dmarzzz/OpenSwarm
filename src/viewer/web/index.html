@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>try { if (localStorage.getItem('osviz.ui') === 'text' && !/[?&]ui=3d/.test(location.search)) location.replace('./text.html' + location.search); } catch (e) {}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>openswarm</title>
+<link rel="stylesheet" href="./style.css?v=ui1">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/three.module.js",
+  "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<div id="gl-lost" role="alert"><b>3D paused</b><span>the browser dropped the graphics context for this tab; the run is still followed.</span><span><a href="./text.html">open the text view</a> · <a href="javascript:location.reload()">try 3D again</a></span></div>
+<div id="stage"></div>
+<div id="labels"></div>
+<!-- UI-0001: four places. Header (what this is), controls, timeline (where the run is), stage panel (what is happening) -->
+<main id="hud">
+  <header id="status">
+    <div id="tally"><i></i><span></span></div>
+    <h1 id="word">&nbsp;</h1>
+    <div id="facts"></div>
+    <div id="err"></div>
+  </header>
+  <nav id="controls" aria-label="controls">
+    <span class="sw"><button id="mode-live" type="button" class="on">live</button><button id="mode-replay" type="button">replay</button></span>
+    <span class="sw src" title="where replays come from"><button id="src-local" type="button" class="on">local</button><button id="src-archive" type="button">archive</button></span>
+    <b></b>
+    <span class="sw"><a id="ui-3d" class="on" href="./index.html?ui=3d">3d</a><a id="ui-text" href="./text.html">text</a></span>
+    <b></b>
+    <button type="button" data-act="details" class="det">details<kbd>d</kbd></button>
+  </nav>
+  <footer id="tl"></footer>
+  <section id="panel"></section>
+</main>
+<section id="runs"><div class="k" id="runs-head"><span>past runs</span><span id="runs-count"></span><span class="hint" id="runs-hint"></span></div><div class="tw"><table id="run-table"><thead><tr><th data-key="run">run</th><th data-key="world">world</th><th class="r" data-key="agents">agents</th><th data-key="outcome">result</th><th class="r" data-key="acts">acts</th><th class="r" data-key="calls">calls</th><th class="r" data-key="spend">spend</th><th class="r" data-key="wall">wall</th><th class="r" data-key="when">when</th></tr></thead><tbody></tbody></table></div></section>
+<aside id="drawer" aria-label="details">
+  <header><span class="k">details</span><button type="button" data-act="details">close<kbd>d</kbd></button></header>
+  <section><h3>run</h3><div id="d-run"></div></section>
+  <section><h3>machine</h3><div id="d-machine"></div></section>
+  <section><h3>this moment</h3><div id="d-moment"></div></section>
+  <section><h3>log</h3><ol id="tick-list"></ol></section>
+  <section><h3>agents</h3><table id="agent-table"><tbody></tbody></table></section>
+</aside>
+<aside id="card" class="hidden"><button id="card-close" type="button">← back</button><div class="k" id="card-kind"></div><h2 id="card-name"></h2><dl id="card-rows"></dl><div id="card-viz"></div><div id="card-body"></div><div id="card-links"></div></aside>
+<div hidden><button id="replay-go" type="button"></button><button id="speed-btn" type="button"></button><select id="replay-speed"><option value="1">1x</option><option value="2">2x</option><option value="4" selected>4x</option><option value="8">8x</option><option value="16">16x</option></select></div>
+<script>
+  // the page says why it failed instead of going blank
+  window.__fail = (m) => { const el = document.getElementById('err'); if (el) el.textContent = 'page error: ' + m; };
+  window.__bootWarning = 'the viewer is still loading';
+  window.__ready = () => { window.__booted = true; const el = document.getElementById('err'); if (el && el.textContent === window.__bootWarning) el.textContent = ''; };
+  addEventListener('error', (e) => { if (!/Receiving end does not exist|extension/i.test(String(e.message))) window.__fail(e.message + (e.filename ? ' @ ' + e.filename.replace(location.origin, '') + ':' + e.lineno : '')); });
+  addEventListener('unhandledrejection', (e) => { const m = e.reason && e.reason.message || e.reason; if (!/Receiving end does not exist|extension/i.test(String(m))) window.__fail(m); });
+  { const q = location.search.replace(/[?&]ui=3d/, '').replace(/^&/, '?'); const t = document.getElementById('ui-text'); t.href = './text.html' + q; t.addEventListener('click', () => { try { localStorage.setItem('osviz.ui', 'text'); } catch (e) {} }); document.getElementById('ui-3d').href = './index.html' + q; }
+</script>
+<script type="module">document.fonts.load('500 16px "IBM Plex Mono"').catch(() => null).then(() => import('./app.js?v=ui1')).catch((e) => window.__fail((e && e.message) || String(e)));</script>
+<script>setTimeout(() => { const el = document.getElementById('err'); if (!window.__booted && el && !el.textContent) el.textContent = window.__bootWarning; }, 5000);</script>
+</body>
+</html>

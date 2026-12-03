@@ -1,0 +1,17 @@
+# The same swarm on Linux with Firecracker (jailer, vsock only, no NIC).
+name = "market-8-linux"
+
+[world]
+name = "market"
+seed = 7
+duration_s = 120
+
+[agents]
+count = 8
+client = "scripted"
+policy = "greedy"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 512

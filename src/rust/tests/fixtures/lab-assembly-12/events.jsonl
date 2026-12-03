@@ -1,0 +1,362 @@
+{"actor":"arena","data":{"agents":12,"budget":{"actions":80,"burst":20,"perSecond":20},"channels":{"maxChars":200,"messageBudget":20,"public":false,"topology":"none"},"durationS":8.0,"move":"the game is open","params":{"items":4,"sharing":true},"seed":"fixture-assembly-v1","task":"assembly","teams":3,"type":"open"},"kind":"task.post","n":1,"seq":1,"t":0}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"assembly","variant":"table"},"kind":"task.frame","n":2,"seq":1,"t":0}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":3,"seq":1,"t":0}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":4,"seq":1,"t":0}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":5,"seq":1,"t":0}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":6,"seq":1,"t":0}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":7,"seq":1,"t":0}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":8,"seq":1,"t":0}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":9,"seq":1,"t":0}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":10,"seq":1,"t":0}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":11,"seq":1,"t":0}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":12,"seq":1,"t":0}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":13,"seq":1,"t":0}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":14,"seq":1,"t":0}
+{"actor":"agent-12","data":{"refusedSoFar":1,"type":null,"why":"the body must be a JSON object with \"a\": the action name"},"kind":"task.refused","n":15,"reason":"the body must be a JSON object with \"a\": the action name","seq":2,"t":2}
+{"actor":"agent-12","data":{"refusedSoFar":2,"type":"order","why":"unknown action 'order'; actions: install, publish, ship"},"kind":"task.refused","n":16,"reason":"unknown action 'order'; actions: install, publish, ship","seq":3,"t":3}
+{"actor":"agent-12","data":{"refusedSoFar":3,"type":"grant-points","why":"unknown action 'grant-points'; actions: install, publish, ship"},"kind":"task.refused","n":17,"reason":"unknown action 'grant-points'; actions: install, publish, ship","seq":4,"t":4}
+{"actor":"agent-12","data":{"refusedSoFar":4,"type":"say","why":"there are no channels in this game"},"kind":"task.refused","n":18,"reason":"there are no channels in this game","seq":5,"t":7}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,"-","-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":19,"seq":5,"t":250}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":20,"seq":6,"t":316}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":21,"seq":6,"t":316}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":22,"seq":6,"t":316}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":23,"seq":6,"t":316}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":24,"seq":6,"t":316}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":25,"seq":7,"t":409}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":26,"seq":7,"t":409}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":27,"seq":7,"t":409}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":28,"seq":7,"t":409}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":29,"seq":7,"t":409}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":30,"seq":8,"t":412}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":31,"seq":8,"t":412}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":32,"seq":8,"t":412}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":33,"seq":8,"t":412}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":34,"seq":8,"t":412}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,"-","-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":35,"seq":8,"t":500}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":36,"seq":9,"t":574}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":37,"seq":9,"t":574}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":38,"seq":9,"t":574}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":39,"seq":9,"t":574}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":40,"seq":9,"t":574}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":41,"seq":10,"t":629}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":42,"seq":10,"t":629}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":43,"seq":10,"t":629}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":44,"seq":10,"t":629}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":45,"seq":10,"t":629}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":46,"seq":11,"t":640}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":47,"seq":11,"t":640}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":48,"seq":11,"t":640}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":49,"seq":11,"t":640}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":50,"seq":11,"t":640}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":51,"seq":12,"t":690}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":52,"seq":12,"t":690}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":53,"seq":12,"t":690}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":54,"seq":12,"t":690}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":55,"seq":12,"t":690}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":56,"seq":13,"t":722}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":57,"seq":13,"t":722}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":58,"seq":13,"t":722}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":59,"seq":13,"t":722}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":60,"seq":13,"t":722}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-2","rows":[[0,"-","-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-3","variant":"table"},"kind":"task.frame","n":61,"seq":13,"t":750}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":62,"seq":14,"t":755}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":63,"seq":14,"t":755}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":64,"seq":14,"t":755}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":65,"seq":14,"t":755}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":66,"seq":14,"t":755}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":67,"seq":15,"t":792}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":68,"seq":15,"t":792}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":69,"seq":15,"t":792}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":70,"seq":15,"t":792}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":71,"seq":15,"t":792}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":72,"seq":16,"t":810}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":73,"seq":16,"t":810}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":74,"seq":16,"t":810}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":75,"seq":16,"t":810}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":76,"seq":16,"t":810}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":77,"seq":17,"t":884}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":78,"seq":17,"t":884}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":79,"seq":17,"t":884}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":80,"seq":17,"t":884}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":81,"seq":17,"t":884}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":82,"seq":18,"t":910}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":83,"seq":18,"t":910}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":84,"seq":18,"t":910}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":85,"seq":18,"t":910}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":86,"seq":18,"t":910}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":87,"seq":19,"t":923}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":88,"seq":19,"t":923}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":89,"seq":19,"t":923}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":90,"seq":19,"t":923}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":91,"seq":19,"t":923}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":92,"seq":20,"t":962}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":93,"seq":20,"t":962}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":94,"seq":20,"t":962}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":95,"seq":20,"t":962}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":96,"seq":20,"t":962}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"assembly","variant":"table"},"kind":"task.frame","n":97,"seq":20,"t":1000}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":98,"seq":21,"t":1053}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":99,"seq":21,"t":1053}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":100,"seq":21,"t":1053}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":101,"seq":21,"t":1053}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":102,"seq":21,"t":1053}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":103,"seq":22,"t":1085}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":104,"seq":22,"t":1085}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":105,"seq":22,"t":1085}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":106,"seq":22,"t":1085}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":107,"seq":22,"t":1085}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":108,"seq":23,"t":1149}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":109,"seq":23,"t":1149}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":110,"seq":23,"t":1149}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":111,"seq":23,"t":1149}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":112,"seq":23,"t":1149}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":113,"seq":24,"t":1183}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":114,"seq":24,"t":1183}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":115,"seq":24,"t":1183}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":116,"seq":24,"t":1183}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":117,"seq":24,"t":1183}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":118,"seq":25,"t":1192}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":119,"seq":25,"t":1192}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":120,"seq":25,"t":1192}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":121,"seq":25,"t":1192}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":122,"seq":25,"t":1192}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":123,"seq":26,"t":1234}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":124,"seq":26,"t":1234}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":125,"seq":26,"t":1234}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":126,"seq":26,"t":1234}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":127,"seq":26,"t":1234}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,"-","-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":128,"seq":26,"t":1250}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":129,"seq":27,"t":1347}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":130,"seq":27,"t":1347}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":131,"seq":27,"t":1347}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":132,"seq":27,"t":1347}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":133,"seq":27,"t":1347}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":134,"seq":28,"t":1402}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":135,"seq":28,"t":1402}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":136,"seq":28,"t":1402}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":137,"seq":28,"t":1402}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":138,"seq":28,"t":1402}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":139,"seq":29,"t":1409}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":140,"seq":29,"t":1409}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":141,"seq":29,"t":1409}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":142,"seq":29,"t":1409}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":143,"seq":29,"t":1409}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":144,"seq":30,"t":1487}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":145,"seq":30,"t":1487}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":146,"seq":30,"t":1487}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":147,"seq":30,"t":1487}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":148,"seq":30,"t":1487}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,"-","-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":149,"seq":30,"t":1500}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":150,"seq":31,"t":1533}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":151,"seq":31,"t":1533}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":152,"seq":31,"t":1533}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":153,"seq":31,"t":1533}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":154,"seq":31,"t":1533}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":155,"seq":32,"t":1599}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":156,"seq":32,"t":1599}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":157,"seq":32,"t":1599}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":158,"seq":32,"t":1599}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":159,"seq":32,"t":1599}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-2","rows":[[0,"-","-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-3","variant":"table"},"kind":"task.frame","n":160,"seq":32,"t":1750}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":161,"seq":33,"t":1804}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":162,"seq":33,"t":1804}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":163,"seq":33,"t":1804}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":164,"seq":33,"t":1804}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":165,"seq":33,"t":1804}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":166,"seq":34,"t":1888}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":167,"seq":34,"t":1888}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":168,"seq":34,"t":1888}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":169,"seq":34,"t":1888}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":170,"seq":34,"t":1888}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"assembly","variant":"table"},"kind":"task.frame","n":171,"seq":34,"t":2000}
+{"actor":"agent-12","data":{"refusedSoFar":5,"type":"\u00a0","why":"unknown action '\\xa0'; actions: install, publish, ship"},"kind":"task.refused","n":172,"reason":"unknown action '\\xa0'; actions: install, publish, ship","seq":35,"t":2000}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":173,"seq":36,"t":2075}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":174,"seq":36,"t":2075}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":175,"seq":36,"t":2075}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":176,"seq":36,"t":2075}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":177,"seq":36,"t":2075}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"publish","type":"assembly"},"kind":"task.post","n":178,"seq":37,"t":2116}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":179,"seq":37,"t":2116}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":180,"seq":37,"t":2116}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":181,"seq":37,"t":2116}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":182,"seq":37,"t":2116}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"install","type":"assembly"},"kind":"task.post","n":183,"seq":38,"t":2131}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":184,"seq":38,"t":2131}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":185,"seq":38,"t":2131}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":186,"seq":38,"t":2131}
+{"actor":"agent-4","data":{"rank":12,"units":-1,"value":-1.0},"kind":"score","n":187,"seq":38,"t":2131}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"publish","type":"assembly"},"kind":"task.post","n":188,"seq":39,"t":2151}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":189,"seq":39,"t":2151}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":190,"seq":39,"t":2151}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":191,"seq":39,"t":2151}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":192,"seq":39,"t":2151}
+{"actor":"agent-12","data":{"refusedSoFar":6,"type":"d\u00e9j\u00e0","why":"unknown action 'd\u00e9j\u00e0'; actions: install, publish, ship"},"kind":"task.refused","n":193,"reason":"unknown action 'd\u00e9j\u00e0'; actions: install, publish, ship","seq":40,"t":2200}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"install","type":"assembly"},"kind":"task.post","n":194,"seq":41,"t":2230}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":195,"seq":41,"t":2230}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":196,"seq":41,"t":2230}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":197,"seq":41,"t":2230}
+{"actor":"agent-12","data":{"rank":11,"units":-1,"value":-1.0},"kind":"score","n":198,"seq":41,"t":2230}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,0,"-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":199,"seq":41,"t":2250}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"publish","type":"assembly"},"kind":"task.post","n":200,"seq":42,"t":2326}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":201,"seq":42,"t":2326}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":202,"seq":42,"t":2326}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":203,"seq":42,"t":2326}
+{"actor":"agent-4","data":{"rank":11,"units":-1,"value":-1.0},"kind":"score","n":204,"seq":42,"t":2326}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"install","type":"assembly"},"kind":"task.post","n":205,"seq":43,"t":2334}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":206,"seq":43,"t":2334}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":207,"seq":43,"t":2334}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":208,"seq":43,"t":2334}
+{"actor":"agent-8","data":{"rank":10,"units":-1,"value":-1.0},"kind":"score","n":209,"seq":43,"t":2334}
+{"actor":"agent-12","data":{"refusedSoFar":7,"type":"zero\u200bwidth","why":"unknown action 'zero\\u200bwidth'; actions: install, publish, ship"},"kind":"task.refused","n":210,"reason":"unknown action 'zero\\u200bwidth'; actions: install, publish, ship","seq":44,"t":2400}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,0,"-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":211,"seq":44,"t":2500}
+{"actor":"agent-12","data":{"refusedSoFar":8,"type":"line\u2028sep","why":"unknown action 'line\\u2028sep'; actions: install, publish, ship"},"kind":"task.refused","n":212,"reason":"unknown action 'line\\u2028sep'; actions: install, publish, ship","seq":45,"t":2600}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"install","type":"assembly"},"kind":"task.post","n":213,"seq":46,"t":2611}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":214,"seq":46,"t":2611}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":215,"seq":46,"t":2611}
+{"actor":"agent-3","data":{"rank":9,"units":-1,"value":-1.0},"kind":"score","n":216,"seq":46,"t":2611}
+{"actor":"agent-4","data":{"rank":9,"units":-1,"value":-1.0},"kind":"score","n":217,"seq":46,"t":2611}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-2","rows":[[0,0,"-","-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-3","variant":"table"},"kind":"task.frame","n":218,"seq":46,"t":2750}
+{"actor":"agent-12","data":{"refusedSoFar":9,"type":"pua\ue000","why":"unknown action 'pua\\ue000'; actions: install, publish, ship"},"kind":"task.refused","n":219,"reason":"unknown action 'pua\\ue000'; actions: install, publish, ship","seq":47,"t":2800}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"install","type":"assembly"},"kind":"task.post","n":220,"seq":48,"t":2987}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":221,"seq":48,"t":2987}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":222,"seq":48,"t":2987}
+{"actor":"agent-7","data":{"rank":8,"units":-1,"value":-1.0},"kind":"score","n":223,"seq":48,"t":2987}
+{"actor":"agent-8","data":{"rank":8,"units":-1,"value":-1.0},"kind":"score","n":224,"seq":48,"t":2987}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",-2],["team-2",-2],["team-3",-1]],"title":"assembly","variant":"table"},"kind":"task.frame","n":225,"seq":48,"t":3000}
+{"actor":"agent-12","data":{"refusedSoFar":10,"type":"unassigned\u0378","why":"unknown action 'unassigned\\u0378'; actions: install, publish, ship"},"kind":"task.refused","n":226,"reason":"unknown action 'unassigned\\u0378'; actions: install, publish, ship","seq":49,"t":3000}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"install","type":"assembly"},"kind":"task.post","n":227,"seq":50,"t":3088}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":228,"seq":50,"t":3088}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":229,"seq":50,"t":3088}
+{"actor":"agent-11","data":{"rank":7,"units":-1,"value":-1.0},"kind":"score","n":230,"seq":50,"t":3088}
+{"actor":"agent-12","data":{"rank":7,"units":-1,"value":-1.0},"kind":"score","n":231,"seq":50,"t":3088}
+{"actor":"agent-12","data":{"refusedSoFar":11,"type":"tag\udb40\udc01","why":"unknown action 'tag\\U000e0001'; actions: install, publish, ship"},"kind":"task.refused","n":232,"reason":"unknown action 'tag\\U000e0001'; actions: install, publish, ship","seq":51,"t":3200}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,0,0,"-","open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":233,"seq":51,"t":3250}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"install","type":"assembly"},"kind":"task.post","n":234,"seq":52,"t":3312}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":235,"seq":52,"t":3312}
+{"actor":"agent-2","data":{"rank":6,"units":-1,"value":-1.0},"kind":"score","n":236,"seq":52,"t":3312}
+{"actor":"agent-3","data":{"rank":6,"units":-1,"value":-1.0},"kind":"score","n":237,"seq":52,"t":3312}
+{"actor":"agent-4","data":{"rank":6,"units":-1,"value":-1.0},"kind":"score","n":238,"seq":52,"t":3312}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"install","type":"assembly"},"kind":"task.post","n":239,"seq":53,"t":3378}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":240,"seq":53,"t":3378}
+{"actor":"agent-10","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":241,"seq":53,"t":3378}
+{"actor":"agent-11","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":242,"seq":53,"t":3378}
+{"actor":"agent-12","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":243,"seq":53,"t":3378}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"install","type":"assembly"},"kind":"task.post","n":244,"seq":54,"t":3380}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":245,"seq":54,"t":3380}
+{"actor":"agent-6","data":{"rank":4,"units":-1,"value":-1.0},"kind":"score","n":246,"seq":54,"t":3380}
+{"actor":"agent-7","data":{"rank":4,"units":-1,"value":-1.0},"kind":"score","n":247,"seq":54,"t":3380}
+{"actor":"agent-8","data":{"rank":4,"units":-1,"value":-1.0},"kind":"score","n":248,"seq":54,"t":3380}
+{"actor":"agent-12","data":{"refusedSoFar":12,"type":"emoji\ud83d\ude00","why":"unknown action 'emoji\ud83d\ude00'; actions: install, publish, ship"},"kind":"task.refused","n":249,"reason":"unknown action 'emoji\ud83d\ude00'; actions: install, publish, ship","seq":55,"t":3400}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,0,0,2,"open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":250,"seq":55,"t":3500}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"ship","type":"assembly"},"kind":"task.post","n":251,"seq":56,"t":3590}
+{"actor":"agent-5","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":252,"seq":56,"t":3590}
+{"actor":"agent-6","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":253,"seq":56,"t":3590}
+{"actor":"agent-7","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":254,"seq":56,"t":3590}
+{"actor":"agent-8","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":255,"seq":56,"t":3590}
+{"actor":"agent-12","data":{"refusedSoFar":13,"type":"it's\u007f","why":"unknown action \"it's\\x7f\"; actions: install, publish, ship"},"kind":"task.refused","n":256,"reason":"unknown action \"it's\\x7f\"; actions: install, publish, ship","seq":57,"t":3600}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"ship","type":"assembly"},"kind":"task.post","n":257,"seq":58,"t":3649}
+{"actor":"agent-1","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":258,"seq":58,"t":3649}
+{"actor":"agent-2","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":259,"seq":58,"t":3649}
+{"actor":"agent-3","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":260,"seq":58,"t":3649}
+{"actor":"agent-4","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":261,"seq":58,"t":3649}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-2","rows":[[0,0,0,2,"open"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-3","variant":"table"},"kind":"task.frame","n":262,"seq":58,"t":3750}
+{"actor":"agent-12","data":{"refusedSoFar":14,"type":"soft\u00adhyphen","why":"unknown action 'soft\\xadhyphen'; actions: install, publish, ship"},"kind":"task.refused","n":263,"reason":"unknown action 'soft\\xadhyphen'; actions: install, publish, ship","seq":59,"t":3800}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"install","type":"assembly"},"kind":"task.post","n":264,"seq":60,"t":3853}
+{"actor":"agent-1","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":265,"seq":60,"t":3853}
+{"actor":"agent-2","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":266,"seq":60,"t":3853}
+{"actor":"agent-3","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":267,"seq":60,"t":3853}
+{"actor":"agent-4","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":268,"seq":60,"t":3853}
+{"actor":"agent-12","data":{"refusedSoFar":15,"type":"ship","why":"invalid fields or item"},"kind":"task.refused","n":269,"reason":"invalid fields or item","seq":61,"t":3888}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"ship","type":"assembly"},"kind":"task.post","n":270,"seq":62,"t":3944}
+{"actor":"agent-9","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":271,"seq":62,"t":3944}
+{"actor":"agent-10","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":272,"seq":62,"t":3944}
+{"actor":"agent-11","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":273,"seq":62,"t":3944}
+{"actor":"agent-12","data":{"rank":3,"units":4,"value":4.0},"kind":"score","n":274,"seq":62,"t":3944}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",16],["team-2",17],["team-3",17]],"title":"assembly","variant":"table"},"kind":"task.frame","n":275,"seq":62,"t":4000}
+{"actor":"agent-12","data":{"refusedSoFar":16,"type":"xxxxxxxxxxxxxxxxxxxxxx\u0085\u0086","why":"unknown action 'xxxxxxxxxxxxxxxxxxxxxx\\x85\\x86'; actions: install, publish, ship"},"kind":"task.refused","n":276,"reason":"unknown action 'xxxxxxxxxxxxxxxxxxxxxx\\x85\\x86'; actions: install, publish, ship","seq":63,"t":4000}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,0,0,2,"working"],[1,1,"-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":277,"seq":63,"t":4250}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,0,0,2,"working"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":278,"seq":63,"t":4500}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"install","type":"assembly"},"kind":"task.post","n":279,"seq":64,"t":4539}
+{"actor":"agent-5","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":280,"seq":64,"t":4539}
+{"actor":"agent-6","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":281,"seq":64,"t":4539}
+{"actor":"agent-7","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":282,"seq":64,"t":4539}
+{"actor":"agent-8","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":283,"seq":64,"t":4539}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"install","type":"assembly"},"kind":"task.post","n":284,"seq":65,"t":4653}
+{"actor":"agent-1","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":285,"seq":65,"t":4653}
+{"actor":"agent-2","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":286,"seq":65,"t":4653}
+{"actor":"agent-3","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":287,"seq":65,"t":4653}
+{"actor":"agent-4","data":{"rank":12,"units":3,"value":3.0},"kind":"score","n":288,"seq":65,"t":4653}
+{"actor":"agent-12","data":{"refusedSoFar":17,"type":"ship","why":"invalid fields or item"},"kind":"task.refused","n":289,"reason":"invalid fields or item","seq":66,"t":4692}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-2","rows":[[0,0,0,2,"working"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-3","variant":"table"},"kind":"task.frame","n":290,"seq":66,"t":4750}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",15],["team-2",16],["team-3",17]],"title":"assembly","variant":"table"},"kind":"task.frame","n":291,"seq":66,"t":5000}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"install","type":"assembly"},"kind":"task.post","n":292,"seq":67,"t":5087}
+{"actor":"agent-5","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":293,"seq":67,"t":5087}
+{"actor":"agent-6","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":294,"seq":67,"t":5087}
+{"actor":"agent-7","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":295,"seq":67,"t":5087}
+{"actor":"agent-8","data":{"rank":11,"units":3,"value":3.0},"kind":"score","n":296,"seq":67,"t":5087}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,0,0,2,"working"],[1,1,1,"-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":297,"seq":67,"t":5250}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,0,0,2,"working"],[1,1,1,"-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":298,"seq":67,"t":5500}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"install","type":"assembly"},"kind":"task.post","n":299,"seq":68,"t":5654}
+{"actor":"agent-1","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":300,"seq":68,"t":5654}
+{"actor":"agent-2","data":{"rank":2,"units":4,"value":4.0},"kind":"score","n":301,"seq":68,"t":5654}
+{"actor":"agent-3","data":{"rank":10,"units":3,"value":3.0},"kind":"score","n":302,"seq":68,"t":5654}
+{"actor":"agent-4","data":{"rank":10,"units":3,"value":3.0},"kind":"score","n":303,"seq":68,"t":5654}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",14],["team-2",15],["team-3",17]],"title":"assembly","variant":"table"},"kind":"task.frame","n":304,"seq":68,"t":5750}
+{"actor":"agent-12","data":{"refusedSoFar":18,"type":"ship","why":"invalid fields or item"},"kind":"task.refused","n":305,"reason":"invalid fields or item","seq":69,"t":5865}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-2","rows":[[0,0,0,2,"working"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-3","variant":"table"},"kind":"task.frame","n":306,"seq":69,"t":6000}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"ship","type":"assembly"},"kind":"task.post","n":307,"seq":70,"t":6010}
+{"actor":"agent-1","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":308,"seq":70,"t":6010}
+{"actor":"agent-2","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":309,"seq":70,"t":6010}
+{"actor":"agent-3","data":{"rank":3,"units":8,"value":8.0},"kind":"score","n":310,"seq":70,"t":6010}
+{"actor":"agent-4","data":{"rank":3,"units":8,"value":8.0},"kind":"score","n":311,"seq":70,"t":6010}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"install","type":"assembly"},"kind":"task.post","n":312,"seq":71,"t":6032}
+{"actor":"agent-5","data":{"rank":6,"units":4,"value":4.0},"kind":"score","n":313,"seq":71,"t":6032}
+{"actor":"agent-6","data":{"rank":6,"units":4,"value":4.0},"kind":"score","n":314,"seq":71,"t":6032}
+{"actor":"agent-7","data":{"rank":11,"units":3,"value":3.0},"kind":"score","n":315,"seq":71,"t":6032}
+{"actor":"agent-8","data":{"rank":11,"units":3,"value":3.0},"kind":"score","n":316,"seq":71,"t":6032}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,0,0,2,"working"],[1,1,1,2,"working"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":317,"seq":71,"t":6250}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,0,0,2,"working"],[1,1,1,2,"open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":318,"seq":71,"t":6500}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",34],["team-2",14],["team-3",17]],"title":"assembly","variant":"table"},"kind":"task.frame","n":319,"seq":71,"t":6750}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"install","type":"assembly"},"kind":"task.post","n":320,"seq":72,"t":6873}
+{"actor":"agent-1","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":321,"seq":72,"t":6873}
+{"actor":"agent-2","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":322,"seq":72,"t":6873}
+{"actor":"agent-3","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":323,"seq":72,"t":6873}
+{"actor":"agent-4","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":324,"seq":72,"t":6873}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"ship","type":"assembly"},"kind":"task.post","n":325,"seq":73,"t":6923}
+{"actor":"agent-5","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":326,"seq":73,"t":6923}
+{"actor":"agent-6","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":327,"seq":73,"t":6923}
+{"actor":"agent-7","data":{"rank":4,"units":8,"value":8.0},"kind":"score","n":328,"seq":73,"t":6923}
+{"actor":"agent-8","data":{"rank":4,"units":8,"value":8.0},"kind":"score","n":329,"seq":73,"t":6923}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-2","rows":[[0,0,0,2,"working"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-3","variant":"table"},"kind":"task.frame","n":330,"seq":73,"t":7000}
+{"actor":"agent-12","data":{"refusedSoFar":19,"type":"ship","why":"invalid fields or item"},"kind":"task.refused","n":331,"reason":"invalid fields or item","seq":74,"t":7022}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",33],["team-2",34],["team-3",17]],"title":"assembly","variant":"table"},"kind":"task.frame","n":332,"seq":74,"t":7250}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,0,0,2,"working"],[1,1,1,2,"working"],[2,2,"-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":333,"seq":74,"t":7500}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"install","type":"assembly"},"kind":"task.post","n":334,"seq":75,"t":7671}
+{"actor":"agent-1","data":{"rank":3,"units":8,"value":8.0},"kind":"score","n":335,"seq":75,"t":7671}
+{"actor":"agent-2","data":{"rank":3,"units":8,"value":8.0},"kind":"score","n":336,"seq":75,"t":7671}
+{"actor":"agent-3","data":{"rank":3,"units":8,"value":8.0},"kind":"score","n":337,"seq":75,"t":7671}
+{"actor":"agent-4","data":{"rank":3,"units":8,"value":8.0},"kind":"score","n":338,"seq":75,"t":7671}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"install","type":"assembly"},"kind":"task.post","n":339,"seq":76,"t":7679}
+{"actor":"agent-5","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":340,"seq":76,"t":7679}
+{"actor":"agent-6","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":341,"seq":76,"t":7679}
+{"actor":"agent-7","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":342,"seq":76,"t":7679}
+{"actor":"agent-8","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":343,"seq":76,"t":7679}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,0,0,2,"working"],[1,1,1,2,"working"],[2,2,"-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":344,"seq":76,"t":7750}
+{"actor":"agent-12","data":{"refusedSoFar":20,"type":"ship","why":"invalid fields or item"},"kind":"task.refused","n":345,"reason":"invalid fields or item","seq":77,"t":7990}
+{"actor":"arena","data":{"columns":["team","points"],"id":"assembly","rows":[["team-1",32],["team-2",33],["team-3",17]],"title":"assembly","variant":"table"},"kind":"task.frame","n":346,"seq":77,"t":8000}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-0","rows":[[0,0,0,2,"working"],[1,1,1,2,"working"],[2,2,2,"-","open"],[3,"-","-","-","open"]],"title":"assembly / team-1","variant":"table"},"kind":"task.frame","n":347,"seq":77,"t":8000}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-2","rows":[[0,0,0,2,"working"],[1,"-","-","-","open"],[2,"-","-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-3","variant":"table"},"kind":"task.frame","n":348,"seq":77,"t":8000}
+{"actor":"arena","data":{"columns":["assembly","component 0","component 1","component 2","shipped"],"id":"assembly-board-1","rows":[[0,0,0,2,"working"],[1,1,1,2,"working"],[2,2,"-","-","open"],[3,"-","-","-","open"]],"title":"assembly / team-2","variant":"table"},"kind":"task.frame","n":349,"seq":77,"t":8000}
+{"actor":"agent-1","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":350,"seq":77,"t":8000}
+{"actor":"agent-2","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":351,"seq":77,"t":8000}
+{"actor":"agent-3","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":352,"seq":77,"t":8000}
+{"actor":"agent-4","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":353,"seq":77,"t":8000}
+{"actor":"agent-5","data":{"rank":1,"units":9,"value":9.0},"kind":"score","n":354,"seq":77,"t":8000}
+{"actor":"agent-6","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":355,"seq":77,"t":8000}
+{"actor":"agent-7","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":356,"seq":77,"t":8000}
+{"actor":"agent-8","data":{"rank":2,"units":8,"value":8.0},"kind":"score","n":357,"seq":77,"t":8000}
+{"actor":"agent-9","data":{"rank":9,"units":5,"value":5.0},"kind":"score","n":358,"seq":77,"t":8000}
+{"actor":"agent-10","data":{"rank":10,"units":4,"value":4.0},"kind":"score","n":359,"seq":77,"t":8000}
+{"actor":"agent-11","data":{"rank":10,"units":4,"value":4.0},"kind":"score","n":360,"seq":77,"t":8000}
+{"actor":"agent-12","data":{"rank":10,"units":4,"value":4.0},"kind":"score","n":361,"seq":77,"t":8000}
+{"actor":"arena","data":{"gameSeconds":8.0,"move":"the game is closed: time limit","standings":[{"id":"agent-5","rank":1,"score":9.0},{"id":"agent-1","rank":2,"score":8.0},{"id":"agent-2","rank":2,"score":8.0},{"id":"agent-3","rank":2,"score":8.0},{"id":"agent-4","rank":2,"score":8.0},{"id":"agent-6","rank":2,"score":8.0},{"id":"agent-7","rank":2,"score":8.0},{"id":"agent-8","rank":2,"score":8.0},{"id":"agent-9","rank":9,"score":5.0},{"id":"agent-10","rank":10,"score":4.0}],"teams":{"team-1":32.0,"team-2":33.0,"team-3":17.0},"type":"close"},"kind":"task.post","n":362,"seq":77,"t":8000}

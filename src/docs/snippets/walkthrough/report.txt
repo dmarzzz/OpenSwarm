@@ -1,0 +1,28 @@
+# Run walkthrough-20261021t060237z
+
+**Outcome:** ok  
+**Closed:** time limit  
+**Replay:** match (100 events)
+
+## What ran
+
+- world: `market` seed 7 for 30.0 s (carried, source sha256:e8c7207991df5271f90f4cbff0fee72283a6809cd5d388b2a8a62a5761c72dec)
+- agents: 4 × `scripted`, policy `greedy`
+- sandbox: `process` (reason: the walkthrough: four trusted scripted agents, no isolation needed); image `<checkout>/.build/target/release/swarm` (binary sha256:7de83a057f1614058321a83eeb741c0200a604dd7b634ba48d230953eb7087a4); process (no isolation: the walkthrough: four trusted scripted agents, no isolation needed)
+- versions: openswarm 0.1.0-dev.0, git f18337422f8e5d9ba496eb5e854750a119a8443e; host processes: same user (uid 501): gateway, world and edge are separate processes of one user
+
+## Timings
+
+- start → ready: p50 1 ms, max 2 ms (4 agents)
+- game length: 30 s
+- wall clock, spec to record: 31.3 s
+
+## Standings
+
+4 of 4 agents acted. Unit: cents.
+
+| rank | agent | score | actions | refused |
+|---:|---|---:|---:|---:|
+| 1 | agent-2 | 168 | 10 | 0 |
+| 2 | agent-3 | 151 | 11 | 0 |
+| 3 | agent-4 | 148 | 9 | 1 |

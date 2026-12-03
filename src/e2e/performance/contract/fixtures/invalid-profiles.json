@@ -1,0 +1,12 @@
+[
+  {"name": "insufficient-inbox", "changes": {"inbox_capacity": 599}, "error": "inbox capacity cannot retain every intended delivery"},
+  {"name": "insufficient-agent-attempts", "changes": {"max_attempts_per_agent": 29}, "error": "per-agent attempt cap cannot complete the required decisions"},
+  {"name": "insufficient-total-attempts", "changes": {"max_attempts_total": 2999}, "error": "total attempt cap cannot complete the required decisions"},
+  {"name": "global-budget-exceeds-local", "changes": {"max_attempts_per_agent": 30}, "error": "total attempt cap exceeds the sum of per-agent caps"},
+  {"name": "no-deadline", "changes": {"active_work_deadline_s": 0}, "error": "active_work_deadline_s must be an integer in [1, 600]"},
+  {"name": "boolean-is-not-a-count", "changes": {"max_inflight_per_agent": true}, "error": "max_inflight_per_agent must be an integer in [1, 1]"},
+  {"name": "no-wait-per-decision", "changes": {"waits_per_episode": 9}, "error": "each decision requires one parked wait"},
+  {"name": "unsupported-large-profile", "changes": {"agents": 200}, "error": "agents must be an integer in [2, 100]"},
+  {"name": "changed-response-shape", "changes": {"actions_per_decision": 9}, "error": "actions_per_decision must be an integer in [10, 10]"},
+  {"name": "unknown-field", "changes": {"max_attempt": 3600}, "error": "workload profile fields must match schema exactly"}
+]

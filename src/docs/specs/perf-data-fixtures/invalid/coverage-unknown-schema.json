@@ -1,0 +1,389 @@
+{
+ "schema": "openswarm.perf-coverage/9",
+ "rid": "01K7Q3Z8X4M2N9P0R1S2T3W4V5",
+ "ev": 4,
+ "sealed": true,
+ "partial": false,
+ "first_failure": null,
+ "schemas": {
+  "perf/samples.jsonl": "openswarm.perf-samples/2",
+  "perf/summary.json": "openswarm.perf-summary/2",
+  "perf/observations.jsonl": "openswarm.perf-observations/1",
+  "perf/entities.json": "openswarm.perf-entities/1",
+  "perf/spans.jsonl": "openswarm.perf-spans/1",
+  "perf/coverage.json": "openswarm.perf-coverage/1",
+  "benchmark/decisions.jsonl": "openswarm.benchmark-decisions/1",
+  "benchmark.json": "openswarm.benchmark/1",
+  "record/diag/edge.jsonl": "openswarm.diag/1",
+  "record/diag/lifecycle.jsonl": "openswarm.diag/1"
+ },
+ "caps": {
+  "edge": {
+   "0": {
+    "bytes": 268435456,
+    "records": 4000000,
+    "queue_records": 4096,
+    "queue_bytes": 4194304,
+    "line_max": 4096,
+    "drop_coalesce_ms": 1000
+   }
+  },
+  "lifecycle": {
+   "0": {
+    "bytes": 268435456,
+    "records": 4000000,
+    "queue_records": 4096,
+    "queue_bytes": 4194304,
+    "line_max": 4096,
+    "drop_coalesce_ms": 1000
+   }
+  }
+ },
+ "ops": [
+  "model.call",
+  "world.act",
+  "world.view",
+  "world.wait",
+  "world.messages",
+  "world.rules",
+  "mcp",
+  "edge.request",
+  "gateway.upstream",
+  "gateway.admit"
+ ],
+ "attributes": [
+  "queue_depth",
+  "queue_age_us",
+  "conn",
+  "reused",
+  "size_bucket",
+  "kind"
+ ],
+ "sources": [
+  {
+   "name": "diag/edge.jsonl",
+   "expected": true,
+   "present": true,
+   "segments": [
+    {
+     "incarnation": 0,
+     "header_ok": true,
+     "lines": 7,
+     "skipped": 0,
+     "bytes": 1990,
+     "first_seq": 1,
+     "last_seq": 6,
+     "truncated": false,
+     "lost_unknown": false,
+     "queued_unwritten": 0,
+     "drops": [
+      {
+       "seq": 4,
+       "lost": 17,
+       "kinds": {
+        "span": 17
+       },
+       "reason": "queue-full",
+       "from_mono_ns": 101000000000,
+       "to_mono_ns": 101200000000,
+       "localized": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "diag/lifecycle.jsonl",
+   "expected": true,
+   "present": true,
+   "segments": [
+    {
+     "incarnation": 0,
+     "header_ok": true,
+     "lines": 6,
+     "skipped": 0,
+     "bytes": 2600,
+     "first_seq": 1,
+     "last_seq": 5,
+     "truncated": false,
+     "lost_unknown": false,
+     "queued_unwritten": 0,
+     "drops": []
+    }
+   ]
+  },
+  {
+   "name": "diag/world.jsonl",
+   "expected": true,
+   "present": true,
+   "segments": [
+    {
+     "incarnation": 0,
+     "header_ok": true,
+     "lines": 900,
+     "skipped": 0,
+     "bytes": 310000,
+     "first_seq": 1,
+     "last_seq": 899,
+     "truncated": true,
+     "lost_unknown": true,
+     "queued_unwritten": null,
+     "drops": []
+    },
+    {
+     "incarnation": 1,
+     "header_ok": true,
+     "lines": 40,
+     "skipped": 0,
+     "bytes": 14000,
+     "first_seq": 1,
+     "last_seq": 39,
+     "truncated": false,
+     "lost_unknown": false,
+     "queued_unwritten": 0,
+     "drops": [
+      {
+       "seq": 1,
+       "lost": 3,
+       "kinds": {
+        "sample": 3
+       },
+       "reason": "queue-full",
+       "from_mono_ns": null,
+       "to_mono_ns": 170000000000,
+       "localized": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "public/access.jsonl",
+   "expected": true,
+   "present": true,
+   "segments": [
+    {
+     "incarnation": 0,
+     "header_ok": true,
+     "lines": 828,
+     "skipped": 0,
+     "bytes": 99000,
+     "first_seq": 1,
+     "last_seq": 828,
+     "truncated": false,
+     "lost_unknown": false,
+     "queued_unwritten": 0,
+     "drops": []
+    }
+   ]
+  }
+ ],
+ "samples": {
+  "eligible": 3,
+  "retained": 3,
+  "overflow": false,
+  "rule": "all"
+ },
+ "spans": {
+  "eligible": 20,
+  "retained": 3,
+  "rule": {
+   "kind": "modulo",
+   "m": 16,
+   "k": 2,
+   "keep_errors": true
+  },
+  "partial_traces": 1,
+  "cap_hit": false
+ },
+ "observations": {
+  "complete": true,
+  "scopes": {
+   "guest-caller": {
+    "model.call": {
+     "expected": 30,
+     "written": 30,
+     "ns_rows": 30,
+     "ms_rows": 0,
+     "missing": [],
+     "missing_total": 0,
+     "over_bound": 0
+    }
+   },
+   "host-edge": {
+    "model.call": {
+     "expected": 36,
+     "written": 36,
+     "ns_rows": 36,
+     "ms_rows": 0,
+     "missing": [],
+     "missing_total": 0,
+     "over_bound": 0
+    },
+    "world.act": {
+     "expected": 600,
+     "written": 600,
+     "ns_rows": 0,
+     "ms_rows": 600,
+     "missing": [],
+     "missing_total": 0,
+     "over_bound": 0
+    }
+   },
+   "gateway-attempt": {
+    "model.call": {
+     "expected": 37,
+     "written": 37,
+     "ns_rows": 37,
+     "ms_rows": 0,
+     "missing": [],
+     "missing_total": 0,
+     "over_bound": 0
+    }
+   }
+  }
+ },
+ "entities": {
+  "expected": 14,
+  "present": 6,
+  "unmatched": {
+   "expected_only": [
+    "init:agent-1#0"
+   ],
+   "present_only": []
+  },
+  "markers_missing": {
+   "vm:agent-1#0": []
+  }
+ },
+ "decisions": {
+  "scored": {
+   "ops": [
+    "model.call"
+   ],
+   "bound": 72
+  },
+  "written": 66,
+  "complete": true,
+  "stopped": null,
+  "capture_failures": []
+ },
+ "clocks": [
+  {
+   "id": "host",
+   "mappings": [
+    {
+     "file": "diag/edge.jsonl",
+     "incarnation": 0,
+     "from_seq": 0,
+     "to_seq": 4,
+     "wall_ms": 1760660000000,
+     "mono_ns": 100000000000,
+     "offset_to_host_ms": 0,
+     "uncertainty_ms": 0,
+     "method": "anchor",
+     "src": {
+      "file": "diag/edge.jsonl",
+      "incarnation": 0,
+      "seq": 0
+     }
+    },
+    {
+     "file": "diag/edge.jsonl",
+     "incarnation": 0,
+     "from_seq": 5,
+     "to_seq": null,
+     "wall_ms": 1760660060000,
+     "mono_ns": 160000000000,
+     "offset_to_host_ms": 0,
+     "uncertainty_ms": 0,
+     "method": "anchor",
+     "src": {
+      "file": "diag/edge.jsonl",
+      "incarnation": 0,
+      "seq": 5
+     }
+    },
+    {
+     "file": "diag/lifecycle.jsonl",
+     "incarnation": 0,
+     "from_seq": 0,
+     "to_seq": null,
+     "wall_ms": 1760660000000,
+     "mono_ns": 100000000000,
+     "offset_to_host_ms": 0,
+     "uncertainty_ms": 0,
+     "method": "anchor",
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "guest:vm:agent-1#0",
+   "mappings": [
+    {
+     "file": "diag/lifecycle.jsonl",
+     "incarnation": 0,
+     "from_seq": 2,
+     "to_seq": null,
+     "wall_ms": 1760660004210,
+     "mono_ns": 2100000000,
+     "offset_to_host_ms": null,
+     "uncertainty_ms": null,
+     "method": "none",
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 2
+     }
+    },
+    {
+     "file": "diag/lifecycle.jsonl",
+     "incarnation": 1,
+     "from_seq": 1,
+     "to_seq": 30,
+     "wall_ms": 1760660004210,
+     "mono_ns": 2100000000,
+     "offset_to_host_ms": null,
+     "uncertainty_ms": null,
+     "method": "none",
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 1,
+      "seq": 1
+     }
+    },
+    {
+     "file": "diag/lifecycle.jsonl",
+     "incarnation": 1,
+     "from_seq": 31,
+     "to_seq": null,
+     "wall_ms": 1760660004210,
+     "mono_ns": 2100000000,
+     "offset_to_host_ms": 15,
+     "uncertainty_ms": 6,
+     "method": "exchange",
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 1,
+      "seq": 31
+     }
+    }
+   ]
+  },
+  {
+   "id": "guest:vm:env-live#0",
+   "mappings": []
+  }
+ ],
+ "trial": {
+  "campaign": "startup-2026-10",
+  "trial": "t-017",
+  "role": "baseline",
+  "sha256": "sha256:abababababababababababababababababababababababababababababababab"
+ }
+}

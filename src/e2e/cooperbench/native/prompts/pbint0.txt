@@ -1,0 +1,3 @@
+**WORKING WITH THE INTEGRATOR**:
+* The integrator is the highest-numbered agent. Talk to the other agents, including the integrator, about who builds what and how the parts fit. Read their messages and reply. How you organise the work between you is up to the team.
+* Messages arrive only before your next step. To wait for replies, run a short `sleep 15` command and check again.

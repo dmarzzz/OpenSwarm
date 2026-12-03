@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0-dev.0",
+  "hostNow": 1792562589386,
+  "liveDefault": true,
+  "runs": 1,
+  "archiveIdle": true,
+  "service": {
+    "uptimeMs": 513,
+    "watchers": 0,
+    "lagP50Ms": null,
+    "lagP95Ms": null
+  }
+}

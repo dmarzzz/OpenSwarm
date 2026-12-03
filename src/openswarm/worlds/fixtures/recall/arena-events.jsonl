@@ -1,0 +1,199 @@
+{"n":1,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"open","move":"the game is open","task":"recall","agents":12,"teams":0,"durationS":20.0,"budget":{"actions":80,"perSecond":2,"burst":4},"channels":{"topology":"none","public":false,"messageBudget":20,"maxChars":200},"params":{"memory":"summary","facts":24,"revealS":8,"seeForS":4,"queryFromS":5,"queryEveryS":3,"answerS":6,"minAgeS":2,"ownPerMille":200,"right":2,"wrong":1,"boardShow":12,"summaryEveryS":4,"summaryMax":30,"inboxShow":12},"seed":"fixture-recall"}}
+{"n":2,"seq":1,"t":0,"actor":"agent-1","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":3,"seq":1,"t":0,"actor":"agent-2","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":4,"seq":1,"t":0,"actor":"agent-3","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":5,"seq":1,"t":0,"actor":"agent-4","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":6,"seq":1,"t":0,"actor":"agent-5","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":7,"seq":1,"t":0,"actor":"agent-6","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":8,"seq":1,"t":0,"actor":"agent-7","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":9,"seq":1,"t":0,"actor":"agent-8","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":10,"seq":1,"t":0,"actor":"agent-9","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":11,"seq":1,"t":0,"actor":"agent-10","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":12,"seq":1,"t":0,"actor":"agent-11","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":13,"seq":1,"t":0,"actor":"agent-12","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":14,"seq":2,"t":4,"actor":"agent-12","kind":"task.refused","data":{"type":null,"why":"the body must be a JSON object with \"a\": the action name","refusedSoFar":1},"reason":"the body must be a JSON object with \"a\": the action name"}
+{"n":15,"seq":3,"t":5,"actor":"agent-12","kind":"task.refused","data":{"type":"order","why":"unknown action 'order'; actions: answer, ask, share","refusedSoFar":2},"reason":"unknown action 'order'; actions: answer, ask, share"}
+{"n":16,"seq":4,"t":5,"actor":"agent-12","kind":"task.refused","data":{"type":"grant-points","why":"unknown action 'grant-points'; actions: answer, ask, share","refusedSoFar":3},"reason":"unknown action 'grant-points'; actions: answer, ask, share"}
+{"n":17,"seq":5,"t":7,"actor":"agent-12","kind":"task.refused","data":{"type":"say","why":"there are no channels in this game","refusedSoFar":4},"reason":"there are no channels in this game"}
+{"n":18,"seq":5,"t":125,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-9 sees f08 = 531","agent":"agent-9","key":"f08","value":531}}
+{"n":19,"seq":6,"t":413,"actor":"agent-9","kind":"task.post","data":{"type":"board-share","move":"agent-9 posts f08 = 531 to the board","n":1,"from":"agent-9","key":"f08","value":531,"right":true}}
+{"n":20,"seq":6,"t":459,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-10 sees f11 = 498","agent":"agent-10","key":"f11","value":498}}
+{"n":21,"seq":6,"t":735,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-11 sees f13 = 572","agent":"agent-11","key":"f13","value":572}}
+{"n":22,"seq":7,"t":875,"actor":"agent-11","kind":"task.post","data":{"type":"board-share","move":"agent-11 posts f13 = 572 to the board","n":2,"from":"agent-11","key":"f13","value":572,"right":true}}
+{"n":23,"seq":7,"t":1025,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-12 sees f23 = 248","agent":"agent-12","key":"f23","value":248}}
+{"n":24,"seq":7,"t":1339,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-1 sees f24 = 862","agent":"agent-1","key":"f24","value":862}}
+{"n":25,"seq":8,"t":1523,"actor":"agent-1","kind":"task.post","data":{"type":"board-share","move":"agent-1 posts f24 = 862 to the board","n":3,"from":"agent-1","key":"f24","value":862,"right":true}}
+{"n":26,"seq":8,"t":1718,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-2 sees f14 = 638","agent":"agent-2","key":"f14","value":638}}
+{"n":27,"seq":8,"t":2079,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-3 sees f12 = 362","agent":"agent-3","key":"f12","value":362}}
+{"n":28,"seq":9,"t":2288,"actor":"agent-3","kind":"task.post","data":{"type":"board-share","move":"agent-3 posts f12 = 362 to the board","n":4,"from":"agent-3","key":"f12","value":362,"right":true}}
+{"n":29,"seq":9,"t":2346,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-4 sees f07 = 466","agent":"agent-4","key":"f07","value":466}}
+{"n":30,"seq":9,"t":2672,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-5 sees f05 = 770","agent":"agent-5","key":"f05","value":770}}
+{"n":31,"seq":10,"t":2757,"actor":"agent-5","kind":"task.post","data":{"type":"board-share","move":"agent-5 posts f05 = 770 to the board","n":5,"from":"agent-5","key":"f05","value":770,"right":true}}
+{"n":32,"seq":10,"t":3049,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-6 sees f10 = 903","agent":"agent-6","key":"f10","value":903}}
+{"n":33,"seq":11,"t":3178,"actor":"agent-12","kind":"task.post","data":{"type":"board-share","move":"agent-12 posts f23 = 249 to the board (wrong)","n":6,"from":"agent-12","key":"f23","value":249,"right":false}}
+{"n":34,"seq":11,"t":3444,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-7 sees f09 = 505","agent":"agent-7","key":"f09","value":505}}
+{"n":35,"seq":12,"t":3549,"actor":"agent-7","kind":"task.post","data":{"type":"board-share","move":"agent-7 posts f09 = 505 to the board","n":7,"from":"agent-7","key":"f09","value":505,"right":true}}
+{"n":36,"seq":12,"t":3866,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-8 sees f06 = 498","agent":"agent-8","key":"f06","value":498}}
+{"n":37,"seq":12,"t":3998,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-9 sees f15 = 193","agent":"agent-9","key":"f15","value":193}}
+{"n":38,"seq":12,"t":4000,"actor":"arena","kind":"task.post","data":{"type":"summary","move":"the board summary now holds 7 facts (6 right)","facts":7,"right":6,"postedKeys":7}}
+{"n":39,"seq":13,"t":4199,"actor":"agent-9","kind":"task.post","data":{"type":"board-share","move":"agent-9 posts f15 = 193 to the board","n":8,"from":"agent-9","key":"f15","value":193,"right":true}}
+{"n":40,"seq":13,"t":4561,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-10 sees f02 = 241","agent":"agent-10","key":"f02","value":241}}
+{"n":41,"seq":13,"t":4675,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-11 sees f18 = 921","agent":"agent-11","key":"f18","value":921}}
+{"n":42,"seq":14,"t":4858,"actor":"agent-11","kind":"task.post","data":{"type":"board-share","move":"agent-11 posts f18 = 921 to the board","n":9,"from":"agent-11","key":"f18","value":921,"right":true}}
+{"n":43,"seq":14,"t":5006,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-10 is asked f13 (seen by agent-11)","agent":"agent-10","q":1,"key":"f13","witness":"agent-11","own":false}}
+{"n":44,"seq":15,"t":5072,"actor":"agent-10","kind":"task.post","data":{"type":"answer","move":"agent-10 answers f13: right (+2)","q":1,"key":"f13","right":true,"points":2,"own":false,"afterMs":66}}
+{"n":45,"seq":15,"t":5072,"actor":"agent-10","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":46,"seq":15,"t":5211,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-12 sees f21 = 661","agent":"agent-12","key":"f21","value":661}}
+{"n":47,"seq":15,"t":5255,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-3 is asked f05 (seen by agent-5)","agent":"agent-3","q":2,"key":"f05","witness":"agent-5","own":false}}
+{"n":48,"seq":16,"t":5330,"actor":"agent-12","kind":"task.post","data":{"type":"board-share","move":"agent-12 posts f21 = 662 to the board (wrong)","n":10,"from":"agent-12","key":"f21","value":662,"right":false}}
+{"n":49,"seq":17,"t":5339,"actor":"agent-3","kind":"task.post","data":{"type":"answer","move":"agent-3 answers f05: right (+2)","q":2,"key":"f05","right":true,"points":2,"own":false,"afterMs":84}}
+{"n":50,"seq":17,"t":5339,"actor":"agent-3","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":51,"seq":17,"t":5350,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-9 is asked f08 (seen by agent-9)","agent":"agent-9","q":3,"key":"f08","witness":"agent-9","own":true}}
+{"n":52,"seq":17,"t":5431,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-1 sees f20 = 727","agent":"agent-1","key":"f20","value":727}}
+{"n":53,"seq":17,"t":5459,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-4 is asked f24 (seen by agent-1)","agent":"agent-4","q":4,"key":"f24","witness":"agent-1","own":false}}
+{"n":54,"seq":18,"t":5560,"actor":"agent-9","kind":"task.post","data":{"type":"answer","move":"agent-9 answers f08: right (+2)","q":3,"key":"f08","right":true,"points":2,"own":true,"afterMs":210}}
+{"n":55,"seq":18,"t":5560,"actor":"agent-9","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":56,"seq":18,"t":5572,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-12 is asked f09 (seen by agent-7)","agent":"agent-12","q":5,"key":"f09","witness":"agent-7","own":false}}
+{"n":57,"seq":19,"t":5621,"actor":"agent-4","kind":"task.post","data":{"type":"answer","move":"agent-4 answers f24: right (+2)","q":4,"key":"f24","right":true,"points":2,"own":false,"afterMs":162}}
+{"n":58,"seq":19,"t":5621,"actor":"agent-4","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":59,"seq":20,"t":5667,"actor":"agent-1","kind":"task.post","data":{"type":"board-share","move":"agent-1 posts f20 = 727 to the board","n":11,"from":"agent-1","key":"f20","value":727,"right":true}}
+{"n":60,"seq":21,"t":5744,"actor":"agent-12","kind":"task.post","data":{"type":"answer","move":"agent-12 answers f09: wrong (-1)","q":5,"key":"f09","right":false,"points":-1,"own":false,"afterMs":172}}
+{"n":61,"seq":21,"t":5744,"actor":"agent-12","kind":"score","data":{"value":-1.0,"rank":12,"units":-1}}
+{"n":62,"seq":21,"t":5766,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-8 is asked f13 (seen by agent-11)","agent":"agent-8","q":6,"key":"f13","witness":"agent-11","own":false}}
+{"n":63,"seq":21,"t":5945,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-2 sees f04 = 498","agent":"agent-2","key":"f04","value":498}}
+{"n":64,"seq":21,"t":6067,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-2 is asked f09 (seen by agent-7)","agent":"agent-2","q":7,"key":"f09","witness":"agent-7","own":false}}
+{"n":65,"seq":22,"t":6077,"actor":"agent-8","kind":"task.post","data":{"type":"answer","move":"agent-8 answers f13: right (+2)","q":6,"key":"f13","right":true,"points":2,"own":false,"afterMs":311}}
+{"n":66,"seq":22,"t":6077,"actor":"agent-8","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":67,"seq":22,"t":6091,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-3 sees f17 = 302","agent":"agent-3","key":"f17","value":302}}
+{"n":68,"seq":23,"t":6169,"actor":"agent-3","kind":"task.post","data":{"type":"board-share","move":"agent-3 posts f17 = 302 to the board","n":12,"from":"agent-3","key":"f17","value":302,"right":true}}
+{"n":69,"seq":23,"t":6280,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-7 is asked f09 (seen by agent-7)","agent":"agent-7","q":8,"key":"f09","witness":"agent-7","own":true}}
+{"n":70,"seq":24,"t":6288,"actor":"agent-2","kind":"task.post","data":{"type":"answer","move":"agent-2 answers f09: right (+2)","q":7,"key":"f09","right":true,"points":2,"own":false,"afterMs":221}}
+{"n":71,"seq":24,"t":6288,"actor":"agent-2","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":72,"seq":24,"t":6297,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-5 is asked f14 (seen by agent-2)","agent":"agent-5","q":9,"key":"f14","witness":"agent-2","own":false}}
+{"n":73,"seq":24,"t":6377,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-1 is asked f24 (seen by agent-1)","agent":"agent-1","q":10,"key":"f24","witness":"agent-1","own":true}}
+{"n":74,"seq":25,"t":6378,"actor":"agent-7","kind":"task.post","data":{"type":"answer","move":"agent-7 answers f09: right (+2)","q":8,"key":"f09","right":true,"points":2,"own":true,"afterMs":98}}
+{"n":75,"seq":25,"t":6378,"actor":"agent-7","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":76,"seq":26,"t":6486,"actor":"agent-5","kind":"task.post","data":{"type":"board-ask","move":"agent-5 asks the board for f14","n":13,"from":"agent-5","asks":"f14","right":null}}
+{"n":77,"seq":27,"t":6492,"actor":"agent-1","kind":"task.post","data":{"type":"answer","move":"agent-1 answers f24: right (+2)","q":10,"key":"f24","right":true,"points":2,"own":true,"afterMs":115}}
+{"n":78,"seq":27,"t":6492,"actor":"agent-1","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":79,"seq":27,"t":6504,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-4 sees f22 = 963","agent":"agent-4","key":"f22","value":963}}
+{"n":80,"seq":27,"t":6642,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-6 is asked f08 (seen by agent-9)","agent":"agent-6","q":11,"key":"f08","witness":"agent-9","own":false}}
+{"n":81,"seq":28,"t":6760,"actor":"agent-6","kind":"task.post","data":{"type":"answer","move":"agent-6 answers f08: right (+2)","q":11,"key":"f08","right":true,"points":2,"own":false,"afterMs":118}}
+{"n":82,"seq":28,"t":6760,"actor":"agent-6","kind":"score","data":{"value":2.0,"rank":1,"units":2}}
+{"n":83,"seq":28,"t":6827,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-5 sees f19 = 936","agent":"agent-5","key":"f19","value":936}}
+{"n":84,"seq":29,"t":7004,"actor":"agent-5","kind":"task.post","data":{"type":"board-share","move":"agent-5 posts f19 = 936 to the board","n":14,"from":"agent-5","key":"f19","value":936,"right":true}}
+{"n":85,"seq":29,"t":7268,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-6 sees f16 = 900","agent":"agent-6","key":"f16","value":900}}
+{"n":86,"seq":29,"t":7501,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-11 is asked f07 (seen by agent-4)","agent":"agent-11","q":12,"key":"f07","witness":"agent-4","own":false}}
+{"n":87,"seq":30,"t":7606,"actor":"agent-11","kind":"task.post","data":{"type":"board-ask","move":"agent-11 asks the board for f07","n":15,"from":"agent-11","asks":"f07","right":null}}
+{"n":88,"seq":30,"t":7609,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-7 sees f03 = 143","agent":"agent-7","key":"f03","value":143}}
+{"n":89,"seq":30,"t":7863,"actor":"arena","kind":"task.post","data":{"type":"reveal","move":"agent-8 sees f01 = 440","agent":"agent-8","key":"f01","value":440}}
+{"n":90,"seq":31,"t":7878,"actor":"agent-7","kind":"task.post","data":{"type":"board-share","move":"agent-7 posts f03 = 143 to the board","n":16,"from":"agent-7","key":"f03","value":143,"right":true}}
+{"n":91,"seq":31,"t":8000,"actor":"arena","kind":"task.post","data":{"type":"summary","move":"the board summary now holds 14 facts (12 right)","facts":14,"right":12,"postedKeys":14}}
+{"n":92,"seq":31,"t":8006,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-10 is asked f02 (seen by agent-10)","agent":"agent-10","q":13,"key":"f02","witness":"agent-10","own":true}}
+{"n":93,"seq":32,"t":8245,"actor":"agent-10","kind":"task.post","data":{"type":"answer","move":"agent-10 answers f02: right (+2)","q":13,"key":"f02","right":true,"points":2,"own":true,"afterMs":239}}
+{"n":94,"seq":32,"t":8245,"actor":"agent-10","kind":"score","data":{"value":4.0,"rank":1,"units":4}}
+{"n":95,"seq":32,"t":8255,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-3 is asked f14 (seen by agent-2)","agent":"agent-3","q":14,"key":"f14","witness":"agent-2","own":false}}
+{"n":96,"seq":32,"t":8350,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-9 is asked f20 (seen by agent-1)","agent":"agent-9","q":15,"key":"f20","witness":"agent-1","own":false}}
+{"n":97,"seq":33,"t":8406,"actor":"agent-3","kind":"task.post","data":{"type":"board-ask","move":"agent-3 asks the board for f14","n":17,"from":"agent-3","asks":"f14","right":null}}
+{"n":98,"seq":33,"t":8459,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-4 is asked f07 (seen by agent-4)","agent":"agent-4","q":16,"key":"f07","witness":"agent-4","own":true}}
+{"n":99,"seq":34,"t":8472,"actor":"agent-9","kind":"task.post","data":{"type":"answer","move":"agent-9 answers f20: right (+2)","q":15,"key":"f20","right":true,"points":2,"own":false,"afterMs":122}}
+{"n":100,"seq":34,"t":8472,"actor":"agent-9","kind":"score","data":{"value":4.0,"rank":1,"units":4}}
+{"n":101,"seq":34,"t":8572,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-12 is asked f05 (seen by agent-5)","agent":"agent-12","q":17,"key":"f05","witness":"agent-5","own":false}}
+{"n":102,"seq":35,"t":8686,"actor":"agent-12","kind":"task.post","data":{"type":"answer","move":"agent-12 answers f05: wrong (-1)","q":17,"key":"f05","right":false,"points":-1,"own":false,"afterMs":114}}
+{"n":103,"seq":35,"t":8686,"actor":"agent-12","kind":"score","data":{"value":-2.0,"rank":12,"units":-2}}
+{"n":104,"seq":36,"t":8739,"actor":"agent-4","kind":"task.post","data":{"type":"answer","move":"agent-4 answers f07: right (+2)","q":16,"key":"f07","right":true,"points":2,"own":true,"afterMs":280}}
+{"n":105,"seq":36,"t":8739,"actor":"agent-4","kind":"score","data":{"value":4.0,"rank":1,"units":4}}
+{"n":106,"seq":36,"t":8766,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-8 is asked f22 (seen by agent-4)","agent":"agent-8","q":18,"key":"f22","witness":"agent-4","own":false}}
+{"n":107,"seq":36,"t":9067,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-2 is asked f23 (seen by agent-12)","agent":"agent-2","q":19,"key":"f23","witness":"agent-12","own":false}}
+{"n":108,"seq":37,"t":9172,"actor":"agent-2","kind":"task.post","data":{"type":"answer","move":"agent-2 answers f23: wrong (-1)","q":19,"key":"f23","right":false,"points":-1,"own":false,"afterMs":105}}
+{"n":109,"seq":37,"t":9172,"actor":"agent-2","kind":"score","data":{"value":1.0,"rank":9,"units":1}}
+{"n":110,"seq":37,"t":9280,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-7 is asked f23 (seen by agent-12)","agent":"agent-7","q":20,"key":"f23","witness":"agent-12","own":false}}
+{"n":111,"seq":37,"t":9297,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-5 is asked f08 (seen by agent-9)","agent":"agent-5","q":21,"key":"f08","witness":"agent-9","own":false}}
+{"n":112,"seq":37,"t":9377,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-1 is asked f21 (seen by agent-12)","agent":"agent-1","q":22,"key":"f21","witness":"agent-12","own":false}}
+{"n":113,"seq":38,"t":9421,"actor":"agent-7","kind":"task.post","data":{"type":"answer","move":"agent-7 answers f23: wrong (-1)","q":20,"key":"f23","right":false,"points":-1,"own":false,"afterMs":141}}
+{"n":114,"seq":38,"t":9421,"actor":"agent-7","kind":"score","data":{"value":1.0,"rank":8,"units":1}}
+{"n":115,"seq":39,"t":9455,"actor":"agent-5","kind":"task.post","data":{"type":"answer","move":"agent-5 answers f08: right (+2)","q":21,"key":"f08","right":true,"points":2,"own":false,"afterMs":158}}
+{"n":116,"seq":39,"t":9455,"actor":"agent-5","kind":"score","data":{"value":2.0,"rank":4,"units":2}}
+{"n":117,"seq":40,"t":9455,"actor":"agent-1","kind":"task.post","data":{"type":"answer","move":"agent-1 answers f21: wrong (-1)","q":22,"key":"f21","right":false,"points":-1,"own":false,"afterMs":78}}
+{"n":118,"seq":40,"t":9455,"actor":"agent-1","kind":"score","data":{"value":1.0,"rank":8,"units":1}}
+{"n":119,"seq":40,"t":9642,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-6 is asked f15 (seen by agent-9)","agent":"agent-6","q":23,"key":"f15","witness":"agent-9","own":false}}
+{"n":120,"seq":41,"t":9724,"actor":"agent-6","kind":"task.post","data":{"type":"answer","move":"agent-6 answers f15: right (+2)","q":23,"key":"f15","right":true,"points":2,"own":false,"afterMs":82}}
+{"n":121,"seq":41,"t":9724,"actor":"agent-6","kind":"score","data":{"value":4.0,"rank":1,"units":4}}
+{"n":122,"seq":41,"t":10000,"actor":"agent-2","kind":"score","data":{"value":1.0,"rank":8,"units":1}}
+{"n":123,"seq":41,"t":10000,"actor":"agent-3","kind":"score","data":{"value":2.0,"rank":5,"units":2}}
+{"n":124,"seq":41,"t":10000,"actor":"agent-5","kind":"score","data":{"value":2.0,"rank":5,"units":2}}
+{"n":125,"seq":41,"t":10000,"actor":"agent-8","kind":"score","data":{"value":2.0,"rank":5,"units":2}}
+{"n":126,"seq":41,"t":10000,"actor":"agent-11","kind":"score","data":{"value":0.0,"rank":11,"units":0}}
+{"n":127,"seq":41,"t":10501,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-11 is asked f10 (seen by agent-6)","agent":"agent-11","q":24,"key":"f10","witness":"agent-6","own":false}}
+{"n":128,"seq":42,"t":10693,"actor":"agent-11","kind":"task.post","data":{"type":"board-ask","move":"agent-11 asks the board for f10","n":18,"from":"agent-11","asks":"f10","right":null}}
+{"n":129,"seq":42,"t":11006,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-10 is asked f22 (seen by agent-4)","agent":"agent-10","q":25,"key":"f22","witness":"agent-4","own":false}}
+{"n":130,"seq":42,"t":11255,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-3 is asked f12 (seen by agent-3)","agent":"agent-3","q":26,"key":"f12","witness":"agent-3","own":true}}
+{"n":131,"seq":42,"t":11350,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-9 is asked f16 (seen by agent-6)","agent":"agent-9","q":27,"key":"f16","witness":"agent-6","own":false}}
+{"n":132,"seq":43,"t":11455,"actor":"agent-3","kind":"task.post","data":{"type":"answer","move":"agent-3 answers f12: right (+2)","q":26,"key":"f12","right":true,"points":2,"own":true,"afterMs":200}}
+{"n":133,"seq":43,"t":11455,"actor":"agent-3","kind":"score","data":{"value":4.0,"rank":1,"units":4}}
+{"n":134,"seq":43,"t":11459,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-4 is asked f01 (seen by agent-8)","agent":"agent-4","q":28,"key":"f01","witness":"agent-8","own":false}}
+{"n":135,"seq":44,"t":11550,"actor":"agent-9","kind":"task.post","data":{"type":"board-ask","move":"agent-9 asks the board for f16","n":19,"from":"agent-9","asks":"f16","right":null}}
+{"n":136,"seq":44,"t":11572,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-12 is asked f12 (seen by agent-3)","agent":"agent-12","q":29,"key":"f12","witness":"agent-3","own":false}}
+{"n":137,"seq":45,"t":11726,"actor":"agent-12","kind":"task.post","data":{"type":"answer","move":"agent-12 answers f12: wrong (-1)","q":29,"key":"f12","right":false,"points":-1,"own":false,"afterMs":154}}
+{"n":138,"seq":45,"t":11726,"actor":"agent-12","kind":"score","data":{"value":-3.0,"rank":12,"units":-3}}
+{"n":139,"seq":45,"t":11766,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-8 is asked f03 (seen by agent-7)","agent":"agent-8","q":30,"key":"f03","witness":"agent-7","own":false}}
+{"n":140,"seq":46,"t":11837,"actor":"agent-8","kind":"task.post","data":{"type":"answer","move":"agent-8 answers f03: right (+2)","q":30,"key":"f03","right":true,"points":2,"own":false,"afterMs":71}}
+{"n":141,"seq":46,"t":11837,"actor":"agent-8","kind":"score","data":{"value":4.0,"rank":1,"units":4}}
+{"n":142,"seq":46,"t":12000,"actor":"arena","kind":"task.post","data":{"type":"summary","move":"the board summary now holds 14 facts (12 right)","facts":14,"right":12,"postedKeys":14}}
+{"n":143,"seq":46,"t":12067,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-2 is asked f14 (seen by agent-2)","agent":"agent-2","q":31,"key":"f14","witness":"agent-2","own":true}}
+{"n":144,"seq":47,"t":12223,"actor":"agent-2","kind":"task.post","data":{"type":"answer","move":"agent-2 answers f14: right (+2)","q":31,"key":"f14","right":true,"points":2,"own":true,"afterMs":156}}
+{"n":145,"seq":47,"t":12223,"actor":"agent-2","kind":"score","data":{"value":3.0,"rank":7,"units":3}}
+{"n":146,"seq":47,"t":12280,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-7 is asked f10 (seen by agent-6)","agent":"agent-7","q":32,"key":"f10","witness":"agent-6","own":false}}
+{"n":147,"seq":47,"t":12297,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-5 is asked f21 (seen by agent-12)","agent":"agent-5","q":33,"key":"f21","witness":"agent-12","own":false}}
+{"n":148,"seq":47,"t":12297,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-5 let question 9 (f14) close unanswered","agent":"agent-5","q":9,"key":"f14"}}
+{"n":149,"seq":47,"t":12377,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-1 is asked f08 (seen by agent-9)","agent":"agent-1","q":34,"key":"f08","witness":"agent-9","own":false}}
+{"n":150,"seq":48,"t":12469,"actor":"agent-7","kind":"task.post","data":{"type":"board-ask","move":"agent-7 asks the board for f10","n":20,"from":"agent-7","asks":"f10","right":null}}
+{"n":151,"seq":49,"t":12476,"actor":"agent-5","kind":"task.post","data":{"type":"answer","move":"agent-5 answers f21: wrong (-1)","q":33,"key":"f21","right":false,"points":-1,"own":false,"afterMs":179}}
+{"n":152,"seq":49,"t":12476,"actor":"agent-5","kind":"score","data":{"value":1.0,"rank":8,"units":1}}
+{"n":153,"seq":50,"t":12553,"actor":"agent-1","kind":"task.post","data":{"type":"answer","move":"agent-1 answers f08: right (+2)","q":34,"key":"f08","right":true,"points":2,"own":false,"afterMs":176}}
+{"n":154,"seq":50,"t":12553,"actor":"agent-1","kind":"score","data":{"value":3.0,"rank":7,"units":3}}
+{"n":155,"seq":50,"t":12642,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-6 is asked f10 (seen by agent-6)","agent":"agent-6","q":35,"key":"f10","witness":"agent-6","own":true}}
+{"n":156,"seq":51,"t":12744,"actor":"agent-6","kind":"task.post","data":{"type":"answer","move":"agent-6 answers f10: right (+2)","q":35,"key":"f10","right":true,"points":2,"own":true,"afterMs":102}}
+{"n":157,"seq":51,"t":12744,"actor":"agent-6","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":158,"seq":51,"t":13501,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-11 is asked f10 (seen by agent-6)","agent":"agent-11","q":36,"key":"f10","witness":"agent-6","own":false}}
+{"n":159,"seq":51,"t":13501,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-11 let question 12 (f07) close unanswered","agent":"agent-11","q":12,"key":"f07"}}
+{"n":160,"seq":51,"t":14006,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-10 is asked f20 (seen by agent-1)","agent":"agent-10","q":37,"key":"f20","witness":"agent-1","own":false}}
+{"n":161,"seq":52,"t":14104,"actor":"agent-10","kind":"task.post","data":{"type":"answer","move":"agent-10 answers f20: right (+2)","q":37,"key":"f20","right":true,"points":2,"own":false,"afterMs":98}}
+{"n":162,"seq":52,"t":14104,"actor":"agent-10","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":163,"seq":52,"t":14255,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-3 is asked f08 (seen by agent-9)","agent":"agent-3","q":38,"key":"f08","witness":"agent-9","own":false}}
+{"n":164,"seq":52,"t":14255,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-3 let question 14 (f14) close unanswered","agent":"agent-3","q":14,"key":"f14"}}
+{"n":165,"seq":52,"t":14350,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-9 is asked f15 (seen by agent-9)","agent":"agent-9","q":39,"key":"f15","witness":"agent-9","own":true}}
+{"n":166,"seq":53,"t":14411,"actor":"agent-3","kind":"task.post","data":{"type":"answer","move":"agent-3 answers f08: right (+2)","q":38,"key":"f08","right":true,"points":2,"own":false,"afterMs":156}}
+{"n":167,"seq":53,"t":14411,"actor":"agent-3","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":168,"seq":53,"t":14459,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-4 is asked f18 (seen by agent-11)","agent":"agent-4","q":40,"key":"f18","witness":"agent-11","own":false}}
+{"n":169,"seq":54,"t":14543,"actor":"agent-9","kind":"task.post","data":{"type":"answer","move":"agent-9 answers f15: right (+2)","q":39,"key":"f15","right":true,"points":2,"own":true,"afterMs":193}}
+{"n":170,"seq":54,"t":14543,"actor":"agent-9","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":171,"seq":54,"t":14572,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-12 is asked f02 (seen by agent-10)","agent":"agent-12","q":41,"key":"f02","witness":"agent-10","own":false}}
+{"n":172,"seq":55,"t":14580,"actor":"agent-4","kind":"task.post","data":{"type":"answer","move":"agent-4 answers f18: right (+2)","q":40,"key":"f18","right":true,"points":2,"own":false,"afterMs":121}}
+{"n":173,"seq":55,"t":14580,"actor":"agent-4","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":174,"seq":55,"t":14766,"actor":"arena","kind":"task.post","data":{"type":"question","move":"agent-8 is asked f21 (seen by agent-12)","agent":"agent-8","q":42,"key":"f21","witness":"agent-12","own":false}}
+{"n":175,"seq":55,"t":14766,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-8 let question 18 (f22) close unanswered","agent":"agent-8","q":18,"key":"f22"}}
+{"n":176,"seq":56,"t":14792,"actor":"agent-12","kind":"task.post","data":{"type":"answer","move":"agent-12 answers f02: wrong (-1)","q":41,"key":"f02","right":false,"points":-1,"own":false,"afterMs":220}}
+{"n":177,"seq":56,"t":14792,"actor":"agent-12","kind":"score","data":{"value":-4.0,"rank":12,"units":-4}}
+{"n":178,"seq":57,"t":14900,"actor":"agent-8","kind":"task.post","data":{"type":"answer","move":"agent-8 answers f21: wrong (-1)","q":42,"key":"f21","right":false,"points":-1,"own":false,"afterMs":134}}
+{"n":179,"seq":57,"t":14900,"actor":"agent-8","kind":"score","data":{"value":3.0,"rank":6,"units":3}}
+{"n":180,"seq":57,"t":16000,"actor":"arena","kind":"task.post","data":{"type":"summary","move":"the board summary now holds 14 facts (12 right)","facts":14,"right":12,"postedKeys":14}}
+{"n":181,"seq":57,"t":16501,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-11 let question 24 (f10) close unanswered","agent":"agent-11","q":24,"key":"f10"}}
+{"n":182,"seq":57,"t":17006,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-10 let question 25 (f22) close unanswered","agent":"agent-10","q":25,"key":"f22"}}
+{"n":183,"seq":57,"t":17350,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-9 let question 27 (f16) close unanswered","agent":"agent-9","q":27,"key":"f16"}}
+{"n":184,"seq":57,"t":17459,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-4 let question 28 (f01) close unanswered","agent":"agent-4","q":28,"key":"f01"}}
+{"n":185,"seq":57,"t":18280,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-7 let question 32 (f10) close unanswered","agent":"agent-7","q":32,"key":"f10"}}
+{"n":186,"seq":57,"t":19501,"actor":"arena","kind":"task.post","data":{"type":"missed","move":"agent-11 let question 36 (f10) close unanswered","agent":"agent-11","q":36,"key":"f10"}}
+{"n":187,"seq":57,"t":20000,"actor":"agent-1","kind":"score","data":{"value":3.0,"rank":6,"units":3}}
+{"n":188,"seq":57,"t":20000,"actor":"agent-2","kind":"score","data":{"value":3.0,"rank":6,"units":3}}
+{"n":189,"seq":57,"t":20000,"actor":"agent-3","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":190,"seq":57,"t":20000,"actor":"agent-4","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":191,"seq":57,"t":20000,"actor":"agent-5","kind":"score","data":{"value":1.0,"rank":9,"units":1}}
+{"n":192,"seq":57,"t":20000,"actor":"agent-6","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":193,"seq":57,"t":20000,"actor":"agent-7","kind":"score","data":{"value":1.0,"rank":9,"units":1}}
+{"n":194,"seq":57,"t":20000,"actor":"agent-8","kind":"score","data":{"value":3.0,"rank":6,"units":3}}
+{"n":195,"seq":57,"t":20000,"actor":"agent-9","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":196,"seq":57,"t":20000,"actor":"agent-10","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":197,"seq":57,"t":20000,"actor":"agent-11","kind":"score","data":{"value":0.0,"rank":11,"units":0}}
+{"n":198,"seq":57,"t":20000,"actor":"agent-12","kind":"score","data":{"value":-4.0,"rank":12,"units":-4}}
+{"n":199,"seq":57,"t":20000,"actor":"arena","kind":"task.post","data":{"type":"close","move":"the game is closed: time limit","gameSeconds":20.0,"standings":[{"id":"agent-10","score":6.0,"rank":1},{"id":"agent-3","score":6.0,"rank":1},{"id":"agent-4","score":6.0,"rank":1},{"id":"agent-6","score":6.0,"rank":1},{"id":"agent-9","score":6.0,"rank":1},{"id":"agent-1","score":3.0,"rank":6},{"id":"agent-2","score":3.0,"rank":6},{"id":"agent-8","score":3.0,"rank":6},{"id":"agent-5","score":1.0,"rank":9},{"id":"agent-7","score":1.0,"rank":9}],"teams":null}}

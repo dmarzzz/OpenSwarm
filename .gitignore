@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+node_modules/
+.research/
+.flows/
+.uv-cache/
+.runs/
+.build/
+.venv-rust-sdk/
+data/
+.env
+.env.*
+!.env.example
+.DS_Store
+.build/
+.venv-rust-sdk/
+src/rust/target/
+src/rust/.venv/
+src/rust/output/
+# written by src/e2e/cooperbench/native/mktasks.py (1.4 GB of task baselines); build.sh adds it to a history-free commit
+src/native/cooperbench-task/

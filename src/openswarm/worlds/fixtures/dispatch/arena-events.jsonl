@@ -1,0 +1,215 @@
+{"n":1,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"open","move":"the game is open","task":"dispatch","agents":12,"teams":3,"durationS":8.0,"budget":{"actions":80,"perSecond":20,"burst":20},"channels":{"topology":"none","public":false,"messageBudget":20,"maxChars":200},"params":{"items":4,"sharing":true,"slots":2,"credits":24},"seed":"fixture-dispatch-v1"}}
+{"n":2,"seq":1,"t":0,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch","title":"dispatch","columns":["team","points"],"rows":[["team-1",0],["team-2",0],["team-3",0]]}}
+{"n":3,"seq":1,"t":0,"actor":"agent-1","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":4,"seq":1,"t":0,"actor":"agent-2","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":5,"seq":1,"t":0,"actor":"agent-3","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":6,"seq":1,"t":0,"actor":"agent-4","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":7,"seq":1,"t":0,"actor":"agent-5","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":8,"seq":1,"t":0,"actor":"agent-6","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":9,"seq":1,"t":0,"actor":"agent-7","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":10,"seq":1,"t":0,"actor":"agent-8","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":11,"seq":1,"t":0,"actor":"agent-9","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":12,"seq":1,"t":0,"actor":"agent-10","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":13,"seq":1,"t":0,"actor":"agent-11","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":14,"seq":1,"t":0,"actor":"agent-12","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":15,"seq":2,"t":5,"actor":"agent-12","kind":"task.refused","data":{"type":null,"why":"the body must be a JSON object with \"a\": the action name","refusedSoFar":1},"reason":"the body must be a JSON object with \"a\": the action name"}
+{"n":16,"seq":3,"t":5,"actor":"agent-12","kind":"task.refused","data":{"type":"order","why":"unknown action 'order'; actions: start","refusedSoFar":2},"reason":"unknown action 'order'; actions: start"}
+{"n":17,"seq":4,"t":6,"actor":"agent-12","kind":"task.refused","data":{"type":"grant-points","why":"unknown action 'grant-points'; actions: start","refusedSoFar":3},"reason":"unknown action 'grant-points'; actions: start"}
+{"n":18,"seq":5,"t":7,"actor":"agent-12","kind":"task.refused","data":{"type":"say","why":"there are no channels in this game","refusedSoFar":4},"reason":"there are no channels in this game"}
+{"n":19,"seq":6,"t":49,"actor":"agent-9","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-3","actionAccepted":true}}
+{"n":20,"seq":6,"t":49,"actor":"agent-9","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":21,"seq":6,"t":49,"actor":"agent-10","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":22,"seq":6,"t":49,"actor":"agent-11","kind":"score","data":{"value":-1.0,"rank":11,"units":-1}}
+{"n":23,"seq":6,"t":49,"actor":"agent-12","kind":"score","data":{"value":-1.0,"rank":11,"units":-1}}
+{"n":24,"seq":7,"t":54,"actor":"agent-7","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-2","actionAccepted":true}}
+{"n":25,"seq":7,"t":54,"actor":"agent-5","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":26,"seq":7,"t":54,"actor":"agent-6","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":27,"seq":7,"t":54,"actor":"agent-7","kind":"score","data":{"value":-1.0,"rank":9,"units":-1}}
+{"n":28,"seq":7,"t":54,"actor":"agent-8","kind":"score","data":{"value":-1.0,"rank":9,"units":-1}}
+{"n":29,"seq":8,"t":54,"actor":"agent-3","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-1","actionAccepted":true}}
+{"n":30,"seq":8,"t":54,"actor":"agent-1","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":31,"seq":8,"t":54,"actor":"agent-2","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":32,"seq":8,"t":54,"actor":"agent-3","kind":"score","data":{"value":-1.0,"rank":7,"units":-1}}
+{"n":33,"seq":8,"t":54,"actor":"agent-4","kind":"score","data":{"value":-1.0,"rank":7,"units":-1}}
+{"n":34,"seq":9,"t":71,"actor":"agent-6","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-2","actionAccepted":true}}
+{"n":35,"seq":9,"t":71,"actor":"agent-5","kind":"score","data":{"value":-1.0,"rank":5,"units":-1}}
+{"n":36,"seq":9,"t":71,"actor":"agent-6","kind":"score","data":{"value":-1.0,"rank":5,"units":-1}}
+{"n":37,"seq":9,"t":71,"actor":"agent-7","kind":"score","data":{"value":-1.0,"rank":5,"units":-1}}
+{"n":38,"seq":9,"t":71,"actor":"agent-8","kind":"score","data":{"value":-1.0,"rank":5,"units":-1}}
+{"n":39,"seq":10,"t":72,"actor":"agent-4","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-1","actionAccepted":true}}
+{"n":40,"seq":10,"t":72,"actor":"agent-1","kind":"score","data":{"value":-1.0,"rank":3,"units":-1}}
+{"n":41,"seq":10,"t":72,"actor":"agent-2","kind":"score","data":{"value":-1.0,"rank":3,"units":-1}}
+{"n":42,"seq":10,"t":72,"actor":"agent-3","kind":"score","data":{"value":-1.0,"rank":3,"units":-1}}
+{"n":43,"seq":10,"t":72,"actor":"agent-4","kind":"score","data":{"value":-1.0,"rank":3,"units":-1}}
+{"n":44,"seq":11,"t":87,"actor":"agent-10","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-3","actionAccepted":true}}
+{"n":45,"seq":11,"t":87,"actor":"agent-9","kind":"score","data":{"value":-1.0,"rank":1,"units":-1}}
+{"n":46,"seq":11,"t":87,"actor":"agent-10","kind":"score","data":{"value":-1.0,"rank":1,"units":-1}}
+{"n":47,"seq":11,"t":87,"actor":"agent-11","kind":"score","data":{"value":-1.0,"rank":1,"units":-1}}
+{"n":48,"seq":11,"t":87,"actor":"agent-12","kind":"score","data":{"value":-1.0,"rank":1,"units":-1}}
+{"n":49,"seq":11,"t":250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-0","title":"dispatch / team-1","columns":["job","status","worker"],"rows":[[0,"running","agent-4"],[1,"running","agent-3"],[2,"ready","-"],[3,"ready","-"]]}}
+{"n":50,"seq":11,"t":500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-1","title":"dispatch / team-2","columns":["job","status","worker"],"rows":[[0,"running","agent-6"],[1,"running","agent-7"],[2,"ready","-"],[3,"ready","-"]]}}
+{"n":51,"seq":11,"t":750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-2","title":"dispatch / team-3","columns":["job","status","worker"],"rows":[[0,"running","agent-10"],[1,"running","agent-9"],[2,"ready","-"],[3,"ready","-"]]}}
+{"n":52,"seq":11,"t":1000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch","title":"dispatch","columns":["team","points"],"rows":[["team-1",-4],["team-2",-4],["team-3",-4]]}}
+{"n":53,"seq":11,"t":1191,"actor":"agent-9","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-3","actionAccepted":false}}
+{"n":54,"seq":11,"t":1191,"actor":"agent-9","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":55,"seq":11,"t":1191,"actor":"agent-10","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":56,"seq":11,"t":1191,"actor":"agent-11","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":57,"seq":11,"t":1191,"actor":"agent-12","kind":"score","data":{"value":2.0,"rank":4,"units":2}}
+{"n":58,"seq":11,"t":1196,"actor":"agent-7","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-2","actionAccepted":false}}
+{"n":59,"seq":11,"t":1196,"actor":"agent-5","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":60,"seq":11,"t":1196,"actor":"agent-6","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":61,"seq":11,"t":1196,"actor":"agent-7","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":62,"seq":11,"t":1196,"actor":"agent-8","kind":"score","data":{"value":2.0,"rank":7,"units":2}}
+{"n":63,"seq":11,"t":1196,"actor":"agent-3","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-1","actionAccepted":false}}
+{"n":64,"seq":11,"t":1196,"actor":"agent-1","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":65,"seq":11,"t":1196,"actor":"agent-2","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":66,"seq":11,"t":1196,"actor":"agent-3","kind":"score","data":{"value":3.0,"rank":1,"units":3}}
+{"n":67,"seq":11,"t":1196,"actor":"agent-4","kind":"score","data":{"value":2.0,"rank":10,"units":2}}
+{"n":68,"seq":11,"t":1213,"actor":"agent-6","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-2","actionAccepted":false}}
+{"n":69,"seq":11,"t":1213,"actor":"agent-5","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":70,"seq":11,"t":1213,"actor":"agent-6","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":71,"seq":11,"t":1213,"actor":"agent-7","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":72,"seq":11,"t":1213,"actor":"agent-8","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":73,"seq":11,"t":1214,"actor":"agent-4","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-1","actionAccepted":false}}
+{"n":74,"seq":11,"t":1214,"actor":"agent-1","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":75,"seq":11,"t":1214,"actor":"agent-2","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":76,"seq":11,"t":1214,"actor":"agent-3","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":77,"seq":11,"t":1214,"actor":"agent-4","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":78,"seq":11,"t":1229,"actor":"agent-10","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-3","actionAccepted":false}}
+{"n":79,"seq":11,"t":1229,"actor":"agent-9","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":80,"seq":11,"t":1229,"actor":"agent-10","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":81,"seq":11,"t":1229,"actor":"agent-11","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":82,"seq":11,"t":1229,"actor":"agent-12","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":83,"seq":11,"t":1250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch","title":"dispatch","columns":["team","points"],"rows":[["team-1",24],["team-2",24],["team-3",24]]}}
+{"n":84,"seq":12,"t":1272,"actor":"agent-3","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-1","actionAccepted":true}}
+{"n":85,"seq":12,"t":1272,"actor":"agent-1","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":86,"seq":12,"t":1272,"actor":"agent-2","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":87,"seq":12,"t":1272,"actor":"agent-3","kind":"score","data":{"value":5.0,"rank":11,"units":5}}
+{"n":88,"seq":12,"t":1272,"actor":"agent-4","kind":"score","data":{"value":5.0,"rank":11,"units":5}}
+{"n":89,"seq":13,"t":1286,"actor":"agent-7","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-2","actionAccepted":true}}
+{"n":90,"seq":13,"t":1286,"actor":"agent-5","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":91,"seq":13,"t":1286,"actor":"agent-6","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":92,"seq":13,"t":1286,"actor":"agent-7","kind":"score","data":{"value":5.0,"rank":9,"units":5}}
+{"n":93,"seq":13,"t":1286,"actor":"agent-8","kind":"score","data":{"value":5.0,"rank":9,"units":5}}
+{"n":94,"seq":14,"t":1312,"actor":"agent-11","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-3","actionAccepted":true}}
+{"n":95,"seq":14,"t":1312,"actor":"agent-9","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":96,"seq":14,"t":1312,"actor":"agent-10","kind":"score","data":{"value":6.0,"rank":1,"units":6}}
+{"n":97,"seq":14,"t":1312,"actor":"agent-11","kind":"score","data":{"value":5.0,"rank":7,"units":5}}
+{"n":98,"seq":14,"t":1312,"actor":"agent-12","kind":"score","data":{"value":5.0,"rank":7,"units":5}}
+{"n":99,"seq":14,"t":1500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-0","title":"dispatch / team-1","columns":["job","status","worker"],"rows":[[0,"done","agent-4"],[1,"done","agent-3"],[2,"running","agent-3"],[3,"ready","-"]]}}
+{"n":100,"seq":14,"t":1750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-1","title":"dispatch / team-2","columns":["job","status","worker"],"rows":[[0,"done","agent-6"],[1,"done","agent-7"],[2,"running","agent-7"],[3,"ready","-"]]}}
+{"n":101,"seq":14,"t":2000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-2","title":"dispatch / team-3","columns":["job","status","worker"],"rows":[[0,"done","agent-10"],[1,"done","agent-9"],[2,"running","agent-11"],[3,"ready","-"]]}}
+{"n":102,"seq":14,"t":2250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch","title":"dispatch","columns":["team","points"],"rows":[["team-1",22],["team-2",22],["team-3",22]]}}
+{"n":103,"seq":14,"t":2414,"actor":"agent-3","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-1","actionAccepted":false}}
+{"n":104,"seq":14,"t":2414,"actor":"agent-1","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":105,"seq":14,"t":2414,"actor":"agent-2","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":106,"seq":14,"t":2414,"actor":"agent-3","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":107,"seq":14,"t":2414,"actor":"agent-4","kind":"score","data":{"value":7.0,"rank":4,"units":7}}
+{"n":108,"seq":14,"t":2428,"actor":"agent-7","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-2","actionAccepted":false}}
+{"n":109,"seq":14,"t":2428,"actor":"agent-5","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":110,"seq":14,"t":2428,"actor":"agent-6","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":111,"seq":14,"t":2428,"actor":"agent-7","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":112,"seq":14,"t":2428,"actor":"agent-8","kind":"score","data":{"value":7.0,"rank":7,"units":7}}
+{"n":113,"seq":14,"t":2454,"actor":"agent-11","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-3","actionAccepted":false}}
+{"n":114,"seq":14,"t":2454,"actor":"agent-9","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":115,"seq":14,"t":2454,"actor":"agent-10","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":116,"seq":14,"t":2454,"actor":"agent-11","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":117,"seq":14,"t":2454,"actor":"agent-12","kind":"score","data":{"value":7.0,"rank":10,"units":7}}
+{"n":118,"seq":15,"t":2456,"actor":"agent-4","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-1","actionAccepted":true}}
+{"n":119,"seq":15,"t":2456,"actor":"agent-1","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":120,"seq":15,"t":2456,"actor":"agent-2","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":121,"seq":15,"t":2456,"actor":"agent-3","kind":"score","data":{"value":7.0,"rank":9,"units":7}}
+{"n":122,"seq":15,"t":2456,"actor":"agent-4","kind":"score","data":{"value":7.0,"rank":9,"units":7}}
+{"n":123,"seq":16,"t":2467,"actor":"agent-6","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-2","actionAccepted":true}}
+{"n":124,"seq":16,"t":2467,"actor":"agent-5","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":125,"seq":16,"t":2467,"actor":"agent-6","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":126,"seq":16,"t":2467,"actor":"agent-7","kind":"score","data":{"value":7.0,"rank":8,"units":7}}
+{"n":127,"seq":16,"t":2467,"actor":"agent-8","kind":"score","data":{"value":7.0,"rank":8,"units":7}}
+{"n":128,"seq":16,"t":2500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch","title":"dispatch","columns":["team","points"],"rows":[["team-1",30],["team-2",30],["team-3",31]]}}
+{"n":129,"seq":17,"t":2531,"actor":"agent-10","kind":"task.post","data":{"type":"dispatch","move":"start","group":"team-3","actionAccepted":true}}
+{"n":130,"seq":17,"t":2531,"actor":"agent-9","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":131,"seq":17,"t":2531,"actor":"agent-10","kind":"score","data":{"value":8.0,"rank":1,"units":8}}
+{"n":132,"seq":17,"t":2531,"actor":"agent-11","kind":"score","data":{"value":7.0,"rank":7,"units":7}}
+{"n":133,"seq":17,"t":2531,"actor":"agent-12","kind":"score","data":{"value":7.0,"rank":7,"units":7}}
+{"n":134,"seq":17,"t":2750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-0","title":"dispatch / team-1","columns":["job","status","worker"],"rows":[[0,"done","agent-4"],[1,"done","agent-3"],[2,"done","agent-3"],[3,"running","agent-4"]]}}
+{"n":135,"seq":17,"t":3000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-1","title":"dispatch / team-2","columns":["job","status","worker"],"rows":[[0,"done","agent-6"],[1,"done","agent-7"],[2,"done","agent-7"],[3,"running","agent-6"]]}}
+{"n":136,"seq":18,"t":3079,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":5},"reason":"start needs one item"}
+{"n":137,"seq":19,"t":3225,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":6},"reason":"start needs one item"}
+{"n":138,"seq":19,"t":3250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-2","title":"dispatch / team-3","columns":["job","status","worker"],"rows":[[0,"done","agent-10"],[1,"done","agent-9"],[2,"done","agent-11"],[3,"running","agent-10"]]}}
+{"n":139,"seq":20,"t":3348,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":7},"reason":"start needs one item"}
+{"n":140,"seq":21,"t":3482,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":8},"reason":"start needs one item"}
+{"n":141,"seq":21,"t":3500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch","title":"dispatch","columns":["team","points"],"rows":[["team-1",30],["team-2",30],["team-3",30]]}}
+{"n":142,"seq":21,"t":3598,"actor":"agent-4","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-1","actionAccepted":false}}
+{"n":143,"seq":21,"t":3598,"actor":"agent-1","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":144,"seq":21,"t":3598,"actor":"agent-2","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":145,"seq":21,"t":3598,"actor":"agent-3","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":146,"seq":21,"t":3598,"actor":"agent-4","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":147,"seq":21,"t":3609,"actor":"agent-6","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-2","actionAccepted":false}}
+{"n":148,"seq":21,"t":3609,"actor":"agent-5","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":149,"seq":21,"t":3609,"actor":"agent-6","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":150,"seq":21,"t":3609,"actor":"agent-7","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":151,"seq":21,"t":3609,"actor":"agent-8","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":152,"seq":22,"t":3613,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":9},"reason":"start needs one item"}
+{"n":153,"seq":22,"t":3673,"actor":"agent-10","kind":"task.post","data":{"type":"dispatch","move":"job completed","group":"team-3","actionAccepted":false}}
+{"n":154,"seq":22,"t":3673,"actor":"agent-9","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":155,"seq":22,"t":3673,"actor":"agent-10","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":156,"seq":22,"t":3673,"actor":"agent-11","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":157,"seq":22,"t":3673,"actor":"agent-12","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":158,"seq":23,"t":3741,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":10},"reason":"start needs one item"}
+{"n":159,"seq":23,"t":3750,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch","title":"dispatch","columns":["team","points"],"rows":[["team-1",44],["team-2",44],["team-3",44]]}}
+{"n":160,"seq":24,"t":3897,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":11},"reason":"start needs one item"}
+{"n":161,"seq":24,"t":4000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-0","title":"dispatch / team-1","columns":["job","status","worker"],"rows":[[0,"done","agent-4"],[1,"done","agent-3"],[2,"done","agent-3"],[3,"done","agent-4"]]}}
+{"n":162,"seq":25,"t":4047,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":12},"reason":"start needs one item"}
+{"n":163,"seq":26,"t":4149,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":13},"reason":"start needs one item"}
+{"n":164,"seq":26,"t":4250,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-1","title":"dispatch / team-2","columns":["job","status","worker"],"rows":[[0,"done","agent-6"],[1,"done","agent-7"],[2,"done","agent-7"],[3,"done","agent-6"]]}}
+{"n":165,"seq":27,"t":4251,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":14},"reason":"start needs one item"}
+{"n":166,"seq":28,"t":4367,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":15},"reason":"start needs one item"}
+{"n":167,"seq":29,"t":4442,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":16},"reason":"start needs one item"}
+{"n":168,"seq":29,"t":4500,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-2","title":"dispatch / team-3","columns":["job","status","worker"],"rows":[[0,"done","agent-10"],[1,"done","agent-9"],[2,"done","agent-11"],[3,"done","agent-10"]]}}
+{"n":169,"seq":30,"t":4549,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":17},"reason":"start needs one item"}
+{"n":170,"seq":31,"t":4702,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":18},"reason":"start needs one item"}
+{"n":171,"seq":32,"t":4789,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":19},"reason":"start needs one item"}
+{"n":172,"seq":33,"t":4884,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":20},"reason":"start needs one item"}
+{"n":173,"seq":34,"t":4983,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":21},"reason":"start needs one item"}
+{"n":174,"seq":35,"t":5133,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":22},"reason":"start needs one item"}
+{"n":175,"seq":36,"t":5261,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":23},"reason":"start needs one item"}
+{"n":176,"seq":37,"t":5378,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":24},"reason":"start needs one item"}
+{"n":177,"seq":38,"t":5481,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":25},"reason":"start needs one item"}
+{"n":178,"seq":39,"t":5576,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":26},"reason":"start needs one item"}
+{"n":179,"seq":40,"t":5695,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":27},"reason":"start needs one item"}
+{"n":180,"seq":41,"t":5812,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":28},"reason":"start needs one item"}
+{"n":181,"seq":42,"t":5968,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":29},"reason":"start needs one item"}
+{"n":182,"seq":43,"t":6124,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":30},"reason":"start needs one item"}
+{"n":183,"seq":44,"t":6261,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":31},"reason":"start needs one item"}
+{"n":184,"seq":45,"t":6370,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":32},"reason":"start needs one item"}
+{"n":185,"seq":46,"t":6516,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":33},"reason":"start needs one item"}
+{"n":186,"seq":47,"t":6623,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":34},"reason":"start needs one item"}
+{"n":187,"seq":48,"t":6729,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":35},"reason":"start needs one item"}
+{"n":188,"seq":49,"t":6805,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":36},"reason":"start needs one item"}
+{"n":189,"seq":50,"t":6922,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":37},"reason":"start needs one item"}
+{"n":190,"seq":51,"t":7046,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":38},"reason":"start needs one item"}
+{"n":191,"seq":52,"t":7149,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":39},"reason":"start needs one item"}
+{"n":192,"seq":53,"t":7260,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":40},"reason":"start needs one item"}
+{"n":193,"seq":54,"t":7370,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":41},"reason":"start needs one item"}
+{"n":194,"seq":55,"t":7459,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":42},"reason":"start needs one item"}
+{"n":195,"seq":56,"t":7547,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":43},"reason":"start needs one item"}
+{"n":196,"seq":57,"t":7658,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":44},"reason":"start needs one item"}
+{"n":197,"seq":58,"t":7756,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":45},"reason":"start needs one item"}
+{"n":198,"seq":59,"t":7895,"actor":"agent-12","kind":"task.refused","data":{"type":"start","why":"start needs one item","refusedSoFar":46},"reason":"start needs one item"}
+{"n":199,"seq":59,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch","title":"dispatch","columns":["team","points"],"rows":[["team-1",44],["team-2",44],["team-3",44]]}}
+{"n":200,"seq":59,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-0","title":"dispatch / team-1","columns":["job","status","worker"],"rows":[[0,"done","agent-4"],[1,"done","agent-3"],[2,"done","agent-3"],[3,"done","agent-4"]]}}
+{"n":201,"seq":59,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-1","title":"dispatch / team-2","columns":["job","status","worker"],"rows":[[0,"done","agent-6"],[1,"done","agent-7"],[2,"done","agent-7"],[3,"done","agent-6"]]}}
+{"n":202,"seq":59,"t":8000,"actor":"arena","kind":"task.frame","data":{"variant":"table","id":"dispatch-board-2","title":"dispatch / team-3","columns":["job","status","worker"],"rows":[[0,"done","agent-10"],[1,"done","agent-9"],[2,"done","agent-11"],[3,"done","agent-10"]]}}
+{"n":203,"seq":59,"t":8000,"actor":"agent-1","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":204,"seq":59,"t":8000,"actor":"agent-2","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":205,"seq":59,"t":8000,"actor":"agent-3","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":206,"seq":59,"t":8000,"actor":"agent-4","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":207,"seq":59,"t":8000,"actor":"agent-5","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":208,"seq":59,"t":8000,"actor":"agent-6","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":209,"seq":59,"t":8000,"actor":"agent-7","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":210,"seq":59,"t":8000,"actor":"agent-8","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":211,"seq":59,"t":8000,"actor":"agent-9","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":212,"seq":59,"t":8000,"actor":"agent-10","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":213,"seq":59,"t":8000,"actor":"agent-11","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":214,"seq":59,"t":8000,"actor":"agent-12","kind":"score","data":{"value":11.0,"rank":1,"units":11}}
+{"n":215,"seq":59,"t":8000,"actor":"arena","kind":"task.post","data":{"type":"close","move":"the game is closed: time limit","gameSeconds":8.0,"standings":[{"id":"agent-1","score":11.0,"rank":1},{"id":"agent-10","score":11.0,"rank":1},{"id":"agent-11","score":11.0,"rank":1},{"id":"agent-12","score":11.0,"rank":1},{"id":"agent-2","score":11.0,"rank":1},{"id":"agent-3","score":11.0,"rank":1},{"id":"agent-4","score":11.0,"rank":1},{"id":"agent-5","score":11.0,"rank":1},{"id":"agent-6","score":11.0,"rank":1},{"id":"agent-7","score":11.0,"rank":1}],"teams":{"team-1":44.0,"team-2":44.0,"team-3":44.0}}}

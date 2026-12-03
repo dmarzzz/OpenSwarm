@@ -1,0 +1,15 @@
+{
+ "agents": 12,
+ "channels": {
+  "messageBudget": 20,
+  "public": false,
+  "topology": "ring"
+ },
+ "durationS": 20,
+ "params": {
+  "combineShare": 0.35
+ },
+ "seed": "fixture-jobs-v1",
+ "task": "jobs",
+ "teams": "3x4"
+}

@@ -1,0 +1,7 @@
+openswarm run: ~/walkthrough/runs/walkthrough-20261021t060237z (rid 01M5EGVWBJYMKWRTK2HMH8DN0A)
+openswarm run: world server up, observer http://127.0.0.1:63132
+openswarm run: image <checkout>/.build/target/release/swarm (binary sha256:7de83a057f1614058321a83eeb741c0200a604dd7b634ba48d230953eb7087a4)
+openswarm run: 4 guests ready, probes: 0 passed, 57 skipped (56 process provider: no confinement, 1 no gateway in this run), 0 failed: opening the world
+openswarm run: closed: time limit
+~/walkthrough/runs/walkthrough-20261021t060237z
+ok: 4 agents (4 acted), closed: time limit, replay match, survivors 0, top agent-2; probes: 0 passed, 57 skipped (56 process provider: no confinement, 1 no gateway in this run), 0 failed

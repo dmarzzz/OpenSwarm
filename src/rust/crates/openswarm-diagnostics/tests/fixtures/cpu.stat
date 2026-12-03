@@ -1,0 +1,7 @@
+usage_usec 1500000
+user_usec 1200000
+system_usec 300000
+nr_periods 20
+nr_throttled 2
+throttled_usec 50000
+core_sched.force_idle_usec 0

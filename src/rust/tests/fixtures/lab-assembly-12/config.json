@@ -1,0 +1,15 @@
+{
+ "agents": 12,
+ "budget": {
+  "actions": 80,
+  "burst": 20,
+  "perSecond": 20
+ },
+ "durationS": 8,
+ "params": {
+  "items": 4
+ },
+ "seed": "fixture-assembly-v1",
+ "task": "assembly",
+ "teams": "3x4"
+}

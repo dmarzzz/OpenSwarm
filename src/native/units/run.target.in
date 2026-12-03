@@ -1,0 +1,8 @@
+# openswarm-@@RUN@@.target: starts every service of the run in dependency order. The nonroot
+# controller never starts units; the operator starts this target over the bootstrap identity.
+[Unit]
+Description=OpenSwarm run @@RUN@@ services
+Wants=@@WANTS@@
+
+[Install]
+WantedBy=multi-user.target

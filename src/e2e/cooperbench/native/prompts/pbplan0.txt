@@ -1,0 +1,5 @@
+**PIECES HANDED OUT IN ADVANCE**:
+* The work was divided before the start. The plan below names the pieces, the files each piece owns and how the pieces call each other. Agent-K does piece K and creates only the files of piece K. Do not create or edit another piece's files; write against their interfaces as the plan gives them.
+* There are no messages. The pieces are merged at the end, so follow the plan's file names and interfaces exactly.
+
+{plan}

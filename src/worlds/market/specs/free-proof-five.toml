@@ -1,0 +1,24 @@
+# market / free-proof-five: the lab arm "five" of stub2arm-1012.
+# Source: lab experiment stub2arm-1012, arm five, run r1; world config copied from that run's arena-config.json.
+# Lab arena task tasks/games/e2e-proof--market-5.json (built-in world)
+# Lab commit (run provenance harnessSha): 93b4cb3346d836c7c7811d58d2bd9142ddaacc3e
+# Same game also ran in: stub2arm-1012 arm "three" (3 agents) and the free-proof template
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "market-free-proof-five"
+
+[world]
+name = "market"
+seed = "e2e-proof-market"
+duration_s = 120
+standings_every_s = 10
+
+[agents]
+count = 5
+client = "scripted"
+policy = "greedy"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024

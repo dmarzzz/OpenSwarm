@@ -1,0 +1,33 @@
+# mapnet / agentcap-ceo: the lab arm "ceo" of agentcap-check.
+# Source: lab experiment agentcap-check, arm ceo, run r1; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:e2221c72e229e62e7ee796ea0ce92b16f21247a1b9e3cb15aba125e2f6ec10a2
+# Lab commit (run provenance harnessSha): cd061985a35f7dff18c5d3a4d421ab2bde440685
+# Lab result: combined score 40.92, map accuracy 58.68, route accuracy 23.17 (verdict fail)
+# agentcap-check tested the gateway allowance (USD 0.02 per agent), not the game; its bundle e2221c72... has the v2 task.py.
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "mapnet-agentcap-ceo"
+
+[world]
+name = "../world/task.py:MapNet"
+seed = "map-1"
+duration_s = 420
+standings_every_s = 15
+teams = "1x10"
+params = {towns = 200, regions = 5, roads = 320, crossRoads = 12, packets = 10, overlap = 2, splitPct = 15, questions = 20}
+budget = {actions = 60, perSecond = 1, burst = 4}
+channels = {inbox = 60, maxChars = 400, messageBudget = 100, topology = "hub"}
+
+[agents]
+count = 10
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

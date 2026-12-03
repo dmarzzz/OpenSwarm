@@ -1,0 +1,12 @@
+{
+  "mode": "openai",
+  "key_file": "/home/operator/.config/lab-keys/openai.key",
+  "models": [
+    "gpt-6-luna"
+  ],
+  "agent": {
+    "usd": 0.25,
+    "rpm": 30
+  },
+  "total_usd": 1.5
+}

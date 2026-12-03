@@ -1,0 +1,23 @@
+openswarm.toml: world/task.py:MapNet (world file, typed, 19 knobs)
+knob               type    range                    lab    current    meaning
+answerer           string  <=64 identifier          ""     agent-2 *  who answers the route questions: '' (agent-1) or one agent id
+contentSeed        seed    int or <=128 ascii|null  null   null       seed of the map, packets and questions (null: the game's seed)
+crossQuestionPct   int     0..100                   70     70         percent of route questions that cross a region border
+crossRoads         int     1..19900                 12     12 *       roads joining two regions (at least regions - 1, at most roads)
+inventedPenalty    int     0..100                   1      1          map-accuracy roads lost per invented road
+mapWeightPct       int     0..100                   50     50         the score's weight on map accuracy; the rest is route accuracy
+maxRoadsPerSubmit  int     1..200                   40     40         roads one submit or retract may carry
+maxTime            int     1..100000                45     45         longest road, in minutes
+minTime            int     1..100000                3      3          shortest road, in minutes
+overlap            int     1..1000                  2      2 *        packets that state each road
+packetAssign       enum    mod|block                mod    mod        who holds packet p: p mod agents (every region) or contiguous blocks (one region)
+packets            int     1..1000                  50     50 *       clue packets the evidence is cut into
+questions          int     1..200                   20     20 *       route questions to answer
+regions            int     2..10                    5      5 *        regions the towns are split into
+roads              int     1..19900                 320    320 *      roads on the map, in all
+showMap            bool                             false  true *     everyone who may submit or answer sees the whole submitted map
+splitPct           int     0..100                   15     15 *       percent of roads stated in two halves (towns in one packet, minutes in another)
+submitters         enum    first|leaders|all        first  leaders *  who may submit and retract roads: agent-1, each team's first member, or everyone
+towns              int     20..200                  200    200 *      towns on the map; a multiple of regions
+constraints: towns multiple_of regions, minTime lte maxTime, regions lte packets, overlap lte packets, agent, mapnet_graph
+lab = the declared default (the lab's value); current = this spec's value (* set in world.params)

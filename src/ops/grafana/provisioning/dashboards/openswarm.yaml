@@ -1,0 +1,11 @@
+apiVersion: 1
+providers:
+  - name: openswarm
+    folder: OpenSwarm
+    type: file
+    disableDeletion: true
+    allowUiUpdates: false
+    updateIntervalSeconds: 10
+    options:
+      # set by up.sh to this directory's ../dashboards
+      path: $OSG_DASHBOARDS

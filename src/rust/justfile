@@ -1,0 +1,134 @@
+# OpenSwarm task runner. `just -l` lists every recipe.
+#
+# This workspace is nested in the canonical repository (../..). Builds, the SDK
+# environment, caches and evidence live outside this tree: the environment below
+# defaults to the repository's .build/, .venv-rust-sdk/ and .runs/, and the
+# canonical gates (../../src/smithers/gate.py, `just` at the root) set the same
+# variables. Nothing here writes target/, .venv/ or output/ under src/rust.
+
+set shell := ["bash", "-euo", "pipefail", "-c"]
+
+repo := parent_directory(parent_directory(justfile_directory()))
+export CARGO_TARGET_DIR := env("CARGO_TARGET_DIR", repo / ".build" / "target")
+export OPENSWARM_DEV_ROOT := env("OPENSWARM_DEV_ROOT", justfile_directory())
+export UV_PROJECT_ENVIRONMENT := env("UV_PROJECT_ENVIRONMENT", repo / ".venv-rust-sdk")
+export OPENSWARM_PYTHON := env("OPENSWARM_PYTHON", UV_PROJECT_ENVIRONMENT / "bin" / "python")
+export UV_CACHE_DIR := env("UV_CACHE_DIR", repo / ".build" / "uv")
+export RUFF_CACHE_DIR := env("RUFF_CACHE_DIR", repo / ".build" / "ruff")
+export OPENSWARM_EVIDENCE_DIR := env("OPENSWARM_EVIDENCE_DIR", repo / ".runs" / "rust-migration" / "evidence" / datetime_utc("%Y%m%dT%H%M%SZ"))
+export PYTHONDONTWRITEBYTECODE := "1"
+# rustfmt's nightly channel: rustfmt-toolchain.toml [toolchain].channel; empty (and refused by fmt) when unpinned.
+rustfmt := shell("sed -n 's/^channel *= *\"\\(.*\\)\"/\\1/p' rustfmt-toolchain.toml 2>/dev/null | head -1 || true")
+need_rustfmt := "[ -n \"" + rustfmt + "\" ] || { echo 'rustfmt-toolchain.toml is missing its [toolchain].channel: the formatter pin is required' >&2; exit 1; }"
+sdk_python := "3.12.13"
+
+default:
+    @just -l
+
+# fmt + clippy + tests for what changed against main (falls back to everything)
+check-fast:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    base=$(git merge-base HEAD origin/main 2>/dev/null || git rev-list --max-parents=0 HEAD | tail -1)
+    # Paths relative to this directory (crates/..., bin/...), whatever the checkout's root: `git diff` alone names
+    # files from the repository root (src/rust/crates/...), which the filters below never matched, so a crate change
+    # only ran the fmt check. `ls-files` is already relative to the working directory.
+    changed=$( { git diff --name-only --relative "$base"; git diff --name-only --relative; git ls-files --others --exclude-standard; } | sort -u)
+    {{need_rustfmt}}
+    cargo +{{rustfmt}} fmt --all -- --check
+    if echo "$changed" | grep -qE '^(Cargo|bin/|crates/|guest/)'; then
+      pkgs=$(echo "$changed" | grep -oE '^(crates|guest|bin)/[^/]+' | sort -u | while read -r d; do
+        [ -f "$d/Cargo.toml" ] && sed -n 's/^name = "\(.*\)"/\1/p' "$d/Cargo.toml" | head -1; done | sed 's/^/-p /' | tr '\n' ' ')
+      if [ -z "$pkgs" ]; then pkgs="--workspace"; fi
+      cargo clippy $pkgs --all-targets --locked -- -D warnings
+      cargo nextest run $pkgs --locked --retries 0 --no-tests=pass
+    fi
+    if echo "$changed" | grep -qE '^(py/|pyproject)'; then just py-check; fi
+
+# everything CI runs
+check: fmt-check clippy test py-check lint-misc
+
+fmt:
+    {{need_rustfmt}}
+    cargo +{{rustfmt}} fmt --all
+    uv run --locked --python {{sdk_python}} ruff format py
+
+fmt-check:
+    {{need_rustfmt}}
+    cargo +{{rustfmt}} fmt --all -- --check
+
+clippy:
+    cargo clippy --workspace --all-targets --locked -- -D warnings
+
+# no retries: the first failure stands
+test:
+    cargo nextest run --workspace --locked --retries 0 --no-tests=pass
+
+# doctests (nextest does not run them) and rustdoc with warnings denied
+doc:
+    cargo test --locked --doc --workspace
+    RUSTDOCFLAGS="-D warnings" cargo doc --locked --workspace --no-deps
+
+py-check:
+    uv run --locked --python {{sdk_python}} ruff check py
+    uv run --locked --python {{sdk_python}} ruff format --check py
+    uv run --locked --python {{sdk_python}} pyright
+    uv run --locked --python {{sdk_python}} --all-packages pytest -q -ra -p no:cacheprovider
+
+# typos, licenses, bans and sources; advisories against the pinned database: `just rust-deny` at the root
+lint-misc:
+    typos
+    cargo deny --locked check licenses bans sources
+
+# end-to-end journeys against the built binary; evidence under $OPENSWARM_EVIDENCE_DIR/e2e/
+e2e *ARGS:
+    cargo build --release --locked -p openswarm -p swarm
+    uv run --locked --python {{sdk_python}} pytest -q -ra -p no:cacheprovider tests/e2e {{ARGS}}
+
+# one swarm run
+run SPEC *ARGS:
+    cargo run --release -p openswarm -- run {{SPEC}} {{ARGS}}
+
+# static guest binaries for linux (musl) on this machine's arch
+guest-bins ARCH=`uname -m | sed 's/arm64/aarch64/'`:
+    cargo zigbuild --release --target {{ARCH}}-unknown-linux-musl -p swarm-init -p swarm
+
+# the guest image for this machine's arch
+guest ARCH=`uname -m | sed 's/arm64/aarch64/'`: (guest-bins ARCH)
+    scripts/build-guest.sh {{ARCH}}
+
+bench *ARGS:
+    cargo run --release -p openswarm -- bench {{ARGS}}
+
+# regenerate every generated document from the built binary and the SDK, recapture the quickstart's output,
+# rebuild llms.txt, then check every document (links, anchors, index, commands, spec keys, snippets)
+docs: worlds-reference
+    cargo build --release -p openswarm
+    python3 -I scripts/cli-reference.py "$CARGO_TARGET_DIR/release/openswarm" > ../docs/reference/cli.md
+    cd {{repo}} && python3 -I src/docs/snippets/capture.py "$CARGO_TARGET_DIR/release/openswarm"
+    cd {{repo}} && python3 -I src/docs/snippets/capture.py --sync
+    cd {{repo}} && python3 -I src/docs/build-examples.py
+    cd {{repo}} && python3 -I src/docs/build-llms.py
+    cd {{repo}} && python3 -I src/docs/check.py
+
+# fail when any generated document or captured snippet is stale (CI)
+docs-check: worlds-reference-check
+    cargo build --release -p openswarm
+    python3 -I scripts/cli-reference.py "$CARGO_TARGET_DIR/release/openswarm" --check ../docs/reference/cli.md
+    cd {{repo}} && python3 -I src/docs/snippets/capture.py "$CARGO_TARGET_DIR/release/openswarm" --check
+    cd {{repo}} && python3 -I src/docs/build-examples.py --check
+    cd {{repo}} && python3 -I src/docs/build-llms.py --check
+    cd {{repo}} && python3 -I src/docs/check.py
+    python3 -I scripts/check-pins.py
+
+# the documentation as a navigable site (.build/book/book/index.html); needs mdbook and mdbook-mermaid
+book:
+    cd {{repo}} && python3 -I src/docs/build-book.py
+
+# regenerate the built-in worlds reference from the SDK's registry
+worlds-reference:
+    uv run --locked --all-packages python -IB scripts/worlds-reference.py > ../docs/reference/worlds.md
+
+# fail when the committed worlds reference is stale (CI)
+worlds-reference-check:
+    uv run --locked --all-packages python -IB scripts/worlds-reference.py --check ../docs/reference/worlds.md

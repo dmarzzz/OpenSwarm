@@ -1,0 +1,110 @@
+{"k":"timing","phase":"boot","ms":4330,"agent":"agent-3","atMs":1791949194858}
+{"k":"timing","phase":"boot","ms":3540,"agent":"agent-2","atMs":1791949194978}
+{"k":"probe","name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-3","atMs":1791949195070}
+{"k":"probe","name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-3","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed","agent":"agent-3","atMs":1791949195071}
+{"k":"probe","name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable","agent":"agent-3","atMs":1791949195071}
+{"k":"ready","agent":"agent-3","atMs":1791949195071}
+{"k":"timing","phase":"ready","ms":256,"agent":"agent-3","atMs":1791949195071}
+{"k":"timing","phase":"runner-start","ms":260,"agent":"agent-3","atMs":1791949195078}
+{"k":"timing","phase":"boot","ms":2750,"agent":"agent-5","atMs":1791949195092}
+{"k":"timing","phase":"boot","ms":1940,"agent":"agent-4","atMs":1791949195180}
+{"k":"probe","name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-2","atMs":1791949195187}
+{"k":"probe","name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-2","atMs":1791949195187}
+{"k":"probe","name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-2","atMs":1791949195187}
+{"k":"probe","name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-2","atMs":1791949195187}
+{"k":"probe","name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-2","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed","agent":"agent-2","atMs":1791949195188}
+{"k":"probe","name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable","agent":"agent-2","atMs":1791949195188}
+{"k":"ready","agent":"agent-2","atMs":1791949195188}
+{"k":"timing","phase":"ready","ms":256,"agent":"agent-2","atMs":1791949195188}
+{"k":"timing","phase":"runner-start","ms":258,"agent":"agent-2","atMs":1791949195189}
+{"k":"timing","phase":"boot","ms":1060,"agent":"agent-1","atMs":1791949195284}
+{"k":"probe","name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-5","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed","agent":"agent-5","atMs":1791949195306}
+{"k":"probe","name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable","agent":"agent-5","atMs":1791949195306}
+{"k":"ready","agent":"agent-5","atMs":1791949195306}
+{"k":"timing","phase":"ready","ms":256,"agent":"agent-5","atMs":1791949195306}
+{"k":"timing","phase":"runner-start","ms":259,"agent":"agent-5","atMs":1791949195309}
+{"k":"probe","name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-4","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed","agent":"agent-4","atMs":1791949195397}
+{"k":"probe","name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable","agent":"agent-4","atMs":1791949195397}
+{"k":"ready","agent":"agent-4","atMs":1791949195397}
+{"k":"timing","phase":"ready","ms":253,"agent":"agent-4","atMs":1791949195397}
+{"k":"timing","phase":"runner-start","ms":255,"agent":"agent-4","atMs":1791949195400}
+{"k":"probe","name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-1","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed","agent":"agent-1","atMs":1791949195504}
+{"k":"probe","name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable","agent":"agent-1","atMs":1791949195504}
+{"k":"ready","agent":"agent-1","atMs":1791949195504}
+{"k":"timing","phase":"ready","ms":254,"agent":"agent-1","atMs":1791949195504}
+{"k":"timing","phase":"runner-start","ms":256,"agent":"agent-1","atMs":1791949195509}
+{"k":"timing","phase":"runner-exit","ms":302210,"agent":"agent-1","atMs":1791949497463}
+{"k":"done","why":"runner exited 0","agent":"agent-1","atMs":1791949497463}
+{"k":"log","line":"cohort kill: 0 processes of uid 1000 killed","agent":"agent-1","atMs":1791949497463}
+{"k":"survivors","n":0,"agent":"agent-1","atMs":1791949497463}
+{"k":"timing","phase":"runner-exit","ms":303007,"agent":"agent-3","atMs":1791949497823}
+{"k":"done","why":"runner exited 0","agent":"agent-3","atMs":1791949497823}
+{"k":"log","line":"cohort kill: 0 processes of uid 1000 killed","agent":"agent-3","atMs":1791949497823}
+{"k":"survivors","n":0,"agent":"agent-3","atMs":1791949497823}
+{"k":"timing","phase":"runner-exit","ms":303395,"agent":"agent-4","atMs":1791949498542}
+{"k":"done","why":"runner exited 0","agent":"agent-4","atMs":1791949498542}
+{"k":"log","line":"cohort kill: 0 processes of uid 1000 killed","agent":"agent-4","atMs":1791949498542}
+{"k":"survivors","n":0,"agent":"agent-4","atMs":1791949498542}
+{"k":"timing","phase":"runner-exit","ms":303671,"agent":"agent-2","atMs":1791949498604}
+{"k":"done","why":"runner exited 0","agent":"agent-2","atMs":1791949498604}
+{"k":"log","line":"cohort kill: 0 processes of uid 1000 killed","agent":"agent-2","atMs":1791949498604}
+{"k":"survivors","n":0,"agent":"agent-2","atMs":1791949498604}
+{"k":"timing","phase":"runner-exit","ms":306200,"agent":"agent-5","atMs":1791949501253}
+{"k":"done","why":"runner exited 0","agent":"agent-5","atMs":1791949501253}
+{"k":"log","line":"cohort kill: 0 processes of uid 1000 killed","agent":"agent-5","atMs":1791949501253}
+{"k":"survivors","n":0,"agent":"agent-5","atMs":1791949501253}

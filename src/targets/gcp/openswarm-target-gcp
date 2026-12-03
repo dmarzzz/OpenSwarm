@@ -1,0 +1,404 @@
+#!/usr/bin/env python3
+"""OpenSwarm target plugin for Google Cloud (protocol `openswarm.target/1`): one Compute Engine VM per lease.
+
+OpenSwarm sends one JSON request on stdin and reads one JSON reply on stdout (src/docs/reference/target-plugins.md).
+Allowlist this file in `~/.config/openswarm/targets.toml` as `[targets.gcp]`; it drives the `gcloud` CLI with the
+credentials of the user running OpenSwarm (`gcloud auth login`, or a service account named by
+`GOOGLE_APPLICATION_CREDENTIALS` in `pass_env`). Settings come from `gcp.json` beside this file, then from
+`OPENSWARM_GCP_*` variables passed with `pass_env` (README.md).
+
+What a lease is, and why:
+
+- **KVM.** Firecracker needs `/dev/kvm`. A general-purpose VM gets it through nested virtualization
+  (`--enable-nested-virtualization`, Intel N2 by default); a `*-metal` machine type has it natively. The host reports
+  `/dev/kvm` on its serial console before `up` returns, and a lease without it is torn down and refused.
+- **The reviewed kernel.** OpenSwarm admits only kernels its admission policy lists (`6.8.0-142-generic` on
+  2026-10-15). Ubuntu on Compute Engine boots the `-gcp` flavour, so cloud-init installs the reviewed generic kernel,
+  makes it the default and reboots once; `up` returns when the serial console says `OSW-READY kernel=<release>
+  kvm=yes`. A baked image (`image` in gcp.json, or the plan's prebuilt kit image) already boots it.
+- **The TTL is the cloud's.** `--max-run-duration` with `--instance-termination-action=DELETE`: Compute Engine deletes
+  the VM when the lease ends, whether or not this laptop is on. `down` deletes it sooner and reads back a 404.
+- **The host key is read, not trusted on first use.** The guest agent publishes the VM's SSH host keys as guest
+  attributes; `up` reads `hostkeys/ssh-ed25519` over the authenticated Compute API and returns it for OpenSwarm to pin.
+- **SSH from one address.** A firewall rule per lease admits tcp/22 from the controller's /32 only, by network tag;
+  `status` re-pins it when the controller's address changed. Root takes only `root_public_key`; OS Login and
+  project-wide keys are off for the VM.
+- **Capacity.** `plan` and `up` walk the configured zones, then the machine types big enough for the need, and take
+  the first one that exists; a zone that is out of a machine type (`ZONE_RESOURCE_POOL_EXHAUSTED`, quota) moves on.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+LEASES = HERE / "leases"
+PROTOCOL = "openswarm.target/1"
+GCLOUD = os.environ.get("OPENSWARM_GCP_GCLOUD", "gcloud")
+
+# Intel machine types that run nested virtualization, smallest first, (name, vCPUs, MiB). Metal types have KVM natively.
+NESTED = [
+    ("n2-standard-16", 16, 64 * 1024), ("n2-standard-32", 32, 128 * 1024), ("n2-standard-48", 48, 192 * 1024),
+    ("n2-standard-64", 64, 256 * 1024), ("n2-standard-80", 80, 320 * 1024), ("n2-highmem-96", 96, 768 * 1024),
+    ("n2-standard-128", 128, 512 * 1024),
+]
+METAL = [("c3-standard-192-metal", 192, 768 * 1024), ("c3-highmem-192-metal", 192, 1536 * 1024)]
+DEFAULTS = {
+    "project": None,
+    "zones": ["us-central1-a", "us-central1-b", "us-central1-c", "us-west1-a", "us-west1-b", "us-east1-b"],
+    "machine": "nested",               # nested | metal | an explicit machine type
+    "image": None,                     # a baked image (projects/P/global/images/I); else Ubuntu 24.04 + the kernel
+    "image_family": "ubuntu-2404-lts-amd64",
+    "image_project": "ubuntu-os-cloud",
+    "kernel": "6.8.0-142-generic",     # the reviewed release OpenSwarm admits (native-fixture/policy.example.json)
+    "network": "default",
+    "disk_type": "pd-ssd",
+    "ready_timeout_s": 900,
+}
+TRANSIENT = ("ZONE_RESOURCE_POOL_EXHAUSTED", "does not have enough resources", "QUOTA_EXCEEDED", "Quota '",
+             "is not available in zone", "does not exist in zone", "not supported in zone", "Invalid value for field 'resource.machineType'")
+
+
+def settings(environ=os.environ):
+    s = dict(DEFAULTS)
+    f = HERE / "gcp.json"
+    if f.is_file():
+        s.update(json.loads(f.read_text()))
+    for key in DEFAULTS:
+        v = environ.get(f"OPENSWARM_GCP_{key.upper()}")
+        if v:
+            s[key] = v.split(",") if key == "zones" else (int(v) if key == "ready_timeout_s" else v)
+    if not s["project"]:
+        s["project"] = environ.get("CLOUDSDK_CORE_PROJECT") or gcloud_out(["config", "get-value", "project"]).strip()
+    if not s["project"]:
+        raise ValueError("no GCP project: set project in gcp.json or OPENSWARM_GCP_PROJECT (pass_env)")
+    return s
+
+
+def gcloud(args, check=True):
+    """Run gcloud; JSON on stdout when --format=json; its messages go to our stderr (OpenSwarm logs them)."""
+    out = subprocess.run([GCLOUD, *args, "--quiet"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    sys.stderr.write(out.stderr[-4000:])
+    if check and out.returncode != 0:
+        raise GcloudError(out.stderr.strip()[-1500:] or f"gcloud exited {out.returncode}")
+    return out
+
+
+def gcloud_out(args):
+    return gcloud(args, check=False).stdout
+
+
+class GcloudError(RuntimeError):
+    pass
+
+
+def candidates(need, s):
+    vcpus, mib = int(need.get("vcpus", 0)), int(need.get("memory_mib", 0))
+    machine = s["machine"]
+    table = METAL if machine == "metal" else NESTED if machine == "nested" else None
+    if table is None:
+        return [machine]
+    fit = [name for name, v, m in table if v >= vcpus and m >= mib]
+    if not fit:
+        raise ValueError(f"no {machine} machine type has {vcpus} vCPUs and {mib} MiB")
+    return fit
+
+
+def baked_image(kit, s):
+    """A baked image holding this kit (`bake`): named osw-kit-<source 12>-<digest 12>, its description the JSON
+    {"source": ..., "digest": ...} with both in full. None when the project has none for these kit sources."""
+    source = (kit or {}).get("source")
+    if not isinstance(source, str) or not re.fullmatch(r"[0-9a-f]{12,64}", source):
+        return None
+    out = gcloud(["compute", "images", "list", "--project", s["project"], "--no-standard-images",
+                  f"--filter=name~^osw-kit-{source[:12]}-", "--sort-by=~creationTimestamp", "--format=json"], check=False)
+    for img in json.loads(out.stdout or "[]") if out.returncode == 0 else []:
+        try:
+            meta = json.loads(img.get("description") or "{}")
+        except ValueError:
+            continue
+        if meta.get("source") == source and re.fullmatch(r"[0-9a-f]{64}", str(meta.get("digest"))) \
+                and img.get("status", "READY") == "READY":
+            want = (kit or {}).get("digest")
+            if want and want != meta["digest"]:
+                continue
+            return {"image": f"projects/{s['project']}/global/images/{img['name']}", "digest": meta["digest"],
+                    "source": source}
+    return None
+
+
+def lease_dir(lease):
+    if not isinstance(lease, str) or not re.fullmatch(r"[a-z][a-z0-9-]{1,30}", lease):
+        raise ValueError("bad lease id")
+    return LEASES / lease
+
+
+def cloud_init(root_key, kernel):
+    """Root's key only; the reviewed kernel installed and made the default, one reboot; a per-boot line on ttyS0."""
+    ready = f"""#!/bin/sh
+k=$(uname -r); kvm=no; [ -c /dev/kvm ] && kvm=yes
+echo "OSW-READY kernel=$k kvm=$kvm" > /dev/ttyS0
+"""
+    return "#cloud-config\n" + json.dumps({
+        "disable_root": False,
+        "ssh_pwauth": False,
+        "users": [{"name": "root", "ssh_authorized_keys": [root_key]}],
+        "write_files": [
+            {"path": "/var/lib/cloud/scripts/per-boot/osw-ready.sh", "permissions": "0755", "content": ready},
+            {"path": "/etc/ssh/sshd_config.d/10-openswarm.conf", "permissions": "0644",
+             "content": "PermitRootLogin prohibit-password\nPasswordAuthentication no\n"},
+        ],
+        "runcmd": [
+            ["sh", "-c", f"""set -e
+if [ "$(uname -r)" != "{kernel}" ]; then
+  echo "OSW-KERNEL installing {kernel}" > /dev/ttyS0
+  DEBIAN_FRONTEND=noninteractive apt-get update -q
+  DEBIAN_FRONTEND=noninteractive apt-get install -y -q linux-image-{kernel} linux-modules-{kernel} || {{ echo "OSW-FAILED kernel {kernel} not installable" > /dev/ttyS0; exit 1; }}
+  sed -i 's/^GRUB_DEFAULT=.*/GRUB_DEFAULT="Advanced options for Ubuntu>Ubuntu, with Linux {kernel}"/' /etc/default/grub
+  [ -f /etc/default/grub.d/50-cloudimg-settings.cfg ] && sed -i 's/^GRUB_DEFAULT=.*//' /etc/default/grub.d/*.cfg || true
+  update-grub
+  reboot
+fi"""],
+        ],
+    })
+
+
+def wait_ready(name, zone, s, kernel):
+    """Poll the serial console until the host says it booted the reviewed kernel (and whether /dev/kvm exists)."""
+    deadline = time.time() + int(s["ready_timeout_s"])
+    start = 0
+    seen = ""
+    while time.time() < deadline:
+        out = gcloud(["compute", "instances", "get-serial-port-output", name, "--project", s["project"],
+                      "--zone", zone, "--start", str(start), "--format=json"], check=False)
+        if out.returncode == 0 and out.stdout.strip():
+            doc = json.loads(out.stdout)
+            seen += doc.get("contents", "")
+            start = int(doc.get("next", start))
+            failed = re.search(r"OSW-FAILED ([^\r\n]*)", seen)
+            if failed:
+                raise RuntimeError(f"host setup failed: {failed.group(1)}")
+            for m in re.finditer(r"OSW-READY kernel=(\S+) kvm=(\w+)", seen):
+                if m.group(1) == kernel:
+                    if m.group(2) != "yes":
+                        raise RuntimeError(f"no /dev/kvm on {name} (machine type without nested virtualization?)")
+                    return
+        time.sleep(5)
+    raise TimeoutError(f"{name} did not report OSW-READY kernel={kernel} within {s['ready_timeout_s']} s")
+
+
+def host_key(name, zone, s):
+    deadline = time.time() + 300
+    while time.time() < deadline:
+        out = gcloud(["compute", "instances", "get-guest-attributes", name, "--project", s["project"], "--zone", zone,
+                      "--query-path=hostkeys/", "--format=json"], check=False)
+        if out.returncode == 0:
+            for a in json.loads(out.stdout or "[]"):
+                if a.get("key") == "ssh-ed25519":
+                    # the attribute's value is the key's base64 (some agents prefix the type): pin type + base64
+                    return "ssh-ed25519 " + a["value"].split()[-1]
+        time.sleep(5)
+    raise TimeoutError(f"{name} published no ssh-ed25519 host key (guest attributes)")
+
+
+def controller_cidr(cidr):
+    if cidr in (None, "auto"):
+        cidr = urllib.request.urlopen("https://api.ipify.org", timeout=20).read().decode().strip() + "/32"
+    if not re.fullmatch(r"\d{1,3}(\.\d{1,3}){3}/32", cidr):
+        raise ValueError("ssh_cidr must be one IPv4 /32")
+    return cidr
+
+
+def up(req):
+    s = settings()
+    lease = req["lease"]
+    d = lease_dir(lease)
+    d.mkdir(parents=True, exist_ok=False, mode=0o700)
+    ttl = int(req["ttl_s"])
+    name, tag = f"osw-{lease}", f"osw-{lease}"
+    cidr = controller_cidr(req.get("ssh_cidr", "auto"))
+    baked = baked_image((req.get("need") or {}).get("kit"), s)
+    image = baked["image"] if baked else s["image"]
+    kernel = s["kernel"]
+    (d / "user-data").write_text(cloud_init(req["root_public_key"], kernel))
+    gcloud(["compute", "firewall-rules", "create", tag, "--project", s["project"], "--network", s["network"],
+            "--direction", "INGRESS", "--allow", "tcp:22", "--source-ranges", cidr, "--target-tags", tag,
+            "--format=json"])
+    record = {"name": name, "firewall": tag, "project": s["project"], "zone": None, "machine": None,
+              "expires_at": time.time() + ttl, "tried": []}
+    (d / "lease.json").write_text(json.dumps(record))
+    disk_gib = max(int((req.get("need") or {}).get("disk_gib", 100)), 50)
+    for machine in candidates(req.get("need") or {}, s):
+        for zone in s["zones"]:
+            args = ["compute", "instances", "create", name, "--project", s["project"], "--zone", zone,
+                    "--machine-type", machine, "--network", s["network"], "--tags", tag,
+                    "--boot-disk-size", f"{disk_gib}GB", "--boot-disk-type", s["disk_type"],
+                    "--metadata-from-file", f"user-data={d / 'user-data'}",
+                    "--metadata", "enable-oslogin=FALSE,block-project-ssh-keys=TRUE,enable-guest-attributes=TRUE",
+                    "--labels", f"openswarm-lease={lease},openswarm-expires={int(record['expires_at'])}",
+                    "--max-run-duration", f"{ttl}s", "--instance-termination-action", "DELETE",
+                    "--format=json"]
+            args += ["--image", image] if image else ["--image-family", s["image_family"],
+                                                      "--image-project", s["image_project"]]
+            if not machine.endswith("-metal"):
+                args.append("--enable-nested-virtualization")
+            out = gcloud(args, check=False)
+            if out.returncode == 0:
+                record.update(zone=zone, machine=machine)
+                (d / "lease.json").write_text(json.dumps(record))
+                break
+            record["tried"].append({"zone": zone, "machine": machine, "why": out.stderr.strip()[-300:]})
+            (d / "lease.json").write_text(json.dumps(record))
+            if not any(t in out.stderr for t in TRANSIENT):
+                raise GcloudError(out.stderr.strip()[-1500:])
+        if record["zone"]:
+            break
+    if not record["zone"]:
+        delete_firewall(record)
+        raise RuntimeError(f"no capacity: {len(record['tried'])} zone/machine combinations refused "
+                           f"(last: {record['tried'][-1]['why'] if record['tried'] else 'none'})")
+    desc = json.loads(gcloud(["compute", "instances", "describe", name, "--project", s["project"], "--zone",
+                              record["zone"], "--format=json"]).stdout)
+    ip = desc["networkInterfaces"][0]["accessConfigs"][0]["natIP"]
+    try:
+        wait_ready(name, record["zone"], s, kernel)
+        key = host_key(name, record["zone"], s)
+    except Exception:
+        down({"lease": lease})
+        raise
+    record["ip"] = ip
+    (d / "lease.json").write_text(json.dumps(record))
+    return {"host": ip, "port": 22, "host_key": key, "expires_at": record["expires_at"],
+            "size": record["machine"], "region": record["zone"]}
+
+
+def read_lease(lease):
+    f = lease_dir(lease) / "lease.json"
+    return json.loads(f.read_text()) if f.is_file() else None
+
+
+def instance_state(r):
+    if not r.get("zone"):
+        return "gone"
+    out = gcloud(["compute", "instances", "describe", r["name"], "--project", r["project"], "--zone", r["zone"],
+                  "--format=value(status)"], check=False)
+    if out.returncode != 0:
+        return "gone" if re.search(r"was not found|notFound|404", out.stderr) else "unknown"
+    return {"RUNNING": "up", "PROVISIONING": "up", "STAGING": "up"}.get(out.stdout.strip(), "unknown")
+
+
+def delete_firewall(r):
+    gcloud(["compute", "firewall-rules", "delete", r["firewall"], "--project", r["project"]], check=False)
+
+
+def readback(r):
+    rows = []
+    if r.get("zone"):
+        out = gcloud(["compute", "instances", "describe", r["name"], "--project", r["project"], "--zone",
+                      r["zone"], "--format=value(name)"], check=False)
+        rows.append({"resource": f"instance/{r['zone']}/{r['name']}",
+                     "http_status": 404 if out.returncode != 0 and re.search(r"was not found|notFound", out.stderr)
+                     else 200})
+    out = gcloud(["compute", "firewall-rules", "describe", r["firewall"], "--project", r["project"],
+                  "--format=value(name)"], check=False)
+    rows.append({"resource": f"firewall/{r['firewall']}",
+                 "http_status": 404 if out.returncode != 0 and re.search(r"was not found|notFound", out.stderr)
+                 else 200})
+    return rows
+
+
+def down(req):
+    r = read_lease(req["lease"])
+    if r is None:
+        return {"verified": True, "readback": []}
+    if r.get("zone"):
+        gcloud(["compute", "instances", "delete", r["name"], "--project", r["project"], "--zone", r["zone"],
+                "--delete-disks=all"], check=False)
+    delete_firewall(r)
+    rows = readback(r)
+    return {"verified": all(x["http_status"] == 404 for x in rows), "readback": rows}
+
+
+def status(req):
+    r = read_lease(req["lease"])
+    if r is None:
+        return {"state": "unknown"}
+    state = instance_state(r)
+    if state == "up":
+        # re-pin SSH to the controller's current address (a laptop that changed networks keeps its run)
+        try:
+            gcloud(["compute", "firewall-rules", "update", r["firewall"], "--project", r["project"],
+                    "--source-ranges", controller_cidr(req.get("ssh_cidr", "auto"))], check=False)
+        except Exception as e:  # never fail a status over the re-pin
+            sys.stderr.write(f"re-pin: {e}\n")
+    return {"state": state}
+
+
+def plan(req):
+    s = settings()
+    need = req.get("need") or {}
+    machines = candidates(need, s)
+    reply = {"size": machines[0], "region": s["zones"][0], "alternatives": machines[1:4],
+             "zones": s["zones"], "kvm": "metal" if machines[0].endswith("-metal") else "nested virtualization",
+             "kernel": s["kernel"], "ttl": "Compute Engine deletes the VM at the TTL (max-run-duration)"}
+    if s["image"]:
+        reply["image"] = s["image"]
+    baked = baked_image(need.get("kit"), s)
+    if baked:
+        reply["kit"] = dict(baked, prebuilt=True)
+    return reply
+
+
+def bake(argv):
+    """`openswarm-target-gcp bake LEASE --source S --digest D`: the lease's VM, whose host built (and verified) that kit
+    under /var/cache/openswarm/kits, becomes an image later leases boot from (no kit build, no kernel reboot). The VM
+    is stopped for a consistent disk and stays a lease until `openswarm down`."""
+    import argparse
+    a = argparse.ArgumentParser(prog="openswarm-target-gcp bake")
+    a.add_argument("lease")
+    a.add_argument("--source", required=True, help="openswarm.lock kit.source (64 hex)")
+    a.add_argument("--digest", required=True, help="openswarm.lock kit.digest (64 hex)")
+    args = a.parse_args(argv)
+    if not (re.fullmatch(r"[0-9a-f]{64}", args.source) and re.fullmatch(r"[0-9a-f]{64}", args.digest)):
+        raise SystemExit("--source and --digest are 64 hex (openswarm.lock's kit)")
+    r = read_lease(args.lease)
+    if not r or not r.get("zone"):
+        raise SystemExit(f"no live lease {args.lease}")
+    name = f"osw-kit-{args.source[:12]}-{args.digest[:12]}"
+    gcloud(["compute", "instances", "stop", r["name"], "--project", r["project"], "--zone", r["zone"]])
+    gcloud(["compute", "images", "create", name, "--project", r["project"], "--source-disk", r["name"],
+            "--source-disk-zone", r["zone"], "--family", "openswarm-kit",
+            "--description", json.dumps({"source": args.source, "digest": args.digest}),
+            "--labels", "openswarm=kit"])
+    print(json.dumps({"ok": True, "image": f"projects/{r['project']}/global/images/{name}"}))
+    return 0
+
+
+def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "bake":
+        return bake(sys.argv[2:])
+    req = json.loads(sys.stdin.read())
+    try:
+        if req.get("protocol") != PROTOCOL:
+            raise ValueError("unknown protocol")
+        op = req.get("op")
+        handler = {"plan": plan, "up": up, "down": down, "status": status}.get(op)
+        if op == "list":
+            reply = {"leases": sorted(p.name for p in LEASES.glob("*"))} if LEASES.exists() else {"leases": []}
+        elif handler is None:
+            raise ValueError(f"unknown op {op}")
+        else:
+            reply = handler(req)
+    except Exception as error:  # the reply is the only channel back
+        print(json.dumps({"ok": False, "error": f"{type(error).__name__}: {error}"[:1500]}))
+        return 2
+    print(json.dumps(dict(reply, ok=True)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

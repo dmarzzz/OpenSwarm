@@ -1,0 +1,10 @@
+{
+  "api": 2,
+  "name": "pot",
+  "entry": "world:Pot",
+  "params": {
+    "endowment": {"type": "int", "default": 10, "min": 1, "max": 1000, "doc": "tokens each agent holds"},
+    "factor": {"type": "number", "default": 1.6, "min": 0, "max": 10, "doc": "the pot is multiplied by this"}
+  },
+  "constraints": []
+}

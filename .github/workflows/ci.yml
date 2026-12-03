@@ -1,0 +1,238 @@
+name: CI
+
+on:
+  push:
+    branches: [main, 'codex/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# Every Rust/SDK job runs the canonical gate runner (src/smithers/gate.py) so CI
+# uses the same commands, environment and output locations as `npm run check`
+# and `just <gate>`: builds under .build/, the SDK under .venv-rust-sdk/, evidence
+# under .runs/rust-migration/, nothing under src/. The pinned toolchain comes
+# from src/rust/rust-toolchain.toml; rustfmt from the channel pinned in
+# src/rust/rustfmt-toolchain.toml (a missing pin fails rust-fmt).
+env:
+  CARGO_NEXTEST_VERSION: '0.9.148'
+  CARGO_DENY_VERSION: '0.20.2'
+  TYPOS_VERSION: '1.51.1'
+
+jobs:
+  python:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ['3.12', '3.14']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        with:
+          version: '0.11.17'
+          python-version: ${{ matrix.python }}
+      - run: uv sync --locked
+      - run: uv run --locked ruff check src/openswarm tests
+      - run: uv run --locked pytest
+      - run: uv run --locked openswarm-legacy demo --agents 50 --seconds 3 --output .runs/ci-rehearsal
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: rehearsal-${{ matrix.os }}-${{ matrix.python }}
+          path: .runs/ci-rehearsal/
+          if-no-files-found: warn
+          retention-days: 14
+
+  # Formatting, Clippy, tests, doctests, rustdoc, cargo-deny and typos of the
+  # nested workspace. The macOS leg is a routine host check: no Apple
+  # Virtualization or KVM journey runs here (those are #[ignore]d and counted
+  # as not run in the receipts).
+  rust:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        with:
+          version: '0.11.17'
+          python-version: '3.12.13'
+      - name: Install the pinned toolchains
+        working-directory: src/rust
+        run: |
+          rustup show active-toolchain || rustup toolchain install
+          channel=$(sed -n 's/^channel *= *"\(.*\)"/\1/p' rustfmt-toolchain.toml | head -1)
+          test -n "$channel" || { echo "rustfmt-toolchain.toml has no channel: the formatter pin is required" >&2; exit 1; }
+          rustup toolchain install "$channel" --profile minimal --component rustfmt
+          cargo --version
+      - name: Install the pinned cargo tools
+        run: |
+          cargo install --locked "cargo-nextest@${CARGO_NEXTEST_VERSION}" "cargo-deny@${CARGO_DENY_VERSION}" "typos-cli@${TYPOS_VERSION}"
+      - run: python3 src/smithers/gate.py rust-fmt
+      - run: python3 src/smithers/gate.py rust-clippy
+      - run: python3 src/smithers/gate.py rust-test
+      - run: python3 src/smithers/gate.py rust-doctest
+      - run: python3 src/smithers/gate.py rust-doc
+      - run: python3 src/smithers/gate.py --fetch-advisory-db
+      - run: python3 src/smithers/gate.py rust-deny
+      - run: python3 src/smithers/gate.py typos
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: rust-receipts-${{ matrix.os }}
+          path: |
+            .flows/openswarm-evidence/
+            .runs/rust-migration/evidence/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+
+  # The Python SDK in its own environment (.venv-rust-sdk): Ruff, format, Pyright, pytest.
+  sdk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        with:
+          version: '0.11.17'
+          python-version: '3.12.13'
+      - run: python3 src/smithers/gate.py sdk-ruff
+      - run: python3 src/smithers/gate.py sdk-format
+      - run: python3 src/smithers/gate.py sdk-pyright
+      - run: python3 src/smithers/gate.py sdk-pytest
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: sdk-receipts
+          path: .flows/openswarm-evidence/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+
+  # src/rust is exactly the recorded donor snapshot plus the listed adaptations.
+  migration-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 src/smithers/gate.py migration-check
+
+  # Linux: release build, the unsandboxed trusted process rehearsals (3 and 50
+  # agents, mock gateway) and the installed-SDK smoke. Native (KVM) journeys
+  # are not part of routine CI; they run on the Linux admission host.
+  e2e-linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        with:
+          version: '0.11.17'
+          python-version: '3.12.13'
+      - name: Install the pinned toolchain
+        working-directory: src/rust
+        run: |
+          rustup show active-toolchain || rustup toolchain install
+          cargo --version
+      - run: python3 src/smithers/gate.py build-rust-sdk
+      - run: python3 src/smithers/gate.py integration-process
+      - run: python3 src/smithers/gate.py smoke-installed
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: e2e-linux-evidence
+          path: |
+            .flows/openswarm-evidence/
+            .runs/rust-migration/evidence/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+
+  # The canonical evidence target, no cache: every routine gate above plus the
+  # legacy ones, verified together into .flows/openswarm-evidence/verified.json.
+  # //:sdk-parity-reference needs the pinned lab reference, which CI does not have.
+  smithers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+        with:
+          version: '0.11.17'
+          python-version: '3.12'
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '26.4.0'
+      - name: Install the pinned toolchains
+        working-directory: src/rust
+        run: |
+          rustup show active-toolchain || rustup toolchain install
+          channel=$(sed -n 's/^channel *= *"\(.*\)"/\1/p' rustfmt-toolchain.toml | head -1)
+          test -n "$channel" || { echo "rustfmt-toolchain.toml has no channel: the formatter pin is required" >&2; exit 1; }
+          rustup toolchain install "$channel" --profile minimal --component rustfmt
+          uv python install 3.12.13
+          cargo --version
+      - name: Install the pinned cargo tools
+        run: |
+          cargo install --locked "cargo-nextest@${CARGO_NEXTEST_VERSION}" "cargo-deny@${CARGO_DENY_VERSION}" "typos-cli@${TYPOS_VERSION}"
+      - run: npm ci
+      - run: uv sync --locked
+      - run: python3 src/smithers/gate.py --fetch-advisory-db
+      - run: npm run check
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: smithers-evidence
+          path: |
+            .flows/openswarm-evidence/
+            .runs/rust-migration/evidence/
+            dist/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+
+  # The one required check: every job above succeeded.
+  ci-success:
+    if: always()
+    needs: [python, rust, sdk, migration-check, e2e-linux, smithers]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Every job succeeded
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          echo "$RESULTS"
+          echo "$RESULTS" | python3 -c '
+          import json, sys
+          needs = json.load(sys.stdin)
+          failed = sorted(name for name, job in needs.items() if job["result"] != "success")
+          if failed:
+              print("not successful: " + ", ".join(failed))
+              sys.exit(1)
+          print("all " + str(len(needs)) + " jobs succeeded")
+          '

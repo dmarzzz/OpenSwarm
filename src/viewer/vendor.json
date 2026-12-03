@@ -1,0 +1,166 @@
+{
+ "commit": "adb1e6ee04612baa2ea647dafc1d6dcff132c1e4",
+ "exclude": [
+  "web/proto/"
+ ],
+ "files": {
+  "tap/archiveproxy.py": {
+   "mode": "100644",
+   "sha256": "ceaa7882bbba5fc74e0f9f7f097f9a5889187c4f4d7951ec4fb2b64c89a8b99f",
+   "size": 6687
+  },
+  "tap/osviz.py": {
+   "mode": "100755",
+   "sha256": "dff94fb7b1825251484124391ae6b18a4871a881e74ef8d78ccf86d8807a74e1",
+   "size": 85588
+  },
+  "tap/v1proxy.py": {
+   "mode": "100644",
+   "sha256": "0678d6dd54ade5126dd29597bffa0154d12a003145614017a3d5d0650b5f5e1d",
+   "size": 4294
+  },
+  "web/app.js": {
+   "mode": "100644",
+   "sha256": "bbe84ed87100e56857f1f92d9b3f6a0e35750ca791aaca70cc9211135a4f37e8",
+   "size": 77536
+  },
+  "web/hud.js": {
+   "mode": "100644",
+   "sha256": "8fd4f4b156449d60860972ab5d736b93849ef8b3480d4e8e9be66f28bfe864a1",
+   "size": 26253
+  },
+  "web/index.html": {
+   "mode": "100644",
+   "sha256": "571eab425b03a20600936a5ca48b5cb6089a531d304c3e31b08e7cef9f27aab5",
+   "size": 5034
+  },
+  "web/nostage.js": {
+   "mode": "100644",
+   "sha256": "72d55d6a440350698201b18df4c6b13840b8f450e60e1cf3250de4a4d58436ac",
+   "size": 893
+  },
+  "web/stage.js": {
+   "mode": "100644",
+   "sha256": "ec25a881d520b195b09892636d6367ea9005fdbbb86f86eeac7149da10e99aa2",
+   "size": 39148
+  },
+  "web/style.css": {
+   "mode": "100644",
+   "sha256": "22b856b268fee261246f51c679ca6fd801801b4ef5f64310cba3600765d14f5a",
+   "size": 22269
+  },
+  "web/text.css": {
+   "mode": "100644",
+   "sha256": "cc9296f29f52a548c4375baecaf054da869456c89c841b867c393c54e2cf2502",
+   "size": 5461
+  },
+  "web/text.html": {
+   "mode": "100644",
+   "sha256": "bb2eaf6130016b5d1468cf30826e2c9d1ab5207ac8d28c194d1bf051f15c8aa9",
+   "size": 4281
+  },
+  "web/text.js": {
+   "mode": "100644",
+   "sha256": "5b55f6ac3a208304ff136aa141a06f50fbd6564791d1b3ec98843bff8bc4d084",
+   "size": 5203
+  },
+  "web/v1.js": {
+   "mode": "100644",
+   "sha256": "c42a0f47b0345a237b7b3c57b598473f718db4fce261d15c27a70a3feaf52758",
+   "size": 21114
+  },
+  "web/vendor/fonts/OFL-IBM-Plex.txt": {
+   "mode": "100644",
+   "sha256": "75bbaf6297cdb14f613e4a7344dbcb71d7b5383c5fed54d15ecce3189326f94a",
+   "size": 4348
+  },
+  "web/vendor/fonts/ibm-plex-mono-latin-400-normal.woff2": {
+   "mode": "100644",
+   "sha256": "3c5a451f9ec27a354b0c2bcca636c6ec17a651281aabf29f8427e210a1d31e85",
+   "size": 14812
+  },
+  "web/vendor/fonts/ibm-plex-mono-latin-500-normal.woff2": {
+   "mode": "100644",
+   "sha256": "756026ff72eb76fd971ac4b7504cec55eef62109d2684c2cad8da32170b80b37",
+   "size": 14988
+  },
+  "web/vendor/fonts/ibm-plex-sans-latin-600-normal.woff2": {
+   "mode": "100644",
+   "sha256": "31535a91ce3f6b8ed3ddedadab1e49957e2220263a640df1a3f14f6fdfe15eb6",
+   "size": 20356
+  },
+  "web/vendor/three/addons/controls/OrbitControls.js": {
+   "mode": "100644",
+   "sha256": "5a44a9e86a2a0fb11933eed69bc2cd33c76a496854c1aed6ed776efa87d7b064",
+   "size": 29868
+  },
+  "web/vendor/three/addons/postprocessing/EffectComposer.js": {
+   "mode": "100644",
+   "sha256": "d234e578618fa816955ebdc059c049c577e203e650e33cf22bde3f232c29e669",
+   "size": 4651
+  },
+  "web/vendor/three/addons/postprocessing/MaskPass.js": {
+   "mode": "100644",
+   "sha256": "328cf7db0da5d9be83ffe39d54b01d5ac1fddf108cc98182ddbb056f5c8b537f",
+   "size": 2231
+  },
+  "web/vendor/three/addons/postprocessing/OutputPass.js": {
+   "mode": "100644",
+   "sha256": "13817fc7a87f662d29d2c5e00f44d3a4588c9afac4a372de0cacb0e44e368ffd",
+   "size": 2398
+  },
+  "web/vendor/three/addons/postprocessing/Pass.js": {
+   "mode": "100644",
+   "sha256": "b3c6128340eaa37e40a6a2f1b738e894c855239417d50959759b34a2b5e89f92",
+   "size": 1706
+  },
+  "web/vendor/three/addons/postprocessing/RenderPass.js": {
+   "mode": "100644",
+   "sha256": "1c90c085312871c4bcdccfcf519499c6276dd503363fcf7cb7f703add45cf4a2",
+   "size": 1915
+  },
+  "web/vendor/three/addons/postprocessing/ShaderPass.js": {
+   "mode": "100644",
+   "sha256": "3b28a1ee27e0eb96c0eab137a1f442ccf127a926904eced2d51e125ec44af781",
+   "size": 1576
+  },
+  "web/vendor/three/addons/postprocessing/UnrealBloomPass.js": {
+   "mode": "100644",
+   "sha256": "8f09315c0cec117a0ca2494d3e3586035b3c4323d6dcb037537cc51b04c3cdba",
+   "size": 12406
+  },
+  "web/vendor/three/addons/renderers/CSS2DRenderer.js": {
+   "mode": "100644",
+   "sha256": "a4f0f79184c043f6b9d2654d8ba051e49a7d631d34e8f437c1804798a68c379f",
+   "size": 4407
+  },
+  "web/vendor/three/addons/shaders/CopyShader.js": {
+   "mode": "100644",
+   "sha256": "4e3346db194db56a596cd074e9bdb39fb5eb52040c333e0d29dc4eb1324d3b1d",
+   "size": 571
+  },
+  "web/vendor/three/addons/shaders/LuminosityHighPassShader.js": {
+   "mode": "100644",
+   "sha256": "3d841cc594a0c1767d1b0185720b32761a0133c5f1b70b56658e28f2fb9b7900",
+   "size": 1192
+  },
+  "web/vendor/three/addons/shaders/OutputShader.js": {
+   "mode": "100644",
+   "sha256": "53a52e430c27bc36ceaab8ae90a2b4af7b02672d7ee4b29d6ba3c28e09c92c2a",
+   "size": 1393
+  },
+  "web/vendor/three/three.module.js": {
+   "mode": "100644",
+   "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+   "size": 1272972
+  }
+ },
+ "path": "src/viewer",
+ "paths": [
+  "tap/osviz.py",
+  "tap/v1proxy.py",
+  "tap/archiveproxy.py",
+  "web"
+ ],
+ "repository": "openswarm-viewer"
+}

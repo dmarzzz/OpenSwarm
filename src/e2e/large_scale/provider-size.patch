@@ -1,0 +1,24 @@
+--- a/scripts/openswarm-target-do
++++ b/scripts/openswarm-target-do
+@@ -82 +82,2 @@
+-         ("g5_5-60vcpu-240gb-intel", 60, 240 * 1024, ("nyc3",))]
++         ("g5_5-60vcpu-240gb-intel", 60, 240 * 1024, ("nyc3",)),
++         ("m-48vcpu-384gb-intel", 48, 384 * 1024, ("sfo2", "sfo3", "lon1"))]
+@@ -86 +87,2 @@
+-            "m-32vcpu-256gb": 800, "c-60-intel": 750, "g5_5-60vcpu-240gb-intel": 4950}
++            "m-32vcpu-256gb": 800, "c-60-intel": 750, "g5_5-60vcpu-240gb-intel": 4950,
++            "m-48vcpu-384gb-intel": 1200}
+--- a/tests/test_openswarm_cloud.py
++++ b/tests/test_openswarm_cloud.py
+@@ -437,0 +438,11 @@
++
++    def test_large_coding_cohort_uses_384_gib_host(self):
++        # Current 43-worker 8-GiB kit plan, including VMMs, worlds and services.
++        code, plan = self.call(op="plan", need={"vcpus": 20, "memory_mib": 370496})
++        self.assertEqual(code, 0, plan)
++        self.assertEqual(plan["size"], "m-48vcpu-384gb-intel")
++        self.assertEqual(plan["disk_gib"], 1200)
++        self.assertEqual(plan["region"], "sfo2")
++        code, refused = self.call(op="plan", need={"vcpus": 20, "memory_mib": 400000})
++        self.assertEqual(code, 2, refused)
++        self.assertEqual(refused["code"], "too-large")

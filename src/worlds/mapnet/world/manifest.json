@@ -1,0 +1,173 @@
+{
+  "api": 2,
+  "constraints": [
+    {
+      "left": "towns",
+      "op": "multiple_of",
+      "right": "regions"
+    },
+    {
+      "left": "minTime",
+      "op": "lte",
+      "right": "maxTime"
+    },
+    {
+      "left": "regions",
+      "op": "lte",
+      "right": "packets"
+    },
+    {
+      "left": "overlap",
+      "op": "lte",
+      "right": "packets"
+    },
+    {
+      "op": "agent",
+      "param": "answerer"
+    },
+    {
+      "op": "mapnet_graph"
+    }
+  ],
+  "entry": "task:MapNet",
+  "name": "mapnet",
+  "params": {
+    "answerer": {
+      "charset": "identifier",
+      "default": "",
+      "doc": "who answers the route questions: '' (agent-1) or one agent id",
+      "maxLength": 64,
+      "type": "string"
+    },
+    "contentSeed": {
+      "charset": "ascii",
+      "default": null,
+      "doc": "seed of the map, packets and questions (null: the game's seed)",
+      "maxLength": 128,
+      "nullable": true,
+      "type": "seed"
+    },
+    "crossQuestionPct": {
+      "default": 70,
+      "doc": "percent of route questions that cross a region border",
+      "max": 100,
+      "min": 0,
+      "type": "int"
+    },
+    "crossRoads": {
+      "default": 12,
+      "doc": "roads joining two regions (at least regions - 1, at most roads)",
+      "max": 19900,
+      "min": 1,
+      "type": "int"
+    },
+    "inventedPenalty": {
+      "default": 1,
+      "doc": "map-accuracy roads lost per invented road",
+      "max": 100,
+      "min": 0,
+      "type": "int"
+    },
+    "mapWeightPct": {
+      "default": 50,
+      "doc": "the score's weight on map accuracy; the rest is route accuracy",
+      "max": 100,
+      "min": 0,
+      "type": "int"
+    },
+    "maxRoadsPerSubmit": {
+      "default": 40,
+      "doc": "roads one submit or retract may carry",
+      "max": 200,
+      "min": 1,
+      "type": "int"
+    },
+    "maxTime": {
+      "default": 45,
+      "doc": "longest road, in minutes",
+      "max": 100000,
+      "min": 1,
+      "type": "int"
+    },
+    "minTime": {
+      "default": 3,
+      "doc": "shortest road, in minutes",
+      "max": 100000,
+      "min": 1,
+      "type": "int"
+    },
+    "overlap": {
+      "default": 2,
+      "doc": "packets that state each road",
+      "max": 1000,
+      "min": 1,
+      "type": "int"
+    },
+    "packetAssign": {
+      "default": "mod",
+      "doc": "who holds packet p: p mod agents (every region) or contiguous blocks (one region)",
+      "type": "enum",
+      "values": [
+        "mod",
+        "block"
+      ]
+    },
+    "packets": {
+      "default": 50,
+      "doc": "clue packets the evidence is cut into",
+      "max": 1000,
+      "min": 1,
+      "type": "int"
+    },
+    "questions": {
+      "default": 20,
+      "doc": "route questions to answer",
+      "max": 200,
+      "min": 1,
+      "type": "int"
+    },
+    "regions": {
+      "default": 5,
+      "doc": "regions the towns are split into",
+      "max": 10,
+      "min": 2,
+      "type": "int"
+    },
+    "roads": {
+      "default": 320,
+      "doc": "roads on the map, in all",
+      "max": 19900,
+      "min": 1,
+      "type": "int"
+    },
+    "showMap": {
+      "default": false,
+      "doc": "everyone who may submit or answer sees the whole submitted map",
+      "type": "bool"
+    },
+    "splitPct": {
+      "default": 15,
+      "doc": "percent of roads stated in two halves (towns in one packet, minutes in another)",
+      "max": 100,
+      "min": 0,
+      "type": "int"
+    },
+    "submitters": {
+      "default": "first",
+      "doc": "who may submit and retract roads: agent-1, each team's first member, or everyone",
+      "type": "enum",
+      "values": [
+        "first",
+        "leaders",
+        "all"
+      ]
+    },
+    "towns": {
+      "default": 200,
+      "doc": "towns on the map; a multiple of regions",
+      "max": 200,
+      "min": 20,
+      "type": "int"
+    }
+  }
+}

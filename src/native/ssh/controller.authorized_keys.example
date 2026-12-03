@@ -1,0 +1,3 @@
+# /etc/openswarm/ssh/controller.authorized_keys (root:root 0644): the controller's public key with
+# every forwarding option refused. One key per operator workstation; the comment names it.
+restrict,pty ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExampleOnlyReplaceWithTheControllerKey000 controller@operator-workstation

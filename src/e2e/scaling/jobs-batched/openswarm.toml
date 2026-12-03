@@ -1,0 +1,24 @@
+# Scaling curve on the jobs world: how many correct jobs a team clears per minute as the team grows.
+# Every per-agent cap (submissions, actions, action rate) is set high so that time is the only limit.
+name = "scaling-jobs-batched"
+
+[world]
+name = "world/jobs_batched.py:Jobs"
+seed = 1
+duration_s = 180
+params = { jobsPerAgent = 60, openAtStart = 1.0, maxSubmissions = 100, boardShown = 16, leaseSeconds = 90 }
+budget = { actions = 400, perSecond = 2, burst = 4 }
+
+[agents]
+count = 32
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "openai"
+models = ["gpt-6-luna"]

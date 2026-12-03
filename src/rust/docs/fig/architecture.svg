@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="t d">
+<title id="t">OpenSwarm architecture, one box</title>
+<desc id="d">Each guest is a sandbox with its own kernel and no network. Its only way out is its own edge socket. The edge tags each request with the agent identity and routes /v1 calls to the gateway, which holds the provider key, and /world and /mcp calls to the world server, which runs the engine and talks to the world program over stdio. Facts come from root in each guest over a separate socket to the orchestrator. The observer API is loopback and read-only.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="tip"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="tipa"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#1f2328}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}.s{fill:#59636e;font-size:12px}.h{font-weight:600;font-size:15px}.cap{fill:#6e7781;font-size:13px;letter-spacing:1px}.box{fill:#ffffff;stroke:#1f2328;stroke-width:1.25}.gst{fill:#f6f8fa;stroke:#818b98;stroke-width:1.25}.trust{fill:#ffffff;stroke:#0a7a55;stroke-width:1.75}.pill{fill:#f6f8fa;stroke:#818b98}.host{fill:none;stroke:#818b98;stroke-dasharray:6 5;stroke-width:1.25}.w{stroke:#59636e;stroke-width:1.25;fill:none}.acc{stroke:#0a7a55;stroke-width:1.75;fill:none}.tip{fill:#59636e}.tipa{fill:#0a7a55}.x{stroke:#cf222e;stroke-width:2}text.f{fill:#6e7781}@media (prefers-color-scheme:dark){text{fill:#f0f6fc}.s,.cap{fill:#9198a1}.box{fill:#0d1117;stroke:#f0f6fc}.gst{fill:#151b23;stroke:#656c76}.trust{fill:#0d1117;stroke:#3fb98a}.pill{fill:#151b23;stroke:#656c76}.host{stroke:#656c76}.w{stroke:#9198a1}.acc{stroke:#3fb98a}.tip{fill:#9198a1}.tipa{fill:#3fb98a}.x{stroke:#f85149}text.f{fill:#9198a1}}</style>
+<text x="30" y="30" class="cap" text-anchor="start">GUESTS (UNTRUSTED)</text>
+<text x="262" y="30" class="cap" text-anchor="start">HOST</text>
+<rect x="250" y="42" width="570" height="496" rx="6" class="host"/>
+<rect x="30" y="60" width="190" height="100" rx="4" class="gst"/>
+<text x="42" y="82" class="h">guest 1</text>
+<text x="42" y="100" class="s">own kernel, no NIC</text>
+<text x="42" y="116" class="s">agent (uid agent)</text>
+<text x="42" y="132" class="s">swarm-init (root)</text>
+<rect x="270" y="72" width="122" height="26" rx="13" class="pill"/>
+<text x="331" y="90" class="m" text-anchor="middle">edge.sock/1</text>
+<path d="M220 85H268" class="w" marker-end="url(#ar)"/>
+<rect x="270" y="122" width="122" height="26" rx="13" class="pill"/>
+<text x="331" y="140" class="m" text-anchor="middle">facts.sock/1</text>
+<path d="M220 135H268" class="w" marker-end="url(#ar)"/>
+<rect x="30" y="190" width="190" height="100" rx="4" class="gst"/>
+<text x="42" y="212" class="h">guest 2</text>
+<text x="42" y="230" class="s">own kernel, no NIC</text>
+<text x="42" y="246" class="s">agent (uid agent)</text>
+<text x="42" y="262" class="s">swarm-init (root)</text>
+<rect x="270" y="202" width="122" height="26" rx="13" class="pill"/>
+<text x="331" y="220" class="m" text-anchor="middle">edge.sock/2</text>
+<path d="M220 215H268" class="w" marker-end="url(#ar)"/>
+<rect x="270" y="252" width="122" height="26" rx="13" class="pill"/>
+<text x="331" y="270" class="m" text-anchor="middle">facts.sock/2</text>
+<path d="M220 265H268" class="w" marker-end="url(#ar)"/>
+<rect x="30" y="400" width="190" height="100" rx="4" class="gst"/>
+<text x="42" y="422" class="h">guest N</text>
+<text x="42" y="440" class="s">own kernel, no NIC</text>
+<text x="42" y="456" class="s">agent (uid agent)</text>
+<text x="42" y="472" class="s">swarm-init (root)</text>
+<rect x="270" y="412" width="122" height="26" rx="13" class="pill"/>
+<text x="331" y="430" class="m" text-anchor="middle">edge.sock/N</text>
+<path d="M220 425H268" class="w" marker-end="url(#ar)"/>
+<rect x="270" y="462" width="122" height="26" rx="13" class="pill"/>
+<text x="331" y="480" class="m" text-anchor="middle">facts.sock/N</text>
+<path d="M220 475H268" class="w" marker-end="url(#ar)"/>
+<text x="125" y="335" class="h f" text-anchor="middle">⋮</text>
+<text x="331" y="335" class="h f" text-anchor="middle">⋮</text>
+<rect x="425" y="60" width="155" height="430" rx="4" class="trust"/>
+<text x="437" y="82" class="h">edge</text>
+<text x="437" y="100" class="s">one socket per agent</text>
+<text x="437" y="116" class="s">identity = the socket</text>
+<text x="437" y="132" class="s">drops X-OpenSwarm-*</text>
+<text x="437" y="148" class="s">adds tag + HMAC</text>
+<text x="437" y="164" class="s">per-agent limits</text>
+<path d="M392 85H423" class="w" marker-end="url(#ar)"/>
+<path d="M392 215H423" class="w" marker-end="url(#ar)"/>
+<path d="M392 425H423" class="w" marker-end="url(#ar)"/>
+<g>
+<path d="M392 135H408V514H423" class="w"/>
+<path d="M392 265H408V514H423" class="w"/>
+<path d="M392 475H408V514H423" class="w"/>
+</g>
+<rect x="425" y="498" width="380" height="32" rx="4" class="box"/>
+<text x="437" y="520" class="h"></text>
+<text x="437" y="519" class="h" text-anchor="start">orchestrator</text>
+<text x="537" y="519" class="m" text-anchor="start">openswarm run</text>
+<text x="795" y="519" class="s" text-anchor="end">probes · records · replay</text>
+<path d="M408 514H423" class="w" marker-end="url(#ar)"/>
+<rect x="645" y="60" width="160" height="90" rx="4" class="trust"/>
+<text x="657" y="82" class="h">gateway</text>
+<text x="657" y="100" class="s">holds the provider key</text>
+<text x="657" y="116" class="s">budgets · spend log</text>
+<text x="657" y="132" class="s">mock model</text>
+<path d="M580 105H643" class="w" marker-end="url(#ar)"/>
+<text x="612" y="98" class="m f" text-anchor="middle">/v1/*</text>
+<rect x="850" y="60" width="130" height="90" rx="4" class="box"/>
+<text x="862" y="82" class="h">provider API</text>
+<text x="862" y="100" class="s">allowlisted</text>
+<text x="862" y="116" class="s">HTTPS only</text>
+<path d="M805 105H848" class="acc" marker-end="url(#aa)"/>
+<rect x="645" y="190" width="160" height="110" rx="4" class="trust"/>
+<text x="657" y="212" class="h">world server</text>
+<text x="657" y="230" class="s">engine (pure, replayable)</text>
+<text x="657" y="246" class="s">sequencer · waits</text>
+<text x="657" y="262" class="s">input + event logs</text>
+<path d="M580 245H643" class="w" marker-end="url(#ar)"/>
+<text x="612" y="238" class="m f" text-anchor="middle">/world/*</text>
+<text x="612" y="262" class="m f" text-anchor="middle">/mcp</text>
+<rect x="645" y="350" width="160" height="80" rx="4" class="gst"/>
+<text x="657" y="372" class="h">world program</text>
+<text x="657" y="390" class="s">own sandbox</text>
+<text x="657" y="406" class="s">JSON lines on stdio</text>
+<path d="M725 300V348" class="w" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<rect x="850" y="205" width="130" height="80" rx="4" class="box"/>
+<text x="862" y="227" class="h">observer API</text>
+<text x="862" y="245" class="s">loopback</text>
+<text x="862" y="261" class="s">read-only</text>
+<path d="M805 245H848" class="w" marker-end="url(#ar)"/>
+<g>
+<path d="M32 524L44 536M44 524L32 536" class="x"/>
+</g>
+<text x="54" y="534" class="s f" text-anchor="start">no route out but the edge</text>
+</svg>

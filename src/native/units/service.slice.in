@@ -1,0 +1,14 @@
+# openswarm-@@RUN@@-@@SERVICE@@.slice: the dedicated cgroup of one service, with the caps the
+# deployment descriptor pins. Rendered from src/native/units/service.slice.in.
+[Unit]
+Description=OpenSwarm @@SERVICE@@ cgroup for run @@RUN@@
+Before=slices.target
+
+[Slice]
+MemoryAccounting=yes
+CPUAccounting=yes
+TasksAccounting=yes
+MemoryMax=@@MEMORY_MAX_MIB@@M
+MemorySwapMax=0
+CPUQuota=@@CPU_QUOTA_PERCENT@@%
+TasksMax=@@TASKS_MAX@@

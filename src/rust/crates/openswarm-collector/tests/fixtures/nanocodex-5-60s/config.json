@@ -1,0 +1,1 @@
+{"task":"commons","seed":3,"agents":["agent-1","agent-2","agent-3","agent-4","agent-5"],"channels":{"maxChars":200,"messageBudget":10,"public":true,"topology":"all"},"durationS":300.0,"standingsEveryS":10.0,"stubMoves":false,"policies":{"agent-1":"greedy","agent-2":"greedy","agent-3":"greedy","agent-4":"greedy","agent-5":"greedy"},"clock":{"epochMs":1791949189789}}

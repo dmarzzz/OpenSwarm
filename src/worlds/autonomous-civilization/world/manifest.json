@@ -1,0 +1,176 @@
+{
+  "api": 2,
+  "name": "autonomous-civilization",
+  "entry": "world:Civilization",
+  "params": {
+    "governmentAgent": {
+      "type": "string",
+      "default": "agent-1",
+      "maxLength": 32,
+      "charset": "ascii",
+      "doc": "the agent that governs; every other agent is a villager"
+    },
+    "mapSize": {
+      "type": "int",
+      "default": 32,
+      "min": 8,
+      "max": 128,
+      "doc": "the grid is mapSize x mapSize cells"
+    },
+    "tickS": {
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 30,
+      "doc": "game seconds per world tick: one cell of movement, one unit of work"
+    },
+    "governmentEveryS": {
+      "type": "int",
+      "default": 60,
+      "min": 5,
+      "max": 3600,
+      "doc": "seconds between government decision points and occupancy samples"
+    },
+    "reflectEveryS": {
+      "type": "int",
+      "default": 60,
+      "min": 5,
+      "max": 3600,
+      "doc": "seconds between periodic reflection decision points for villagers"
+    },
+    "shockKind": {
+      "type": "enum",
+      "default": "mine_depletion",
+      "values": [
+        "mine_depletion",
+        "food_shortage",
+        "none"
+      ],
+      "doc": "the external shock: the mine stops yielding, half the food reserve is lost, or none"
+    },
+    "shockAtS": {
+      "type": "int",
+      "default": 300,
+      "min": 0,
+      "max": 86400,
+      "doc": "game second of the shock (0: none)"
+    },
+    "startFood": {
+      "type": "int",
+      "default": 120,
+      "min": 0,
+      "max": 100000,
+      "doc": "food in the town reserve at the open"
+    },
+    "startWood": {
+      "type": "int",
+      "default": 40,
+      "min": 0,
+      "max": 100000,
+      "doc": "wood in the town reserve at the open"
+    },
+    "startOre": {
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 100000,
+      "doc": "ore in the town reserve at the open"
+    },
+    "skillPoints": {
+      "type": "int",
+      "default": 10,
+      "min": 1,
+      "max": 100,
+      "doc": "skill points each villager holds, allocated at random across the ten skills"
+    },
+    "capacity": {
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 64,
+      "doc": "workers a worksite holds without a crowding penalty"
+    },
+    "saturationPenaltyPct": {
+      "type": "int",
+      "default": 25,
+      "min": 0,
+      "max": 100,
+      "doc": "production every worker loses per worker over capacity, in percent"
+    },
+    "baseYield": {
+      "type": "int",
+      "default": 1,
+      "min": 0,
+      "max": 1000,
+      "doc": "units one tick of work yields before skill"
+    },
+    "priorityBonusPct": {
+      "type": "int",
+      "default": 25,
+      "min": 0,
+      "max": 200,
+      "doc": "production bonus at the site of the national priority, in percent"
+    },
+    "mealEveryS": {
+      "type": "int",
+      "default": 20,
+      "min": 1,
+      "max": 3600,
+      "doc": "seconds between a villager's meals (doubled under half rations)"
+    },
+    "mealFood": {
+      "type": "int",
+      "default": 4,
+      "min": 0,
+      "max": 1000,
+      "doc": "food one meal takes from the town reserve"
+    },
+    "energyMax": {
+      "type": "int",
+      "default": 100,
+      "min": 1,
+      "max": 1000,
+      "doc": "a villager's energy at the open and after a full rest"
+    },
+    "workEnergy": {
+      "type": "int",
+      "default": 2,
+      "min": 0,
+      "max": 100,
+      "doc": "energy one tick of work costs"
+    },
+    "moveEnergy": {
+      "type": "int",
+      "default": 1,
+      "min": 0,
+      "max": 100,
+      "doc": "energy one cell of movement costs"
+    },
+    "restEnergy": {
+      "type": "int",
+      "default": 5,
+      "min": 0,
+      "max": 100,
+      "doc": "energy one tick of rest restores"
+    },
+    "lowEnergy": {
+      "type": "int",
+      "default": 20,
+      "min": 0,
+      "max": 1000,
+      "doc": "under this energy a villager is tired: half yield, and a decision point"
+    },
+    "publicReserves": {
+      "type": "bool",
+      "default": true,
+      "doc": "whether villagers see the town's resource reserves"
+    }
+  },
+  "constraints": [
+    {
+      "op": "lte",
+      "left": "lowEnergy",
+      "right": "energyMax"
+    }
+  ]
+}

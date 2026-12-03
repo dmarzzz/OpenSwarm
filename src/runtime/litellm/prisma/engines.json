@@ -1,0 +1,26 @@
+[
+  {
+    "platform": "linux-arm64-openssl-3.0.x",
+    "binary": "query-engine",
+    "url": "https://binaries.prisma.sh/all_commits/ac9d7041ed77bcc8a8dbd2ab6616b39013829574/linux-arm64-openssl-3.0.x/query-engine.gz",
+    "sha256": "1e8d73d2e60673ba2244a4d125d1fc15ff74a6cd10a670ab8decbdca76e939ef"
+  },
+  {
+    "platform": "linux-arm64-openssl-3.0.x",
+    "binary": "schema-engine",
+    "url": "https://binaries.prisma.sh/all_commits/ac9d7041ed77bcc8a8dbd2ab6616b39013829574/linux-arm64-openssl-3.0.x/schema-engine.gz",
+    "sha256": "6460f2a4e9786c6fa396725cfbc7e509fbc23c16c300b9a4af4f172c4667d748"
+  },
+  {
+    "platform": "debian-openssl-3.0.x",
+    "binary": "query-engine",
+    "url": "https://binaries.prisma.sh/all_commits/ac9d7041ed77bcc8a8dbd2ab6616b39013829574/debian-openssl-3.0.x/query-engine.gz",
+    "sha256": "67f5accb19ac4f5c7ed7bf4cbbaae1131e8b457791d0d72df8bfa2f8b9b23a18"
+  },
+  {
+    "platform": "debian-openssl-3.0.x",
+    "binary": "schema-engine",
+    "url": "https://binaries.prisma.sh/all_commits/ac9d7041ed77bcc8a8dbd2ab6616b39013829574/debian-openssl-3.0.x/schema-engine.gz",
+    "sha256": "18d348d986b4e6d0682a5af00d8f1f7cd1380f110fe274bb8e773a78ed6cb40a"
+  }
+]

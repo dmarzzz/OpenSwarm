@@ -1,0 +1,22 @@
+{
+  "schema": "openswarm.play-record/1",
+  "agents": 9,
+  "seconds": 600.0,
+  "policy": "greedy",
+  "stepMs": 100,
+  "hashSeeds": [
+    0,
+    1
+  ],
+  "accepted": 317,
+  "refused": 0,
+  "gameMs": 5117,
+  "verdicts": {
+    "ok": true,
+    "determinism": true,
+    "replay": true,
+    "worldFailed": null
+  },
+  "openswarm": "0.1.0-dev.0 (ad2b810d3e73c84a95bfd4c23ecfd026fb788b76)",
+  "model": "scripted: no model, a simulated clock (play)"
+}

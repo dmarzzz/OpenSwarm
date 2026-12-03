@@ -1,0 +1,27 @@
+# The paths whose git object ids make a commit's kit source id (workflow.kit_source, build.rs, the deployment tooling
+# bake.py read this file at the commit). One path per line, relative to the repository; `#` lines are comments.
+# What enters a kit or what the kit's `openswarm` carries and uses on a run host: the Rust workspace's manifests,
+# toolchain pin, cargo config, crates, binaries, guest, Nix flake and SDK; the two image scripts; the worker
+# scripts with their pins; the registration profile and fixtures; the catalog worlds (the kit's `openswarm`
+# resolves catalog names from its carried copy on the run host). Not listed: the rest of src/host, which the
+# kit's `openswarm` carries but a run host never runs (the controller runs its own copy), and the workspace's
+# docs, README, examples, tests, other scripts and justfile (2026-10-15: a docs commit under src/rust
+# invalidated every baked image when the whole tree was the key). A path absent at the commit counts as empty.
+src/rust/Cargo.toml
+src/rust/Cargo.lock
+src/rust/rust-toolchain.toml
+src/rust/.config
+src/rust/bin
+src/rust/crates
+src/rust/guest
+src/rust/nix
+src/rust/py
+src/rust/pyproject.toml
+src/rust/uv.lock
+src/rust/scripts/build-guest.sh
+src/rust/scripts/build-rootfs.sh
+src/host/worker
+src/native
+src/native-fixture
+src/native-lifecycle-diagnostics
+src/worlds

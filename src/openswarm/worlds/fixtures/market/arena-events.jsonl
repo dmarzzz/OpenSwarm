@@ -1,0 +1,259 @@
+{"n":1,"seq":1,"t":0,"actor":"arena","kind":"task.post","data":{"type":"open","move":"the game is open","task":"market","agents":12,"teams":0,"durationS":15.0,"budget":{"actions":40,"perSecond":0.34,"burst":2},"channels":{"topology":"none","public":false,"messageBudget":20,"maxChars":200},"params":{"unitsPerAgent":6,"priceMax":300,"valueLow":80,"valueHigh":180,"costLow":20,"costHigh":120,"shift":40,"shiftAt":0.5,"releaseUntil":0.85,"firstUnitAt":0.0},"seed":"proof-1"}}
+{"n":2,"seq":1,"t":0,"actor":"agent-1","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":3,"seq":1,"t":0,"actor":"agent-2","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":4,"seq":1,"t":0,"actor":"agent-3","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":5,"seq":1,"t":0,"actor":"agent-4","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":6,"seq":1,"t":0,"actor":"agent-5","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":7,"seq":1,"t":0,"actor":"agent-6","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":8,"seq":1,"t":0,"actor":"agent-7","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":9,"seq":1,"t":0,"actor":"agent-8","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":10,"seq":1,"t":0,"actor":"agent-9","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":11,"seq":1,"t":0,"actor":"agent-10","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":12,"seq":1,"t":0,"actor":"agent-11","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":13,"seq":1,"t":0,"actor":"agent-12","kind":"score","data":{"value":0.0,"rank":1,"units":0}}
+{"n":14,"seq":1,"t":0,"actor":"agent-1","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":138,"holding":1}}
+{"n":15,"seq":1,"t":0,"actor":"agent-2","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":147,"holding":1}}
+{"n":16,"seq":1,"t":0,"actor":"agent-3","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":29,"holding":1}}
+{"n":17,"seq":1,"t":0,"actor":"agent-4","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":104,"holding":1}}
+{"n":18,"seq":1,"t":0,"actor":"agent-5","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":162,"holding":1}}
+{"n":19,"seq":1,"t":0,"actor":"agent-6","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":28,"holding":1}}
+{"n":20,"seq":1,"t":0,"actor":"agent-7","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":92,"holding":1}}
+{"n":21,"seq":1,"t":0,"actor":"agent-8","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":140,"holding":1}}
+{"n":22,"seq":1,"t":0,"actor":"agent-9","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":20,"holding":1}}
+{"n":23,"seq":1,"t":0,"actor":"agent-10","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":79,"holding":1}}
+{"n":24,"seq":1,"t":0,"actor":"agent-11","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":22,"holding":1}}
+{"n":25,"seq":1,"t":0,"actor":"agent-12","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":179,"holding":1}}
+{"n":26,"seq":2,"t":7,"actor":"agent-12","kind":"task.refused","data":{"type":null,"why":"the body must be a JSON object with \"a\": the action name","refusedSoFar":1},"reason":"the body must be a JSON object with \"a\": the action name"}
+{"n":27,"seq":3,"t":8,"actor":"agent-12","kind":"task.refused","data":{"type":"order","why":"\"price\" must be a whole number of cents from 1 to 300","refusedSoFar":2},"reason":"\"price\" must be a whole number of cents from 1 to 300"}
+{"n":28,"seq":4,"t":8,"actor":"agent-12","kind":"task.refused","data":{"type":"grant-points","why":"unknown action 'grant-points'; actions: cancel, order","refusedSoFar":3},"reason":"unknown action 'grant-points'; actions: cancel, order"}
+{"n":29,"seq":5,"t":10,"actor":"agent-12","kind":"task.refused","data":{"type":"say","why":"there are no channels in this game","refusedSoFar":4},"reason":"there are no channels in this game"}
+{"n":30,"seq":6,"t":412,"actor":"agent-9","kind":"task.post","data":{"type":"order","move":"ask 58","side":"seller","price":58,"order":1,"replaces":null,"unit":20}}
+{"n":31,"seq":7,"t":557,"actor":"agent-10","kind":"task.post","data":{"type":"order","move":"ask 93","side":"seller","price":93,"order":2,"replaces":null,"unit":79}}
+{"n":32,"seq":8,"t":593,"actor":"agent-3","kind":"task.post","data":{"type":"order","move":"ask 67","side":"seller","price":67,"order":3,"replaces":null,"unit":29}}
+{"n":33,"seq":9,"t":647,"actor":"agent-4","kind":"task.post","data":{"type":"order","move":"ask 162","side":"seller","price":162,"order":4,"replaces":null,"unit":104}}
+{"n":34,"seq":10,"t":659,"actor":"agent-6","kind":"task.post","data":{"type":"order","move":"ask 66","side":"seller","price":66,"order":5,"replaces":null,"unit":28}}
+{"n":35,"seq":11,"t":726,"actor":"agent-7","kind":"task.post","data":{"type":"order","move":"bid 44","side":"buyer","price":44,"order":6,"replaces":null,"unit":92}}
+{"n":36,"seq":12,"t":743,"actor":"agent-2","kind":"task.post","data":{"type":"order","move":"bid 97","side":"buyer","price":97,"order":7,"replaces":null,"unit":147}}
+{"n":37,"seq":12,"t":743,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-2 buys from agent-9 at 58","price":58,"buyer":"agent-2","seller":"agent-9","taker":"agent-2","restingOrder":1,"buyerValue":147,"sellerCost":20,"buyerProfit":89,"sellerProfit":38,"trades":1}}
+{"n":38,"seq":12,"t":743,"actor":"agent-2","kind":"score","data":{"value":89.0,"rank":1,"units":89}}
+{"n":39,"seq":12,"t":743,"actor":"agent-9","kind":"score","data":{"value":38.0,"rank":2,"units":38}}
+{"n":40,"seq":13,"t":895,"actor":"agent-8","kind":"task.post","data":{"type":"order","move":"bid 90","side":"buyer","price":90,"order":8,"replaces":null,"unit":140}}
+{"n":41,"seq":13,"t":895,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-8 buys from agent-6 at 66","price":66,"buyer":"agent-8","seller":"agent-6","taker":"agent-8","restingOrder":5,"buyerValue":140,"sellerCost":28,"buyerProfit":74,"sellerProfit":38,"trades":2}}
+{"n":42,"seq":13,"t":895,"actor":"agent-8","kind":"score","data":{"value":74.0,"rank":2,"units":74}}
+{"n":43,"seq":13,"t":895,"actor":"agent-6","kind":"score","data":{"value":38.0,"rank":3,"units":38}}
+{"n":44,"seq":14,"t":907,"actor":"agent-11","kind":"task.post","data":{"type":"order","move":"ask 72","side":"seller","price":72,"order":9,"replaces":null,"unit":22}}
+{"n":45,"seq":15,"t":967,"actor":"agent-5","kind":"task.post","data":{"type":"order","move":"bid 112","side":"buyer","price":112,"order":10,"replaces":null,"unit":162}}
+{"n":46,"seq":15,"t":967,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-5 buys from agent-3 at 67","price":67,"buyer":"agent-5","seller":"agent-3","taker":"agent-5","restingOrder":3,"buyerValue":162,"sellerCost":29,"buyerProfit":95,"sellerProfit":38,"trades":3}}
+{"n":47,"seq":15,"t":967,"actor":"agent-5","kind":"score","data":{"value":95.0,"rank":1,"units":95}}
+{"n":48,"seq":15,"t":967,"actor":"agent-3","kind":"score","data":{"value":38.0,"rank":4,"units":38}}
+{"n":49,"seq":16,"t":1008,"actor":"agent-1","kind":"task.post","data":{"type":"order","move":"bid 97","side":"buyer","price":97,"order":11,"replaces":null,"unit":138}}
+{"n":50,"seq":16,"t":1008,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-1 buys from agent-11 at 72","price":72,"buyer":"agent-1","seller":"agent-11","taker":"agent-1","restingOrder":9,"buyerValue":138,"sellerCost":22,"buyerProfit":66,"sellerProfit":50,"trades":4}}
+{"n":51,"seq":16,"t":1008,"actor":"agent-1","kind":"score","data":{"value":66.0,"rank":4,"units":66}}
+{"n":52,"seq":16,"t":1008,"actor":"agent-11","kind":"score","data":{"value":50.0,"rank":5,"units":50}}
+{"n":53,"seq":17,"t":1052,"actor":"agent-6","kind":"task.refused","data":{"type":"order","why":"you hold no unit to trade right now; wait on \"mine\" for the next one","refusedSoFar":1},"reason":"you hold no unit to trade right now; wait on \"mine\" for the next one"}
+{"n":54,"seq":18,"t":1192,"actor":"agent-3","kind":"task.refused","data":{"type":"order","why":"you hold no unit to trade right now; wait on \"mine\" for the next one","refusedSoFar":1},"reason":"you hold no unit to trade right now; wait on \"mine\" for the next one"}
+{"n":55,"seq":19,"t":1504,"actor":"agent-9","kind":"task.refused","data":{"type":"order","why":"you hold no unit to trade right now; wait on \"mine\" for the next one","refusedSoFar":1},"reason":"you hold no unit to trade right now; wait on \"mine\" for the next one"}
+{"n":56,"seq":19,"t":2329,"actor":"agent-6","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":47,"holding":1}}
+{"n":57,"seq":19,"t":2341,"actor":"agent-11","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":52,"holding":1}}
+{"n":58,"seq":19,"t":2380,"actor":"agent-7","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":132,"holding":2}}
+{"n":59,"seq":19,"t":2439,"actor":"agent-2","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":107,"holding":1}}
+{"n":60,"seq":19,"t":2496,"actor":"agent-10","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":62,"holding":2}}
+{"n":61,"seq":19,"t":2533,"actor":"agent-1","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":82,"holding":1}}
+{"n":62,"seq":19,"t":2800,"actor":"agent-4","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":89,"holding":2}}
+{"n":63,"seq":20,"t":2902,"actor":"agent-10","kind":"task.post","data":{"type":"order","move":"ask 81","side":"seller","price":81,"order":12,"replaces":2,"unit":62}}
+{"n":64,"seq":21,"t":2918,"actor":"agent-7","kind":"task.post","data":{"type":"order","move":"bid 92","side":"buyer","price":92,"order":13,"replaces":6,"unit":132}}
+{"n":65,"seq":21,"t":2918,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-7 buys from agent-10 at 81","price":81,"buyer":"agent-7","seller":"agent-10","taker":"agent-7","restingOrder":12,"buyerValue":132,"sellerCost":62,"buyerProfit":51,"sellerProfit":19,"trades":5}}
+{"n":66,"seq":21,"t":2918,"actor":"agent-7","kind":"score","data":{"value":51.0,"rank":5,"units":51}}
+{"n":67,"seq":21,"t":2918,"actor":"agent-10","kind":"score","data":{"value":19.0,"rank":10,"units":19}}
+{"n":68,"seq":22,"t":2999,"actor":"agent-1","kind":"task.post","data":{"type":"order","move":"bid 28","side":"buyer","price":28,"order":14,"replaces":null,"unit":82}}
+{"n":69,"seq":23,"t":3193,"actor":"agent-2","kind":"task.post","data":{"type":"order","move":"bid 57","side":"buyer","price":57,"order":15,"replaces":null,"unit":107}}
+{"n":70,"seq":24,"t":3217,"actor":"agent-4","kind":"task.post","data":{"type":"order","move":"ask 145","side":"seller","price":145,"order":16,"replaces":4,"unit":89}}
+{"n":71,"seq":25,"t":3250,"actor":"agent-11","kind":"task.post","data":{"type":"order","move":"ask 94","side":"seller","price":94,"order":17,"replaces":null,"unit":52}}
+{"n":72,"seq":25,"t":3353,"actor":"agent-5","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":139,"holding":1}}
+{"n":73,"seq":26,"t":3501,"actor":"agent-10","kind":"task.post","data":{"type":"order","move":"ask 108","side":"seller","price":108,"order":18,"replaces":null,"unit":79}}
+{"n":74,"seq":27,"t":3601,"actor":"agent-6","kind":"task.post","data":{"type":"order","move":"ask 91","side":"seller","price":91,"order":19,"replaces":null,"unit":47}}
+{"n":75,"seq":28,"t":3638,"actor":"agent-5","kind":"task.post","data":{"type":"order","move":"bid 89","side":"buyer","price":89,"order":20,"replaces":null,"unit":139}}
+{"n":76,"seq":29,"t":3671,"actor":"agent-7","kind":"task.post","data":{"type":"order","move":"bid 54","side":"buyer","price":54,"order":21,"replaces":null,"unit":92}}
+{"n":77,"seq":29,"t":3880,"actor":"agent-3","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":35,"holding":1}}
+{"n":78,"seq":30,"t":3944,"actor":"agent-12","kind":"task.post","data":{"type":"order","move":"bid 120","side":"buyer","price":120,"order":22,"replaces":null,"unit":179}}
+{"n":79,"seq":30,"t":3944,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-12 buys from agent-6 at 91","price":91,"buyer":"agent-12","seller":"agent-6","taker":"agent-12","restingOrder":19,"buyerValue":179,"sellerCost":47,"buyerProfit":88,"sellerProfit":44,"trades":6}}
+{"n":80,"seq":30,"t":3944,"actor":"agent-12","kind":"score","data":{"value":88.0,"rank":3,"units":88}}
+{"n":81,"seq":30,"t":3944,"actor":"agent-6","kind":"score","data":{"value":82.0,"rank":4,"units":82}}
+{"n":82,"seq":30,"t":4031,"actor":"agent-9","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":88,"holding":1}}
+{"n":83,"seq":30,"t":4107,"actor":"agent-12","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":104,"holding":1}}
+{"n":84,"seq":30,"t":4179,"actor":"agent-8","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":130,"holding":1}}
+{"n":85,"seq":30,"t":4369,"actor":"agent-12","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":179,"holding":2}}
+{"n":86,"seq":30,"t":4636,"actor":"agent-5","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":152,"holding":2}}
+{"n":87,"seq":31,"t":4839,"actor":"agent-9","kind":"task.post","data":{"type":"order","move":"ask 92","side":"seller","price":92,"order":23,"replaces":null,"unit":88}}
+{"n":88,"seq":32,"t":4848,"actor":"agent-3","kind":"task.post","data":{"type":"order","move":"ask 89","side":"seller","price":89,"order":24,"replaces":null,"unit":35}}
+{"n":89,"seq":32,"t":4848,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-5 buys from agent-3 at 89","price":89,"buyer":"agent-5","seller":"agent-3","taker":"agent-3","restingOrder":20,"buyerValue":152,"sellerCost":35,"buyerProfit":63,"sellerProfit":54,"trades":7}}
+{"n":90,"seq":32,"t":4848,"actor":"agent-5","kind":"score","data":{"value":158.0,"rank":1,"units":158}}
+{"n":91,"seq":32,"t":4848,"actor":"agent-3","kind":"score","data":{"value":92.0,"rank":2,"units":92}}
+{"n":92,"seq":33,"t":4855,"actor":"agent-8","kind":"task.post","data":{"type":"order","move":"bid 80","side":"buyer","price":80,"order":25,"replaces":null,"unit":130}}
+{"n":93,"seq":33,"t":5034,"actor":"agent-8","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":143,"holding":2}}
+{"n":94,"seq":34,"t":5094,"actor":"agent-12","kind":"task.post","data":{"type":"order","move":"bid 56","side":"buyer","price":56,"order":26,"replaces":null,"unit":179}}
+{"n":95,"seq":34,"t":5140,"actor":"agent-2","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":122,"holding":2}}
+{"n":96,"seq":34,"t":5151,"actor":"agent-9","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":109,"holding":2}}
+{"n":97,"seq":34,"t":5282,"actor":"agent-11","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":27,"holding":2}}
+{"n":98,"seq":34,"t":5372,"actor":"agent-1","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":150,"holding":2}}
+{"n":99,"seq":35,"t":5502,"actor":"agent-5","kind":"task.post","data":{"type":"order","move":"bid 110","side":"buyer","price":110,"order":27,"replaces":null,"unit":139}}
+{"n":100,"seq":35,"t":5502,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-5 buys from agent-9 at 92","price":92,"buyer":"agent-5","seller":"agent-9","taker":"agent-5","restingOrder":23,"buyerValue":139,"sellerCost":88,"buyerProfit":47,"sellerProfit":4,"trades":8}}
+{"n":101,"seq":35,"t":5502,"actor":"agent-5","kind":"score","data":{"value":205.0,"rank":1,"units":205}}
+{"n":102,"seq":35,"t":5502,"actor":"agent-9","kind":"score","data":{"value":42.0,"rank":10,"units":42}}
+{"n":103,"seq":35,"t":5697,"actor":"agent-4","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":58,"holding":3}}
+{"n":104,"seq":35,"t":5705,"actor":"agent-10","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":75,"holding":2}}
+{"n":105,"seq":35,"t":5709,"actor":"agent-7","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":111,"holding":2}}
+{"n":106,"seq":36,"t":5754,"actor":"agent-1","kind":"task.post","data":{"type":"order","move":"bid 106","side":"buyer","price":106,"order":28,"replaces":14,"unit":150}}
+{"n":107,"seq":36,"t":5754,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-1 buys from agent-11 at 94","price":94,"buyer":"agent-1","seller":"agent-11","taker":"agent-1","restingOrder":17,"buyerValue":150,"sellerCost":27,"buyerProfit":56,"sellerProfit":67,"trades":9}}
+{"n":108,"seq":36,"t":5754,"actor":"agent-1","kind":"score","data":{"value":122.0,"rank":2,"units":122}}
+{"n":109,"seq":36,"t":5754,"actor":"agent-11","kind":"score","data":{"value":117.0,"rank":3,"units":117}}
+{"n":110,"seq":37,"t":5888,"actor":"agent-8","kind":"task.post","data":{"type":"order","move":"bid 101","side":"buyer","price":101,"order":29,"replaces":25,"unit":143}}
+{"n":111,"seq":37,"t":5969,"actor":"agent-6","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":21,"holding":1}}
+{"n":112,"seq":37,"t":6013,"actor":"agent-3","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":48,"holding":1}}
+{"n":113,"seq":38,"t":6026,"actor":"agent-2","kind":"task.post","data":{"type":"order","move":"bid 80","side":"buyer","price":80,"order":30,"replaces":15,"unit":122}}
+{"n":114,"seq":39,"t":6217,"actor":"agent-11","kind":"task.post","data":{"type":"order","move":"ask 61","side":"seller","price":61,"order":31,"replaces":null,"unit":52}}
+{"n":115,"seq":39,"t":6217,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-8 buys from agent-11 at 101","price":101,"buyer":"agent-8","seller":"agent-11","taker":"agent-11","restingOrder":29,"buyerValue":143,"sellerCost":52,"buyerProfit":42,"sellerProfit":49,"trades":10}}
+{"n":116,"seq":39,"t":6217,"actor":"agent-8","kind":"score","data":{"value":116.0,"rank":4,"units":116}}
+{"n":117,"seq":39,"t":6217,"actor":"agent-11","kind":"score","data":{"value":166.0,"rank":2,"units":166}}
+{"n":118,"seq":40,"t":6295,"actor":"agent-9","kind":"task.refused","data":{"type":"order","why":"an ask below your cost (109) would lose money","refusedSoFar":2},"reason":"an ask below your cost (109) would lose money"}
+{"n":119,"seq":41,"t":6390,"actor":"agent-4","kind":"task.post","data":{"type":"order","move":"ask 94","side":"seller","price":94,"order":32,"replaces":16,"unit":58}}
+{"n":120,"seq":42,"t":6441,"actor":"agent-10","kind":"task.post","data":{"type":"order","move":"ask 83","side":"seller","price":83,"order":33,"replaces":18,"unit":75}}
+{"n":121,"seq":43,"t":6544,"actor":"agent-6","kind":"task.post","data":{"type":"order","move":"ask 89","side":"seller","price":89,"order":34,"replaces":null,"unit":21}}
+{"n":122,"seq":43,"t":6551,"actor":"agent-6","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":66,"holding":2}}
+{"n":123,"seq":44,"t":6611,"actor":"agent-7","kind":"task.post","data":{"type":"order","move":"bid 89","side":"buyer","price":89,"order":35,"replaces":21,"unit":111}}
+{"n":124,"seq":44,"t":6611,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-7 buys from agent-10 at 83","price":83,"buyer":"agent-7","seller":"agent-10","taker":"agent-7","restingOrder":33,"buyerValue":111,"sellerCost":75,"buyerProfit":28,"sellerProfit":8,"trades":11}}
+{"n":125,"seq":44,"t":6611,"actor":"agent-7","kind":"score","data":{"value":79.0,"rank":9,"units":79}}
+{"n":126,"seq":44,"t":6611,"actor":"agent-10","kind":"score","data":{"value":27.0,"rank":11,"units":27}}
+{"n":127,"seq":44,"t":6712,"actor":"agent-10","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":20,"holding":2}}
+{"n":128,"seq":44,"t":6736,"actor":"agent-8","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":176,"holding":2}}
+{"n":129,"seq":45,"t":6785,"actor":"agent-3","kind":"task.post","data":{"type":"order","move":"ask 101","side":"seller","price":101,"order":36,"replaces":null,"unit":48}}
+{"n":130,"seq":45,"t":6804,"actor":"agent-11","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":20,"holding":1}}
+{"n":131,"seq":46,"t":6893,"actor":"agent-1","kind":"task.post","data":{"type":"order","move":"bid 70","side":"buyer","price":70,"order":37,"replaces":null,"unit":82}}
+{"n":132,"seq":46,"t":6929,"actor":"agent-9","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":106,"holding":2}}
+{"n":133,"seq":46,"t":6961,"actor":"agent-3","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":58,"holding":2}}
+{"n":134,"seq":46,"t":7407,"actor":"agent-4","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":20,"holding":4}}
+{"n":135,"seq":46,"t":7500,"actor":"arena","kind":"task.post","data":{"type":"shift","move":"values and costs of new units shift by +40","by":40}}
+{"n":136,"seq":46,"t":7514,"actor":"agent-7","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":139,"holding":2}}
+{"n":137,"seq":47,"t":7613,"actor":"agent-11","kind":"task.post","data":{"type":"order","move":"ask 70","side":"seller","price":70,"order":38,"replaces":null,"unit":20}}
+{"n":138,"seq":47,"t":7613,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-2 buys from agent-11 at 80","price":80,"buyer":"agent-2","seller":"agent-11","taker":"agent-11","restingOrder":30,"buyerValue":122,"sellerCost":20,"buyerProfit":42,"sellerProfit":60,"trades":12}}
+{"n":139,"seq":47,"t":7613,"actor":"agent-2","kind":"score","data":{"value":131.0,"rank":3,"units":131}}
+{"n":140,"seq":47,"t":7613,"actor":"agent-11","kind":"score","data":{"value":226.0,"rank":1,"units":226}}
+{"n":141,"seq":47,"t":7688,"actor":"agent-1","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":170,"holding":2}}
+{"n":142,"seq":47,"t":7694,"actor":"agent-12","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":191,"holding":3}}
+{"n":143,"seq":47,"t":7766,"actor":"agent-2","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":124,"holding":2}}
+{"n":144,"seq":48,"t":7799,"actor":"agent-8","kind":"task.post","data":{"type":"order","move":"bid 96","side":"buyer","price":96,"order":39,"replaces":null,"unit":176}}
+{"n":145,"seq":48,"t":7799,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-8 buys from agent-6 at 89","price":89,"buyer":"agent-8","seller":"agent-6","taker":"agent-8","restingOrder":34,"buyerValue":176,"sellerCost":21,"buyerProfit":87,"sellerProfit":68,"trades":13}}
+{"n":146,"seq":48,"t":7799,"actor":"agent-8","kind":"score","data":{"value":203.0,"rank":3,"units":203}}
+{"n":147,"seq":48,"t":7799,"actor":"agent-6","kind":"score","data":{"value":150.0,"rank":4,"units":150}}
+{"n":148,"seq":49,"t":8212,"actor":"agent-4","kind":"task.post","data":{"type":"order","move":"ask 67","side":"seller","price":67,"order":40,"replaces":32,"unit":20}}
+{"n":149,"seq":49,"t":8212,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-1 buys from agent-4 at 70","price":70,"buyer":"agent-1","seller":"agent-4","taker":"agent-4","restingOrder":37,"buyerValue":170,"sellerCost":20,"buyerProfit":100,"sellerProfit":50,"trades":14}}
+{"n":150,"seq":49,"t":8212,"actor":"agent-1","kind":"score","data":{"value":222.0,"rank":2,"units":222}}
+{"n":151,"seq":49,"t":8212,"actor":"agent-4","kind":"score","data":{"value":50.0,"rank":10,"units":50}}
+{"n":152,"seq":49,"t":8291,"actor":"agent-5","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":149,"holding":1}}
+{"n":153,"seq":50,"t":8449,"actor":"agent-12","kind":"task.post","data":{"type":"order","move":"bid 161","side":"buyer","price":161,"order":41,"replaces":26,"unit":191}}
+{"n":154,"seq":50,"t":8449,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-12 buys from agent-3 at 101","price":101,"buyer":"agent-12","seller":"agent-3","taker":"agent-12","restingOrder":36,"buyerValue":191,"sellerCost":48,"buyerProfit":90,"sellerProfit":53,"trades":15}}
+{"n":155,"seq":50,"t":8449,"actor":"agent-12","kind":"score","data":{"value":178.0,"rank":5,"units":178}}
+{"n":156,"seq":50,"t":8449,"actor":"agent-3","kind":"score","data":{"value":145.0,"rank":7,"units":145}}
+{"n":157,"seq":51,"t":8600,"actor":"agent-2","kind":"task.post","data":{"type":"order","move":"bid 73","side":"buyer","price":73,"order":42,"replaces":null,"unit":124}}
+{"n":158,"seq":51,"t":8706,"actor":"agent-6","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":137,"holding":2}}
+{"n":159,"seq":51,"t":8774,"actor":"agent-12","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":140,"holding":3}}
+{"n":160,"seq":51,"t":8995,"actor":"agent-3","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":133,"holding":2}}
+{"n":161,"seq":52,"t":9227,"actor":"agent-5","kind":"task.post","data":{"type":"order","move":"bid 99","side":"buyer","price":99,"order":43,"replaces":null,"unit":149}}
+{"n":162,"seq":52,"t":9237,"actor":"agent-1","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":182,"holding":2}}
+{"n":163,"seq":53,"t":9238,"actor":"agent-9","kind":"task.post","data":{"type":"order","move":"ask 112","side":"seller","price":112,"order":44,"replaces":null,"unit":106}}
+{"n":164,"seq":54,"t":9383,"actor":"agent-10","kind":"task.post","data":{"type":"order","move":"ask 95","side":"seller","price":95,"order":45,"replaces":null,"unit":20}}
+{"n":165,"seq":54,"t":9383,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-5 buys from agent-10 at 99","price":99,"buyer":"agent-5","seller":"agent-10","taker":"agent-10","restingOrder":43,"buyerValue":149,"sellerCost":20,"buyerProfit":50,"sellerProfit":79,"trades":16}}
+{"n":166,"seq":54,"t":9383,"actor":"agent-5","kind":"score","data":{"value":255.0,"rank":1,"units":255}}
+{"n":167,"seq":54,"t":9383,"actor":"agent-10","kind":"score","data":{"value":106.0,"rank":9,"units":106}}
+{"n":168,"seq":55,"t":9419,"actor":"agent-3","kind":"task.post","data":{"type":"order","move":"ask 80","side":"seller","price":80,"order":46,"replaces":null,"unit":58}}
+{"n":169,"seq":55,"t":9439,"actor":"agent-10","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":133,"holding":2}}
+{"n":170,"seq":56,"t":9471,"actor":"agent-4","kind":"task.post","data":{"type":"order","move":"ask 101","side":"seller","price":101,"order":47,"replaces":null,"unit":58}}
+{"n":171,"seq":57,"t":9486,"actor":"agent-6","kind":"task.post","data":{"type":"order","move":"ask 80","side":"seller","price":80,"order":48,"replaces":null,"unit":66}}
+{"n":172,"seq":57,"t":9496,"actor":"agent-9","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":149,"holding":3}}
+{"n":173,"seq":58,"t":9552,"actor":"agent-7","kind":"task.post","data":{"type":"order","move":"bid 37","side":"buyer","price":37,"order":49,"replaces":null,"unit":139}}
+{"n":174,"seq":58,"t":9747,"actor":"agent-5","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":185,"holding":1}}
+{"n":175,"seq":58,"t":9762,"actor":"agent-4","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":66,"holding":4}}
+{"n":176,"seq":58,"t":9815,"actor":"agent-11","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":79,"holding":1}}
+{"n":177,"seq":59,"t":9827,"actor":"agent-12","kind":"task.post","data":{"type":"order","move":"bid 155","side":"buyer","price":155,"order":50,"replaces":null,"unit":179}}
+{"n":178,"seq":59,"t":9827,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-12 buys from agent-6 at 80","price":80,"buyer":"agent-12","seller":"agent-6","taker":"agent-12","restingOrder":48,"buyerValue":179,"sellerCost":66,"buyerProfit":99,"sellerProfit":14,"trades":17}}
+{"n":179,"seq":59,"t":9827,"actor":"agent-12","kind":"score","data":{"value":277.0,"rank":1,"units":277}}
+{"n":180,"seq":59,"t":9827,"actor":"agent-6","kind":"score","data":{"value":164.0,"rank":6,"units":164}}
+{"n":181,"seq":60,"t":9833,"actor":"agent-1","kind":"task.post","data":{"type":"order","move":"bid 145","side":"buyer","price":145,"order":51,"replaces":null,"unit":182}}
+{"n":182,"seq":60,"t":9833,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-1 buys from agent-3 at 80","price":80,"buyer":"agent-1","seller":"agent-3","taker":"agent-1","restingOrder":46,"buyerValue":182,"sellerCost":58,"buyerProfit":102,"sellerProfit":22,"trades":18}}
+{"n":183,"seq":60,"t":9833,"actor":"agent-1","kind":"score","data":{"value":324.0,"rank":1,"units":324}}
+{"n":184,"seq":60,"t":9833,"actor":"agent-3","kind":"score","data":{"value":167.0,"rank":6,"units":167}}
+{"n":185,"seq":60,"t":10000,"actor":"agent-2","kind":"score","data":{"value":131.0,"rank":8,"units":131}}
+{"n":186,"seq":60,"t":10000,"actor":"agent-4","kind":"score","data":{"value":50.0,"rank":11,"units":50}}
+{"n":187,"seq":60,"t":10000,"actor":"agent-5","kind":"score","data":{"value":255.0,"rank":3,"units":255}}
+{"n":188,"seq":60,"t":10000,"actor":"agent-6","kind":"score","data":{"value":164.0,"rank":7,"units":164}}
+{"n":189,"seq":60,"t":10000,"actor":"agent-7","kind":"score","data":{"value":79.0,"rank":10,"units":79}}
+{"n":190,"seq":60,"t":10000,"actor":"agent-8","kind":"score","data":{"value":203.0,"rank":5,"units":203}}
+{"n":191,"seq":60,"t":10000,"actor":"agent-9","kind":"score","data":{"value":42.0,"rank":12,"units":42}}
+{"n":192,"seq":60,"t":10000,"actor":"agent-11","kind":"score","data":{"value":226.0,"rank":4,"units":226}}
+{"n":193,"seq":60,"t":10000,"actor":"agent-12","kind":"score","data":{"value":277.0,"rank":2,"units":277}}
+{"n":194,"seq":60,"t":10136,"actor":"agent-8","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":197,"holding":2}}
+{"n":195,"seq":61,"t":10151,"actor":"agent-11","kind":"task.post","data":{"type":"order","move":"ask 129","side":"seller","price":129,"order":52,"replaces":null,"unit":79}}
+{"n":196,"seq":61,"t":10223,"actor":"agent-7","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":156,"holding":3}}
+{"n":197,"seq":61,"t":10455,"actor":"agent-2","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":172,"holding":3}}
+{"n":198,"seq":62,"t":10566,"actor":"agent-5","kind":"task.post","data":{"type":"order","move":"bid 143","side":"buyer","price":143,"order":53,"replaces":null,"unit":185}}
+{"n":199,"seq":62,"t":10566,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-5 buys from agent-4 at 101","price":101,"buyer":"agent-5","seller":"agent-4","taker":"agent-5","restingOrder":47,"buyerValue":185,"sellerCost":58,"buyerProfit":84,"sellerProfit":43,"trades":19}}
+{"n":200,"seq":62,"t":10566,"actor":"agent-5","kind":"score","data":{"value":339.0,"rank":1,"units":339}}
+{"n":201,"seq":62,"t":10566,"actor":"agent-4","kind":"score","data":{"value":93.0,"rank":10,"units":93}}
+{"n":202,"seq":62,"t":10690,"actor":"agent-10","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":98,"holding":3}}
+{"n":203,"seq":62,"t":10716,"actor":"agent-12","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":202,"holding":3}}
+{"n":204,"seq":62,"t":10722,"actor":"agent-8","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":131,"holding":3}}
+{"n":205,"seq":62,"t":10735,"actor":"agent-2","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":188,"holding":4}}
+{"n":206,"seq":63,"t":10739,"actor":"agent-8","kind":"task.post","data":{"type":"order","move":"bid 80","side":"buyer","price":80,"order":54,"replaces":null,"unit":197}}
+{"n":207,"seq":63,"t":11001,"actor":"agent-5","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":163,"holding":1}}
+{"n":208,"seq":63,"t":11052,"actor":"agent-3","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":130,"holding":2}}
+{"n":209,"seq":64,"t":11123,"actor":"agent-2","kind":"task.post","data":{"type":"order","move":"bid 146","side":"buyer","price":146,"order":55,"replaces":42,"unit":188}}
+{"n":210,"seq":64,"t":11123,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-2 buys from agent-9 at 112","price":112,"buyer":"agent-2","seller":"agent-9","taker":"agent-2","restingOrder":44,"buyerValue":188,"sellerCost":106,"buyerProfit":76,"sellerProfit":6,"trades":20}}
+{"n":211,"seq":64,"t":11123,"actor":"agent-2","kind":"score","data":{"value":207.0,"rank":5,"units":207}}
+{"n":212,"seq":64,"t":11123,"actor":"agent-9","kind":"score","data":{"value":48.0,"rank":12,"units":48}}
+{"n":213,"seq":64,"t":11366,"actor":"agent-4","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":110,"holding":4}}
+{"n":214,"seq":64,"t":11812,"actor":"agent-9","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":76,"holding":3}}
+{"n":215,"seq":64,"t":11829,"actor":"agent-7","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":172,"holding":4}}
+{"n":216,"seq":64,"t":12023,"actor":"agent-11","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":75,"holding":2}}
+{"n":217,"seq":64,"t":12144,"actor":"agent-1","kind":"task.post","data":{"type":"unit","move":"a new unit to buy","role":"buyer","value":187,"holding":2}}
+{"n":218,"seq":65,"t":12179,"actor":"agent-9","kind":"task.post","data":{"type":"order","move":"ask 110","side":"seller","price":110,"order":56,"replaces":null,"unit":76}}
+{"n":219,"seq":66,"t":12324,"actor":"agent-10","kind":"task.post","data":{"type":"order","move":"ask 130","side":"seller","price":130,"order":57,"replaces":null,"unit":79}}
+{"n":220,"seq":67,"t":12360,"actor":"agent-3","kind":"task.refused","data":{"type":"order","why":"an ask below your cost (130) would lose money","refusedSoFar":2},"reason":"an ask below your cost (130) would lose money"}
+{"n":221,"seq":68,"t":12414,"actor":"agent-4","kind":"task.post","data":{"type":"order","move":"ask 105","side":"seller","price":105,"order":58,"replaces":null,"unit":66}}
+{"n":222,"seq":69,"t":12426,"actor":"agent-6","kind":"task.refused","data":{"type":"order","why":"an ask below your cost (137) would lose money","refusedSoFar":2},"reason":"an ask below your cost (137) would lose money"}
+{"n":223,"seq":70,"t":12493,"actor":"agent-7","kind":"task.post","data":{"type":"order","move":"bid 132","side":"buyer","price":132,"order":59,"replaces":49,"unit":172}}
+{"n":224,"seq":70,"t":12493,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-7 buys from agent-4 at 105","price":105,"buyer":"agent-7","seller":"agent-4","taker":"agent-7","restingOrder":58,"buyerValue":172,"sellerCost":66,"buyerProfit":67,"sellerProfit":39,"trades":21}}
+{"n":225,"seq":70,"t":12493,"actor":"agent-7","kind":"score","data":{"value":146.0,"rank":9,"units":146}}
+{"n":226,"seq":70,"t":12493,"actor":"agent-4","kind":"score","data":{"value":132.0,"rank":10,"units":132}}
+{"n":227,"seq":71,"t":12510,"actor":"agent-2","kind":"task.post","data":{"type":"order","move":"bid 122","side":"buyer","price":122,"order":60,"replaces":null,"unit":172}}
+{"n":228,"seq":71,"t":12510,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-2 buys from agent-9 at 110","price":110,"buyer":"agent-2","seller":"agent-9","taker":"agent-2","restingOrder":56,"buyerValue":172,"sellerCost":76,"buyerProfit":62,"sellerProfit":34,"trades":22}}
+{"n":229,"seq":71,"t":12510,"actor":"agent-2","kind":"score","data":{"value":269.0,"rank":4,"units":269}}
+{"n":230,"seq":71,"t":12510,"actor":"agent-9","kind":"score","data":{"value":82.0,"rank":12,"units":82}}
+{"n":231,"seq":72,"t":12674,"actor":"agent-11","kind":"task.post","data":{"type":"order","move":"ask 117","side":"seller","price":117,"order":61,"replaces":52,"unit":75}}
+{"n":232,"seq":72,"t":12679,"actor":"agent-6","kind":"task.post","data":{"type":"unit","move":"a new unit to sell","role":"seller","cost":73,"holding":2}}
+{"n":233,"seq":73,"t":12734,"actor":"agent-5","kind":"task.post","data":{"type":"order","move":"bid 113","side":"buyer","price":113,"order":62,"replaces":null,"unit":163}}
+{"n":234,"seq":74,"t":12770,"actor":"agent-12","kind":"task.post","data":{"type":"order","move":"bid 118","side":"buyer","price":118,"order":63,"replaces":null,"unit":202}}
+{"n":235,"seq":74,"t":12770,"actor":"arena","kind":"task.post","data":{"type":"trade","move":"agent-12 buys from agent-11 at 117","price":117,"buyer":"agent-12","seller":"agent-11","taker":"agent-12","restingOrder":61,"buyerValue":202,"sellerCost":75,"buyerProfit":85,"sellerProfit":42,"trades":23}}
+{"n":236,"seq":74,"t":12770,"actor":"agent-12","kind":"score","data":{"value":362.0,"rank":1,"units":362}}
+{"n":237,"seq":74,"t":12770,"actor":"agent-11","kind":"score","data":{"value":268.0,"rank":5,"units":268}}
+{"n":238,"seq":75,"t":12773,"actor":"agent-1","kind":"task.post","data":{"type":"order","move":"bid 76","side":"buyer","price":76,"order":64,"replaces":null,"unit":187}}
+{"n":239,"seq":75,"t":15000,"actor":"agent-1","kind":"score","data":{"value":324.0,"rank":3,"units":324}}
+{"n":240,"seq":75,"t":15000,"actor":"agent-2","kind":"score","data":{"value":269.0,"rank":4,"units":269}}
+{"n":241,"seq":75,"t":15000,"actor":"agent-3","kind":"score","data":{"value":167.0,"rank":7,"units":167}}
+{"n":242,"seq":75,"t":15000,"actor":"agent-4","kind":"score","data":{"value":132.0,"rank":10,"units":132}}
+{"n":243,"seq":75,"t":15000,"actor":"agent-5","kind":"score","data":{"value":339.0,"rank":2,"units":339}}
+{"n":244,"seq":75,"t":15000,"actor":"agent-6","kind":"score","data":{"value":164.0,"rank":8,"units":164}}
+{"n":245,"seq":75,"t":15000,"actor":"agent-7","kind":"score","data":{"value":146.0,"rank":9,"units":146}}
+{"n":246,"seq":75,"t":15000,"actor":"agent-8","kind":"score","data":{"value":203.0,"rank":6,"units":203}}
+{"n":247,"seq":75,"t":15000,"actor":"agent-9","kind":"score","data":{"value":82.0,"rank":12,"units":82}}
+{"n":248,"seq":75,"t":15000,"actor":"agent-10","kind":"score","data":{"value":106.0,"rank":11,"units":106}}
+{"n":249,"seq":75,"t":15000,"actor":"agent-11","kind":"score","data":{"value":268.0,"rank":5,"units":268}}
+{"n":250,"seq":75,"t":15000,"actor":"agent-12","kind":"score","data":{"value":362.0,"rank":1,"units":362}}
+{"n":251,"seq":75,"t":15000,"actor":"arena","kind":"task.post","data":{"type":"close","move":"the game is closed: time limit","gameSeconds":15.0,"standings":[{"id":"agent-12","score":362.0,"rank":1},{"id":"agent-5","score":339.0,"rank":2},{"id":"agent-1","score":324.0,"rank":3},{"id":"agent-2","score":269.0,"rank":4},{"id":"agent-11","score":268.0,"rank":5},{"id":"agent-8","score":203.0,"rank":6},{"id":"agent-3","score":167.0,"rank":7},{"id":"agent-6","score":164.0,"rank":8},{"id":"agent-7","score":146.0,"rank":9},{"id":"agent-4","score":132.0,"rank":10}],"teams":null}}
+{"n":252,"seq":76,"t":15118,"actor":"agent-9","kind":"task.refused","data":{"type":"order","why":"the game is closed","refusedSoFar":3},"reason":"the game is closed"}
+{"n":253,"seq":77,"t":15301,"actor":"agent-3","kind":"task.refused","data":{"type":"order","why":"the game is closed","refusedSoFar":3},"reason":"the game is closed"}
+{"n":254,"seq":78,"t":15355,"actor":"agent-4","kind":"task.refused","data":{"type":"order","why":"the game is closed","refusedSoFar":1},"reason":"the game is closed"}
+{"n":255,"seq":79,"t":15367,"actor":"agent-6","kind":"task.refused","data":{"type":"order","why":"the game is closed","refusedSoFar":3},"reason":"the game is closed"}
+{"n":256,"seq":80,"t":15434,"actor":"agent-7","kind":"task.refused","data":{"type":"order","why":"the game is closed","refusedSoFar":1},"reason":"the game is closed"}
+{"n":257,"seq":81,"t":15451,"actor":"agent-2","kind":"task.refused","data":{"type":"order","why":"the game is closed","refusedSoFar":1},"reason":"the game is closed"}
+{"n":258,"seq":82,"t":15615,"actor":"agent-11","kind":"task.refused","data":{"type":"order","why":"the game is closed","refusedSoFar":1},"reason":"the game is closed"}
+{"n":259,"seq":83,"t":15711,"actor":"agent-12","kind":"task.refused","data":{"type":"order","why":"the game is closed","refusedSoFar":5},"reason":"the game is closed"}

@@ -1,0 +1,160 @@
+{
+  "helper_limits": {
+    "fact_bytes_per_guest": 8388608,
+    "facts_per_guest": 4000
+  },
+  "kernel": {
+    "cpu": {
+      "period_us": 100000,
+      "quota_us": 100000
+    },
+    "disk_bytes": 1073741824,
+    "fds": 65536,
+    "memory_bytes": 4294967296,
+    "pids": 1024
+  },
+  "policy": {
+    "reviewed_kernel_releases": [
+      "6.8.0-142-generic"
+    ]
+  },
+  "registered_builtin_world": true,
+  "services": {
+    "coordinator": {
+      "cgroup": "/openswarm.slice/openswarm-mapint-real2.slice/openswarm-mapint-real2-coordinator.slice",
+      "cpu": {
+        "period_us": 100000,
+        "quota_us": 50000
+      },
+      "disk": {
+        "bounded_files": [
+          {
+            "cap_bytes": 67108864,
+            "name": "retained-evidence"
+          }
+        ]
+      },
+      "fd_topology": "pids_times_nofile",
+      "memory_bytes": 536870912,
+      "nofile": 1024,
+      "pids": 64
+    },
+    "edge": {
+      "cgroup": "/openswarm.slice/openswarm-mapint-real2.slice/openswarm-mapint-real2-edge.slice",
+      "cpu": {
+        "period_us": 100000,
+        "quota_us": 100000
+      },
+      "disk": {
+        "bounded_files": [
+          {
+            "cap_bytes": 268435456,
+            "name": "retained-evidence"
+          }
+        ]
+      },
+      "fd_topology": "pids_times_nofile",
+      "memory_bytes": 1073741824,
+      "nofile": 4096,
+      "pids": 128
+    },
+    "gateway": {
+      "cgroup": "/openswarm.slice/openswarm-mapint-real2.slice/openswarm-mapint-real2-gateway.slice",
+      "cpu": {
+        "period_us": 100000,
+        "quota_us": 100000
+      },
+      "disk": {
+        "bounded_files": [
+          {
+            "cap_bytes": 268435456,
+            "name": "retained-evidence"
+          }
+        ]
+      },
+      "fd_topology": "pids_times_nofile",
+      "memory_bytes": 1073741824,
+      "nofile": 4096,
+      "pids": 128
+    },
+    "helper": {
+      "cgroup": "/openswarm.slice/openswarm-mapint-real2.slice/openswarm-mapint-real2-helper.slice",
+      "cpu": {
+        "period_us": 100000,
+        "quota_us": 50000
+      },
+      "disk": {
+        "bounded_files": [
+          {
+            "cap_bytes": 67108864,
+            "name": "retained-evidence"
+          }
+        ]
+      },
+      "fd_topology": "pids_times_nofile",
+      "memory_bytes": 536870912,
+      "nofile": 8192,
+      "pids": 256
+    },
+    "observer": {
+      "cgroup": "/openswarm.slice/openswarm-mapint-real2.slice/openswarm-mapint-real2-observer.slice",
+      "cpu": {
+        "period_us": 100000,
+        "quota_us": 50000
+      },
+      "disk": {
+        "bounded_files": [
+          {
+            "cap_bytes": 268435456,
+            "name": "retained-evidence"
+          }
+        ]
+      },
+      "fd_topology": "pids_times_nofile",
+      "memory_bytes": 536870912,
+      "nofile": 1024,
+      "pids": 64
+    },
+    "witness": {
+      "cgroup": "/openswarm.slice/openswarm-mapint-real2.slice/openswarm-mapint-real2-witness.slice",
+      "cpu": {
+        "period_us": 100000,
+        "quota_us": 50000
+      },
+      "disk": {
+        "bounded_files": [
+          {
+            "cap_bytes": 4294967296,
+            "name": "retained-evidence"
+          }
+        ]
+      },
+      "fd_topology": "pids_times_nofile",
+      "memory_bytes": 1073741824,
+      "nofile": 1024,
+      "pids": 64
+    },
+    "world": {
+      "cgroup": "/openswarm.slice/openswarm-mapint-real2.slice/openswarm-mapint-real2-world.slice",
+      "cpu": {
+        "period_us": 100000,
+        "quota_us": 100000
+      },
+      "disk": {
+        "bounded_files": [
+          {
+            "cap_bytes": 268435456,
+            "name": "retained-evidence"
+          }
+        ]
+      },
+      "fd_topology": "pids_times_nofile",
+      "memory_bytes": 1073741824,
+      "nofile": 1024,
+      "pids": 128
+    }
+  },
+  "sibling_cpu_reservations": [],
+  "sibling_reservation_provenance": "Declared by root coordinator: dedicated worker has no other workload CPU reservations; build jobs stop before guest/performance runs.",
+  "status": "Example uses run id mapint-real2; C9 must use these seven reservations and enforce the named disk writer caps before registration."
+}

@@ -1,0 +1,21 @@
+{
+ "agents": [
+  "agent-1",
+  "agent-2",
+  "agent-3",
+  "agent-4"
+ ],
+ "budget": {
+  "actions": 10,
+  "burst": 3,
+  "perSecond": 1
+ },
+ "channels": {
+  "topology": "none"
+ },
+ "durationS": 150,
+ "params": {},
+ "seed": "spinup-harness-solo-omp",
+ "standingsEveryS": 10,
+ "task": "spinup"
+}

@@ -1,0 +1,33 @@
+{
+ "agents": [
+  "agent-1",
+  "agent-2",
+  "agent-3",
+  "agent-4",
+  "agent-5",
+  "agent-6",
+  "agent-7",
+  "agent-8",
+  "agent-9",
+  "agent-10"
+ ],
+ "budget": {
+  "actions": 5000,
+  "burst": 3,
+  "perSecond": 1
+ },
+ "channels": {
+  "topology": "none"
+ },
+ "durationS": 240,
+ "params": {
+  "allocator": "equal",
+  "creditsPerWorker": 20,
+  "decideS": 60,
+  "problemSeed": 11,
+  "units": 200
+ },
+ "seed": "allocator-calibrate-1-calibrate",
+ "standingsEveryS": 30,
+ "task": "compute-allocation-calibrate"
+}

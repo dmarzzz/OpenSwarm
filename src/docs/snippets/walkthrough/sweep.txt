@@ -1,0 +1,13 @@
+sweep: openswarm.toml, 2 arms; seeds vary with the arm (the sweep varies world.seed)
+  v1     world.seed = 7
+  v2     world.seed = 8
+all 2 arms valid (types, ranges, world.teams against agents.count, bundle limits) in 7 ms
+sweep directory: ~/walkthrough/runs/sweeps/walkthrough-1792562589
+arm 1 of 2 (v1): world.seed = 7
+~/walkthrough/runs/walkthrough-v1-20261021t060309z
+ok: 4 agents (4 acted), closed: time limit, replay match, survivors 0, top agent-2; probes: 0 passed, 57 skipped (56 process provider: no confinement, 1 no gateway in this run), 0 failed
+arm 2 of 2 (v2): world.seed = 8
+~/walkthrough/runs/walkthrough-v2-20261021t060340z
+ok: 4 agents (4 acted), closed: time limit, replay match, survivors 0, top agent-2; probes: 0 passed, 57 skipped (56 process provider: no confinement, 1 no gateway in this run), 0 failed
+sweep: 2 of 2 arms ok in 62.2 s; every arm, failed or not, is in ~/walkthrough/runs/sweeps/walkthrough-1792562589/sweep.json
+next: openswarm compare ~/walkthrough/runs/sweeps/walkthrough-1792562589

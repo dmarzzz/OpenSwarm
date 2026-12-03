@@ -1,0 +1,602 @@
+{
+ "schema": "openswarm.perf-entities/1",
+ "rid": "01K7Q3Z8X4M2N9P0R1S2T3W4V5",
+ "ev": 4,
+ "entities": [
+  {
+   "entity": "host",
+   "incarnation": 0,
+   "role": "host",
+   "owner": null,
+   "accounting": {
+    "scope": "cgroup",
+    "cgroup": "",
+    "shared_with": null
+   },
+   "vm": null,
+   "agent": null,
+   "episode": null,
+   "process": null,
+   "quotas": {
+    "cpu_max": null,
+    "cpuset": null,
+    "memory_max_bytes": null,
+    "memory_high_bytes": null,
+    "pids_max": null
+   },
+   "host_memory_limit_bytes": null,
+   "clock": "host",
+   "markers": {
+    "requested": null,
+    "started": {
+     "clock": "host",
+     "mono_ns": 40000000000,
+     "src": {
+      "file": "diag/host.jsonl",
+      "incarnation": 0,
+      "seq": 1
+     },
+     "t_host": 1760659940000,
+     "uncertainty_ms": 0
+    },
+    "ready_durable": null,
+    "exec": null,
+    "hello": null,
+    "api_usable": null,
+    "warm_bind": null,
+    "first_work": null,
+    "completed": null,
+    "stopped": null
+   },
+   "markers_na": [
+    "requested",
+    "ready_durable",
+    "exec",
+    "hello",
+    "api_usable",
+    "warm_bind",
+    "first_work",
+    "completed"
+   ],
+   "state": "running",
+   "src": {
+    "file": "diag/host.jsonl",
+    "incarnation": 0,
+    "seq": 1
+   }
+  },
+  {
+   "entity": "lifecycle",
+   "incarnation": 0,
+   "role": "lifecycle",
+   "owner": {
+    "entity": "host",
+    "incarnation": 0
+   },
+   "accounting": {
+    "scope": "cgroup",
+    "cgroup": "openswarm-01K7Q3Z8X4M2N9P0R1S2T3W4V5-helper.slice/openswarm-01K7Q3Z8X4M2N9P0R1S2T3W4V5-helper.service",
+    "shared_with": null
+   },
+   "vm": null,
+   "agent": null,
+   "episode": null,
+   "process": {
+    "pid": 3120,
+    "start_id": "b1c2d3e4:170001",
+    "name": "openswarm-lifecycle-helper"
+   },
+   "quotas": {
+    "cpu_max": "max",
+    "cpuset": null,
+    "memory_max_bytes": 536870912,
+    "memory_high_bytes": null,
+    "pids_max": 4096
+   },
+   "host_memory_limit_bytes": 536870912,
+   "clock": "host",
+   "markers": {
+    "requested": {
+     "clock": "host",
+     "mono_ns": 98000000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 0
+     },
+     "t_host": 1760659998000,
+     "uncertainty_ms": 0
+    },
+    "started": {
+     "clock": "host",
+     "mono_ns": 98100000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 0
+     },
+     "t_host": 1760659998100,
+     "uncertainty_ms": 0
+    },
+    "ready_durable": null,
+    "exec": null,
+    "hello": null,
+    "api_usable": {
+     "clock": "host",
+     "mono_ns": 98500000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 0
+     },
+     "t_host": 1760659998500,
+     "uncertainty_ms": 0
+    },
+    "warm_bind": null,
+    "first_work": {
+     "clock": "host",
+     "mono_ns": 101000000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 0
+     },
+     "t_host": 1760660001000,
+     "uncertainty_ms": 0
+    },
+    "completed": null,
+    "stopped": null
+   },
+   "markers_na": [
+    "ready_durable",
+    "exec",
+    "hello",
+    "warm_bind"
+   ],
+   "state": "running",
+   "src": {
+    "file": "diag/lifecycle.jsonl",
+    "incarnation": 0,
+    "seq": 0
+   }
+  },
+  {
+   "entity": "vm:agent-1",
+   "incarnation": 0,
+   "role": "vm",
+   "owner": {
+    "entity": "lifecycle",
+    "incarnation": 0
+   },
+   "accounting": {
+    "scope": "cgroup",
+    "cgroup": "firecracker/osw-01K7Q3Z8-agent-1",
+    "shared_with": null
+   },
+   "vm": "osw-01K7Q3Z8-agent-1",
+   "agent": "agent-1",
+   "episode": null,
+   "process": {
+    "pid": 4211,
+    "start_id": "b1c2d3e4:184467",
+    "name": "firecracker"
+   },
+   "quotas": {
+    "cpu_max": "200000 100000",
+    "cpuset": null,
+    "memory_max_bytes": 1610612736,
+    "memory_high_bytes": null,
+    "pids_max": null
+   },
+   "vcpus": 2,
+   "guest_ram_bytes": 1073741824,
+   "host_memory_limit_bytes": 1610612736,
+   "clock": "guest:vm:agent-1#0",
+   "markers": {
+    "requested": {
+     "clock": "host",
+     "mono_ns": 101000000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 1
+     },
+     "t_host": 1760660001000,
+     "uncertainty_ms": 0
+    },
+    "started": {
+     "clock": "host",
+     "mono_ns": 101800000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 1
+     },
+     "t_host": 1760660001800,
+     "uncertainty_ms": 0
+    },
+    "ready_durable": {
+     "clock": "host",
+     "mono_ns": 104200000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 1
+     },
+     "t_host": 1760660004200,
+     "uncertainty_ms": 0
+    },
+    "exec": null,
+    "hello": null,
+    "api_usable": null,
+    "warm_bind": null,
+    "first_work": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 2900000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 3
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "completed": {
+     "clock": "host",
+     "mono_ns": 195000000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 9
+     },
+     "t_host": 1760660095000,
+     "uncertainty_ms": 0
+    },
+    "stopped": {
+     "clock": "host",
+     "mono_ns": 195400000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 9
+     },
+     "t_host": 1760660095400,
+     "uncertainty_ms": 0
+    }
+   },
+   "markers_na": [
+    "exec",
+    "hello",
+    "api_usable"
+   ],
+   "state": "stopped",
+   "src": {
+    "file": "diag/lifecycle.jsonl",
+    "incarnation": 0,
+    "seq": 1
+   }
+  },
+  {
+   "entity": "relay:agent-1",
+   "incarnation": 0,
+   "role": "relay",
+   "owner": {
+    "entity": "lifecycle",
+    "incarnation": 0
+   },
+   "accounting": {
+    "scope": "task",
+    "cgroup": null,
+    "shared_with": {
+     "entity": "lifecycle",
+     "incarnation": 0
+    }
+   },
+   "vm": null,
+   "agent": "agent-1",
+   "episode": null,
+   "process": {
+    "pid": 3120,
+    "start_id": "b1c2d3e4:170001",
+    "name": "openswarm-lifecycle-helper"
+   },
+   "quotas": {
+    "cpu_max": null,
+    "cpuset": null,
+    "memory_max_bytes": null,
+    "memory_high_bytes": null,
+    "pids_max": null
+   },
+   "host_memory_limit_bytes": null,
+   "clock": "host",
+   "markers": {
+    "requested": {
+     "clock": "host",
+     "mono_ns": 101700000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 4
+     },
+     "t_host": 1760660001700,
+     "uncertainty_ms": 0
+    },
+    "started": {
+     "clock": "host",
+     "mono_ns": 101750000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 4
+     },
+     "t_host": 1760660001750,
+     "uncertainty_ms": 0
+    },
+    "ready_durable": null,
+    "exec": null,
+    "hello": null,
+    "api_usable": {
+     "clock": "host",
+     "mono_ns": 101760000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 4
+     },
+     "t_host": 1760660001760,
+     "uncertainty_ms": 0
+    },
+    "warm_bind": null,
+    "first_work": {
+     "clock": "host",
+     "mono_ns": 105100000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 4
+     },
+     "t_host": 1760660005100,
+     "uncertainty_ms": 0
+    },
+    "completed": null,
+    "stopped": null
+   },
+   "markers_na": [
+    "ready_durable",
+    "exec",
+    "hello",
+    "warm_bind"
+   ],
+   "state": "stopped",
+   "src": {
+    "file": "diag/lifecycle.jsonl",
+    "incarnation": 0,
+    "seq": 4
+   }
+  },
+  {
+   "entity": "forwarder:agent-1",
+   "incarnation": 0,
+   "role": "forwarder",
+   "owner": {
+    "entity": "vm:agent-1",
+    "incarnation": 0
+   },
+   "accounting": {
+    "scope": "thread",
+    "cgroup": null,
+    "shared_with": {
+     "entity": "init:agent-1",
+     "incarnation": 0
+    }
+   },
+   "vm": "osw-01K7Q3Z8-agent-1",
+   "agent": "agent-1",
+   "episode": null,
+   "process": {
+    "pid": 1,
+    "start_id": "guest:0001",
+    "name": "swarm-init",
+    "tid": 7
+   },
+   "quotas": {
+    "cpu_max": null,
+    "cpuset": null,
+    "memory_max_bytes": null,
+    "memory_high_bytes": null,
+    "pids_max": null
+   },
+   "host_memory_limit_bytes": null,
+   "clock": "guest:vm:agent-1#0",
+   "markers": {
+    "requested": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 1900000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 6
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "started": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 1950000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 6
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "ready_durable": null,
+    "exec": null,
+    "hello": null,
+    "api_usable": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 1960000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 6
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "warm_bind": null,
+    "first_work": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 2900000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 6
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "completed": null,
+    "stopped": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 92000000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 6
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    }
+   },
+   "markers_na": [
+    "ready_durable",
+    "exec",
+    "hello",
+    "warm_bind"
+   ],
+   "state": "stopped",
+   "src": {
+    "file": "diag/lifecycle.jsonl",
+    "incarnation": 0,
+    "seq": 6
+   }
+  },
+  {
+   "entity": "episode:agent-1:1",
+   "incarnation": 0,
+   "role": "episode",
+   "owner": {
+    "entity": "vm:agent-1",
+    "incarnation": 0
+   },
+   "accounting": {
+    "scope": "cgroup",
+    "cgroup": "episode-1",
+    "shared_with": null
+   },
+   "vm": "osw-01K7Q3Z8-agent-1",
+   "agent": "agent-1",
+   "episode": 1,
+   "process": {
+    "pid": 212,
+    "start_id": "guest:0212",
+    "name": "swarm"
+   },
+   "quotas": {
+    "cpu_max": "max",
+    "cpuset": null,
+    "memory_max_bytes": 536870912,
+    "memory_high_bytes": null,
+    "pids_max": 256
+   },
+   "host_memory_limit_bytes": null,
+   "clock": "guest:vm:agent-1#0",
+   "markers": {
+    "requested": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 2800000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 8
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "started": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 2840000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 8
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "ready_durable": null,
+    "exec": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 2860000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 8
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "hello": null,
+    "api_usable": null,
+    "warm_bind": null,
+    "first_work": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 2900000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 8
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "completed": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 32000000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 8
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    },
+    "stopped": {
+     "clock": "guest:vm:agent-1#0",
+     "mono_ns": 32200000000,
+     "src": {
+      "file": "diag/lifecycle.jsonl",
+      "incarnation": 0,
+      "seq": 8
+     },
+     "t_host": null,
+     "uncertainty_ms": null
+    }
+   },
+   "markers_na": [
+    "ready_durable",
+    "hello",
+    "api_usable",
+    "warm_bind"
+   ],
+   "state": "stopped",
+   "src": {
+    "file": "diag/lifecycle.jsonl",
+    "incarnation": 0,
+    "seq": 8
+   }
+  }
+ ]
+}

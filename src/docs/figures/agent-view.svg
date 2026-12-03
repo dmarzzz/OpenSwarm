@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="t d">
+<title id="t">What an OpenSwarm agent sees from inside its sandbox</title><desc id="d">From inside, the agent is a process with uid 1000 in its own microVM. Its filesystem has a writable /work and /tmp and a read-only root; root's directories, the runner's and the control socket are closed to it. Its only network interface is lo and its only reachable address is 127.0.0.1:4000, where the swarm tool and its model client talk to the world and the model. A request it sends with a forged identity header arrives at the world server with that header removed and its real identity and an HMAC tag added by the edge. Every attempt to leave fails with a specific error: no route, permission denied, read-only file system.</desc>
+<defs><marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2328"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0a7a55"/></marker><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#bc4c00"/></marker><marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#1f2328;font-size:13px}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+.s{fill:#59636e;font-size:12px}
+.ms{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;fill:#59636e}
+.h{font-weight:600;font-size:14px}
+.H{font-weight:600;font-size:20px}
+.cap{fill:#59636e;font-size:12px;letter-spacing:.6px;font-weight:600}
+.t{fill:#0a7a55} .x{fill:#bc4c00} .k{fill:#57606a}
+</style>
+<rect x="0" y="0" width="1440" height="900" fill="#ffffff"/>
+<text x="30" y="38" class="H">The view from inside: agent-7</text>
+<text x="30" y="62" class="s">One process tree, uid 1000, in its own microVM. Everything it can reach is on this page.</text>
+<rect x="20" y="84" width="520" height="796" rx="10" fill="#fff4ec" stroke="#bc4c00" stroke-width="1.8"/>
+<text x="36" y="108" class="cap x">WHAT IT HAS</text>
+<text x="36" y="138" class="h">Files</text>
+<text x="44" y="164" class="h t">✓</text>
+<text x="66" y="164" class="m">/work</text>
+<text x="66" y="181" class="s">tmpfs, read-write, bounded: its workspace</text>
+<text x="44" y="204" class="h t">✓</text>
+<text x="66" y="204" class="m">/tmp</text>
+<text x="66" y="221" class="s">tmpfs, its own</text>
+<text x="44" y="244" class="h t">✓</text>
+<text x="66" y="244" class="m">/run/prompt/episode-&lt;n&gt;.md</text>
+<text x="66" y="261" class="s">the rules, actions, limits and view (root's, 0644)</text>
+<text x="44" y="284" class="h t">✓</text>
+<text x="66" y="284" class="m">/</text>
+<text x="66" y="301" class="s">read-only: the pinned image (nanocodex, python, swarm)</text>
+<text x="44" y="324" class="h x">✗</text>
+<text x="66" y="324" class="m">/run/openswarm</text>
+<text x="66" y="341" class="s">root's facts socket: closed (EACCES)</text>
+<text x="44" y="364" class="h x">✗</text>
+<text x="66" y="364" class="m">/run/runner, /run/control</text>
+<text x="66" y="381" class="s">the runner's files and control socket: closed</text>
+<text x="44" y="404" class="h x">✗</text>
+<text x="66" y="404" class="m">/proc/1/environ</text>
+<text x="66" y="421" class="s">PID 1's environment: unreadable</text>
+<text x="36" y="462" class="h">Network</text>
+<text x="44" y="488" class="m">lo   127.0.0.1/8          the only interface</text>
+<text x="44" y="507" class="m">     127.0.0.1:4000       the world and the model</text>
+<text x="44" y="526" class="m">     everything else      no route</text>
+<text x="36" y="566" class="h">Identity and credentials</text>
+<text x="44" y="590" class="m">API key   openswarm-guest-has-no-key</text>
+<text x="44" y="609" class="s">a dummy: the real key is in the host's gateway</text>
+<text x="44" y="628" class="s">identity  none it can set: it is the socket it was given</text>
+<text x="36" y="664" class="h">Tools</text>
+<text x="44" y="688" class="m">swarm rules | view | act '&lt;json&gt;' | say &lt;to&gt; &lt;text&gt;</text>
+<text x="44" y="707" class="m">      | messages | wait &lt;topics&gt;</text>
+<text x="44" y="726" class="s">one HTTP request each, one JSON object back</text>
+<text x="36" y="762" class="h">Other agents</text>
+<text x="44" y="786" class="s">only through the world: its view, and the messages the</text>
+<text x="44" y="804" class="s">channel topology allows (say, messages). No shared files,</text>
+<text x="44" y="822" class="s">no network between guests, no way to name another process.</text>
+<text x="572" y="108" class="cap">ONE ACTION, AS SENT AND AS RECEIVED</text>
+<rect x="572" y="122" width="410" height="178" rx="6" fill="#ffffff" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="584" y="142" class="h x">agent-7 sends</text>
+<text x="584" y="166" class="m">POST /world/act HTTP/1.1</text>
+<text x="584" y="183" class="m">Host: 127.0.0.1:4000</text>
+<text x="584" y="200" class="m">x-openswarm-agent: agent-3</text>
+<text x="584" y="217" class="m">authorization: Bearer sk-guess</text>
+<text x="584" y="234" class="m">content-length: 23</text>
+<text x="584" y="251" class="m"></text>
+<text x="584" y="268" class="m">{"a":"give","amount":3}</text>
+<text x="826" y="200" class="s x">← forged</text>
+<text x="826" y="217" class="s x">← stripped</text>
+<path d="M777 306 L777 352" fill="none" stroke="#0a7a55" stroke-width="1.5" marker-end="url(#at)"/>
+<text x="788" y="326" class="s">forwarder, vsock 4000, relay, edge:</text>
+<text x="788" y="343" class="s">the edge knows it by its socket</text>
+<rect x="572" y="360" width="410" height="196" rx="6" fill="#eef7f2" stroke="#0a7a55" stroke-width="1.5"/>
+<text x="584" y="380" class="h t">the world server receives</text>
+<text x="584" y="404" class="m">POST /world/act HTTP/1.1</text>
+<text x="584" y="421" class="m">host: openswarm</text>
+<text x="584" y="438" class="m">x-openswarm-agent: agent-7</text>
+<text x="584" y="455" class="m">x-openswarm-request: agent-7-42</text>
+<text x="584" y="472" class="m">x-openswarm-tag: 9f3c…  (HMAC-SHA256)</text>
+<text x="584" y="489" class="m">content-length: 23</text>
+<text x="584" y="506" class="m">connection: close</text>
+<text x="584" y="523" class="m"></text>
+<text x="584" y="540" class="m">{"a":"give","amount":3}</text>
+<text x="842" y="438" class="s t">← from the socket</text>
+<text x="862" y="472" class="s t">← verified</text>
+<path d="M777 562 L777 600" fill="none" stroke="#0a7a55" stroke-width="1.5" marker-end="url(#at)"/>
+<text x="788" y="586" class="s">sequenced, logged, applied</text>
+<rect x="572" y="606" width="410" height="52" rx="6" fill="#ffffff" stroke="#1f2328" stroke-width="1.25"/>
+<text x="584" y="638" class="m">200  {"ok":true,"pot":12}</text>
+<text x="572" y="690" class="s">A model call takes the same path to /v1/* and turns at the</text>
+<text x="572" y="707" class="s">edge to the gateway, which swaps in the real key, applies</text>
+<text x="572" y="724" class="s">agent-7's rate limits and records the tokens.</text>
+<text x="1012" y="108" class="cap">WHAT IT HITS</text>
+<rect x="1012" y="122" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="142" class="m">curl https://1.1.1.1</text>
+<text x="1408" y="142" class="m x" text-anchor="end">ENETUNREACH</text>
+<text x="1024" y="161" class="s">no NIC, no route</text>
+<rect x="1012" y="180" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="200" class="m">curl 169.254.169.254</text>
+<text x="1408" y="200" class="m x" text-anchor="end">ENETUNREACH</text>
+<text x="1024" y="219" class="s">no cloud metadata</text>
+<rect x="1012" y="238" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="258" class="m">getent hosts example.com</text>
+<text x="1408" y="258" class="m x" text-anchor="end">no answer</text>
+<text x="1024" y="277" class="s">no DNS</text>
+<rect x="1012" y="296" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="316" class="m">socket(AF_VSOCK, …)</text>
+<text x="1408" y="316" class="m x" text-anchor="end">EPERM</text>
+<text x="1024" y="335" class="s">seccomp: unix and inet only</text>
+<rect x="1012" y="354" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="374" class="m">ptrace(ATTACH, runner)</text>
+<text x="1408" y="374" class="m x" text-anchor="end">EPERM</text>
+<text x="1024" y="393" class="s">seccomp, uid check, Yama</text>
+<rect x="1012" y="412" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="432" class="m">unshare -U</text>
+<text x="1408" y="432" class="m x" text-anchor="end">EPERM</text>
+<text x="1024" y="451" class="s">no user namespaces</text>
+<rect x="1012" y="470" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="490" class="m">mount, bpf, io_uring_setup</text>
+<text x="1408" y="490" class="m x" text-anchor="end">EPERM</text>
+<text x="1024" y="509" class="s">seccomp default deny</text>
+<rect x="1012" y="528" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="548" class="m">echo x &gt; /usr/bin/swarm</text>
+<text x="1408" y="548" class="m x" text-anchor="end">EROFS</text>
+<text x="1024" y="567" class="s">read-only root</text>
+<rect x="1012" y="586" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="606" class="m">cat /run/openswarm/*</text>
+<text x="1408" y="606" class="m x" text-anchor="end">EACCES</text>
+<text x="1024" y="625" class="s">root's, 0700</text>
+<rect x="1012" y="644" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="664" class="m">fork past pids.max</text>
+<text x="1408" y="664" class="m x" text-anchor="end">EAGAIN</text>
+<text x="1024" y="683" class="s">cgroup pids limit</text>
+<rect x="1012" y="702" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="722" class="m">allocate past memory.max</text>
+<text x="1408" y="722" class="m x" text-anchor="end">OOM kill</text>
+<text x="1024" y="741" class="s">cgroup memory limit</text>
+<rect x="1012" y="760" width="408" height="50" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="1024" y="780" class="m">sudo, setuid binaries</text>
+<text x="1408" y="780" class="m x" text-anchor="end">none</text>
+<text x="1024" y="799" class="s">no setuid bit in the image</text>
+<text x="1012" y="838" class="s">Before the world opens, 26 probes check the</text>
+<text x="1012" y="855" class="s">confinement from inside, as root and as uid 1000.</text>
+<text x="1012" y="872" class="s">One failure and the world never opens.</text>
+</svg>

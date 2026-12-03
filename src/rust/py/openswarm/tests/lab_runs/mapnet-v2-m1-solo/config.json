@@ -1,0 +1,27 @@
+{
+ "agents": [
+  "agent-1"
+ ],
+ "budget": {
+  "actions": 300,
+  "burst": 4,
+  "perSecond": 1
+ },
+ "channels": {
+  "topology": "none"
+ },
+ "durationS": 420,
+ "params": {
+  "crossRoads": 12,
+  "overlap": 2,
+  "packets": 50,
+  "questions": 20,
+  "regions": 5,
+  "roads": 320,
+  "splitPct": 15,
+  "towns": 200
+ },
+ "seed": "map-1",
+ "standingsEveryS": 15,
+ "task": "mapnet"
+}

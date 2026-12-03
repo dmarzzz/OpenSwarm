@@ -1,0 +1,203 @@
+# The operator's registration input for `openswarm native register` (docs/RUST_NATIVE_CONTROLLER.md).
+# Root reads it over the bootstrap SSH identity. It names installed absolute paths and fixed ids;
+# it carries no key material: the provider key is sealed from `gateway.provider_key_source`.
+
+run_id = "run-1"
+spec = "/etc/openswarm/specs/native-two.toml"
+# C8's admitted plan for this worker and workload (openswarm_admission::AdmittedPlan as JSON):
+# root computes it from the host's facts with `openswarm_admission::plan` before registering
+admission = "/etc/openswarm/admission/run-1.json"
+
+[artifacts]
+openswarm = "/usr/libexec/openswarm/openswarm"
+kernel = "/usr/libexec/openswarm/vmlinux"
+firecracker = "/usr/libexec/openswarm/firecracker"
+jailer = "/usr/libexec/openswarm/jailer"
+# the agent image pin from the C6 build (12b9dce): sha256 9d83e933…eda0 is verified at registration
+guest-image = "/usr/libexec/openswarm/agent-12b9dce.ext4"
+# the world image (C6 openswarm-world:m3, flat ext4): the live and replay worlds boot it, never
+# the agent image; its launches digest is printed by its build
+world-image = "/usr/libexec/openswarm/world-m3.ext4"
+ip = "/usr/libexec/openswarm/ip"
+# the pinned Linux nanocodex client on the worker: referenced by its digest in every agent recipe
+nanocodex = "/opt/openswarm-rust/build/pinned-clients/nanocodex-30b36413"
+
+# six distinct nonroot identities; bootstrap.sh creates them with exactly these ids
+[roles.coordinator]
+user = "openswarm-controller"
+uid = 2001
+group = "openswarm-controller"
+gid = 2001
+[roles.edge]
+user = "openswarm-edge"
+uid = 2002
+group = "openswarm-edge"
+gid = 2002
+[roles.world]
+user = "openswarm-world"
+uid = 2003
+group = "openswarm-world"
+gid = 2003
+[roles.gateway]
+user = "openswarm-gateway"
+uid = 2004
+group = "openswarm-gateway"
+gid = 2004
+[roles.witness]
+user = "openswarm-witness"
+uid = 2005
+group = "openswarm-witness"
+gid = 2005
+[roles.observer]
+user = "openswarm-observer"
+uid = 2006
+group = "openswarm-observer"
+gid = 2006
+# the live API's two roles (LIVE_API N5): the collector reads the run's `public/` projections only and
+# writes `live/`; the provider reads `live/` only and serves it on a unix socket. Both optional: a
+# registration without them renders no collector or provider unit (uid 2009 is reserved for a checkpointer)
+[roles.collector]
+user = "openswarm-collector"
+uid = 2007
+group = "openswarm-collector"
+gid = 2007
+[roles.provider]
+user = "openswarm-provider"
+uid = 2008
+group = "openswarm-provider"
+gid = 2008
+
+# CooperBench task kit (branch claude/cooperbench-native, 2026-11-11): one coding agent per guest needs a
+# repository, its test suite and a shell; the Apple development runs measured a 1.43 GB peak and used 8 GiB guests.
+[guest]
+# one vCPU: the helper requires 1 vCPU for world guests and registration gives every guest this count
+cpus = 1
+memory_mib = 8192
+pids = 512
+# sha256 hex of the image's launch manifest, printed by the guest image build
+launches_digest = "ef05fd6cf3f6d54ed986cbae3247aa00a45b744c068c96e43e0c448f185dba6b"
+# the SDK wheel sha256, computed on the worker and sent with the image pins: this placeholder is
+# refused by registration (not 64 hex) until root fills it in
+sdk_sha256 = "FILL-FROM-ROOT-IMAGE-PINS"
+# the world-host Python (/opt/python/bin/python3.12), the manifest row of the C6 world image
+python_sha256 = "021044895e95be79dc2f110367607e684119afbc8ce75f6f0eec94844e0acec7"
+
+# the world guests: the helper fixes world memory at 512 MiB; the world image's launch digest
+[world]
+memory_mib = 512
+launches_digest = "0909090909090909090909090909090909090909090909090909090909090909"
+
+# C6's finite guest limits, carried as settings (the spec's own settings win on a conflict)
+[agent_limits]
+pids = "256"
+nofile = "4096"
+fsize_mib = "512"
+# the agent process's own budget inside its guest (mem + work + tmp + the 128 MiB headroom + outputs must fit
+# the spec's sandbox.memory_mib after the guest kernel's reserve: 576 MiB guests hold 12 episodes). 128/16/16 looked
+# like a saving but nanocodex never started under it (0 model calls, 2026-10-15); these are the proven values
+mem_mib = "4096"
+# the agent process's share of its guest's vCPU (the VM's own cap is sandbox.cpus whole cores; the host planner
+# sums a tenth of a core per agent, workflow.PLAN_AGENT_CPU_US, not this)
+cpu_quota = "100000 100000"
+work_mib = "2048"
+tmp_mib = "1024"
+linger_s = "10"
+
+[world_limits]
+mem_mib = "256"
+pids = "32"
+cpu_quota = "50000 100000"
+work_mib = "32"
+tmp_mib = "16"
+headroom_mib = "128"
+
+# cgroup caps per service slice
+[caps.edge]
+memory_max_mib = 1024
+cpu_quota_percent = 100
+tasks_max = 128
+nofile = 4096
+[caps.world]
+memory_max_mib = 1024
+cpu_quota_percent = 100
+tasks_max = 128
+nofile = 1024
+[caps.gateway]
+memory_max_mib = 1024
+cpu_quota_percent = 100
+tasks_max = 128
+nofile = 4096
+[caps.witness]
+# the replay check holds the recorded and the replayed events at once (~4 KB a recorded event):
+# a 200-agent, 300 s pixels run (~230k events, 32 MB events.jsonl) was OOM-killed at 1024 (#12)
+memory_max_mib = 4096
+cpu_quota_percent = 50
+tasks_max = 64
+nofile = 1024
+[caps.helper]
+memory_max_mib = 512
+cpu_quota_percent = 100
+tasks_max = 256
+nofile = 8192
+# the coordinator and observer are session roles: their caps are rendered as user-<uid>.slice
+# drop-ins (every SSH session of that uid runs there; the controller refuses to run elsewhere)
+# and their nofile as limits.d entries
+[caps.coordinator]
+memory_max_mib = 512
+cpu_quota_percent = 50
+tasks_max = 64
+nofile = 1024
+[caps.observer]
+memory_max_mib = 512
+cpu_quota_percent = 50
+tasks_max = 64
+nofile = 1024
+# the collector and provider share LIVE_API §9's one-core budget at 200 agents
+[caps.collector]
+memory_max_mib = 1024
+cpu_quota_percent = 100
+tasks_max = 64
+nofile = 1024
+[caps.provider]
+memory_max_mib = 512
+cpu_quota_percent = 50
+tasks_max = 64
+nofile = 1024
+
+[limits]
+# the helper's hard bound (openswarm-lifecycle Config: 1..=1024 guests; the descriptor's own cap is 1000): a lab arm runs 50 agents plus the live and
+# replay world guests; 8 refused the mapnet 50-agent arm at preparation (map50d, 2026-10-14) and 64 refused a
+# 100-agent arm (102 VMs, 2026-10-15); 300- and 500-agent arms follow. Generous while building out (2026-10-14)
+max_vms = 1000
+control_timeout_s = 10
+start_timeout_s = 180
+ready_timeout_s = 180
+drain_timeout_s = 60
+stop_timeout_s = 60
+
+# the helper's run-wide bounds (openswarm-lifecycle Limits; max_vms above is its `guests`)
+[helper]
+# the lifecycle helper starts this many guests at once (1..=8); the spec's sandbox.start_parallel stays within it
+concurrent_starts = 8
+# run-wide request bound: about five per guest (START, STATUS, FACTS, STOP) over a run; 256 held 52 guests
+requests = 4096
+facts_per_guest = 4000
+fact_bytes_per_guest = 8388608
+# the hard bound (256 MiB): 52 guests at the per-guest cap must not be refused by the run-wide one
+fact_bytes_total = 268435456
+
+[paths]
+root = "/etc/openswarm"
+state = "/var/lib/openswarm"
+run_root = "/run/openswarm"
+jail_base = "/srv/osw"
+units = "/etc/systemd/system"
+tmpfiles = "/etc/tmpfiles.d"
+limits_d = "/etc/security/limits.d"
+
+[gateway]
+mode = "mock"
+# mode = "openai"
+# upstream = "https://api.openai.com"
+# models = ["gpt-5-mini"]
+# provider_key_source = "/root/openswarm-provider.key"   # sealed to the gateway group, never printed

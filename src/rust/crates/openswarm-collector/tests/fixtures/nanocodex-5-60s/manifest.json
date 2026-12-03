@@ -1,0 +1,150 @@
+{
+  "run": "nanocodex-5-20261014t033949z",
+  "openswarm": {
+    "version": "0.1.0-rc.1",
+    "commit": "534b4011ea88"
+  },
+  "git": {
+    "commit": "534b4011ea8812725d68bef15b02506d6726c935",
+    "dirty": false,
+    "source": "checkout"
+  },
+  "startedAtMs": 1791949189759,
+  "endedAtMs": 1791949502551,
+  "wallMs": 312791,
+  "outcome": {
+    "ok": true,
+    "phase": "done",
+    "why": null,
+    "closeReason": "time limit",
+    "opened": true
+  },
+  "spec": {
+    "name": "nanocodex-5",
+    "world": "commons",
+    "agents": 5,
+    "client": "nanocodex"
+  },
+  "sandbox": {
+    "kind": "apple",
+    "reason": null,
+    "image": {
+      "reference": "openswarm-guest:nanocodex",
+      "digest": "sha256:0b31af3bff64f566440e07ce0213a53c881983c530c93dfc5003b3583b3030f6",
+      "digest_of": "manifest",
+      "index_digest": "sha256:0b6915ea06a0460f446caed88b8b26bf5f2e4b1b326dbfbb3b1ddc1509dd4d05",
+      "runtime": "container CLI 1.5.0 on macOS 27.0"
+    }
+  },
+  "hostUsers": "same user (uid 501): gateway, world and edge are separate processes of one user",
+  "world": {
+    "name": "commons",
+    "target": "commons",
+    "via": "dev",
+    "argv": [
+      "/home/operator/.local/bin/uv",
+      "run",
+      "--frozen",
+      "--quiet",
+      "--project",
+      "/home/operator/OpenSwarm-claude/py/openswarm",
+      "python",
+      "-m",
+      "openswarm.host",
+      "commons"
+    ],
+    "source_sha256": "sha256:a1f90951efe5dfb039642bf5641ced3fc3e5a6bdc23bd3732e690b291bbe0d28",
+    "source_files": 10
+  },
+  "observer": "127.0.0.1:63577",
+  "binaries": {
+    "openswarm": {
+      "path": "/home/operator/.local/osw/openswarm",
+      "sha256": "sha256:e27274513966f968cc38ea556df4e76e1186a178c59393deadc8df212cfc2f80"
+    },
+    "worldProgram": {
+      "path": "/home/operator/.local/bin/uv",
+      "sha256": "sha256:94fee727893cd7a6020fb9167c859f4ac6d8efa03c711dd2cd3b604984c577d7"
+    }
+  },
+  "stops": [
+    {
+      "provider": "apple",
+      "sandbox": "os-nanocodex-5-20261014t033949z-agent-1",
+      "checks": [
+        "container stop --time 10 os-nanocodex-5-20261014t033949z-agent-1: ok",
+        "container delete --force os-nanocodex-5-20261014t033949z-agent-1: ok",
+        "container inspect os-nanocodex-5-20261014t033949z-agent-1: not found",
+        "/private/tmp/os-454281a1c3ce/facts/agent-1/facts.sock: removed"
+      ]
+    },
+    {
+      "provider": "apple",
+      "sandbox": "os-nanocodex-5-20261014t033949z-agent-2",
+      "checks": [
+        "container stop --time 10 os-nanocodex-5-20261014t033949z-agent-2: ok",
+        "container delete --force os-nanocodex-5-20261014t033949z-agent-2: ok",
+        "container inspect os-nanocodex-5-20261014t033949z-agent-2: not found",
+        "/private/tmp/os-454281a1c3ce/facts/agent-2/facts.sock: removed"
+      ]
+    },
+    {
+      "provider": "apple",
+      "sandbox": "os-nanocodex-5-20261014t033949z-agent-3",
+      "checks": [
+        "container stop --time 10 os-nanocodex-5-20261014t033949z-agent-3: ok",
+        "container delete --force os-nanocodex-5-20261014t033949z-agent-3: ok",
+        "container inspect os-nanocodex-5-20261014t033949z-agent-3: not found",
+        "/private/tmp/os-454281a1c3ce/facts/agent-3/facts.sock: removed"
+      ]
+    },
+    {
+      "provider": "apple",
+      "sandbox": "os-nanocodex-5-20261014t033949z-agent-4",
+      "checks": [
+        "container stop --time 10 os-nanocodex-5-20261014t033949z-agent-4: ok",
+        "container delete --force os-nanocodex-5-20261014t033949z-agent-4: ok",
+        "container inspect os-nanocodex-5-20261014t033949z-agent-4: not found",
+        "/private/tmp/os-454281a1c3ce/facts/agent-4/facts.sock: removed"
+      ]
+    },
+    {
+      "provider": "apple",
+      "sandbox": "os-nanocodex-5-20261014t033949z-agent-5",
+      "checks": [
+        "container stop --time 10 os-nanocodex-5-20261014t033949z-agent-5: ok",
+        "container delete --force os-nanocodex-5-20261014t033949z-agent-5: ok",
+        "container inspect os-nanocodex-5-20261014t033949z-agent-5: not found",
+        "/private/tmp/os-454281a1c3ce/facts/agent-5/facts.sock: removed"
+      ]
+    }
+  ],
+  "stopErrors": [],
+  "hostStops": [
+    "edge: stopped (exit status: 0)",
+    "gateway: stopped (signal: 15 (SIGTERM))",
+    "world: stopped (exit status: 0)"
+  ],
+  "files": {
+    "access.jsonl": "sha256:1671423ec892699a6a85967595c138e873ff7c685bce4019b220b1f64319f9fe",
+    "config.json": "sha256:63259cab17d3993807c7f719c2a306062d1c3d419114ec170b71fb82b584e01e",
+    "edge.json": "sha256:5bd5c4e3bd290cc0cca6298d5e7a6253e74809eae903d64c6481070604a92419",
+    "events.jsonl": "sha256:231cab9c777b7c79b6ce49a0b0cd2820e9027303c14f68ed2f4f24977ac363fb",
+    "facts.jsonl": "sha256:3dc53df70fb20a96adc618cb4f4db8a8e9d4f89b5d53d72e8f7a3501b49c321c",
+    "final.json": "sha256:6c37403a601c8b2ab37b92e60f016a177dc5f2bdd863c53336e150edcf609e37",
+    "gateway.json": "sha256:7a943848e6bfae7a8812ecf51a91867eca4af3d15c55f46f8e69c850daa579a2",
+    "inputs.jsonl": "sha256:dae83b0382baec8d11661142b6674b41c007749d603322b196532ba00a464037",
+    "logs/edge.log": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/gateway.log": "sha256:bb714505b2c552eaef835cdc2752fd34b9ef8f5ce8e4b93ab0e34ed19d109685",
+    "logs/replay-world-program.log": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/world-program.log": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/world.log": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "probes.jsonl": "sha256:01d863522db6d92a5c66192e644311548dce40f79c4a177af36cc38a58230069",
+    "replay.json": "sha256:7f92cd2cfc310d5262b129d8a45f2384df64dc5b827bb15076404bfac08c3a62",
+    "spec.toml": "sha256:ac01a350c606ee69f1d23fe409fe52faae95531c77402084b14fd84030137282",
+    "spend.jsonl": "sha256:87036226dbf42df93a1ae305f61bb8747656f7652a7158fae2d8997fc39166e9",
+    "stats.jsonl": "sha256:cb5c17927364324dbe0388eadab407a0199b4628563513ade8ccf2d7f1bc6509",
+    "timings.jsonl": "sha256:8bff2e893ed870feb6925abafbe76fc5906e78f43fef8ba4edd8c6b7311ddcee",
+    "world.json": "sha256:107656fc156e2d9a0a5723fef6eaa0d616d3cfd86d5e72ce129d256b2aff5939"
+  }
+}

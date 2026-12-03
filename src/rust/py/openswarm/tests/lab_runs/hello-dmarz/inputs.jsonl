@@ -1,0 +1,5 @@
+{"k":"open","seq":1,"t":2611}
+{"agent":"agent-1","body":{"a":"order","price":160},"k":"act","seq":2,"t":8280}
+{"agent":"agent-1","body":{"a":"cancel"},"k":"act","seq":3,"t":19304}
+{"agent":"agent-1","body":{"a":"order","price":91},"k":"act","seq":4,"t":21623}
+{"agent":"agent-1","body":{"a":"order","price":123},"k":"act","seq":5,"t":49373}

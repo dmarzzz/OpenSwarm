@@ -1,0 +1,17 @@
+{
+  "agent.done": 1,
+  "agent.episode": 2,
+  "agent.survivors": 1,
+  "model.call": 6,
+  "probe": 27,
+  "run.phase": 7,
+  "run.plan": 1,
+  "run.sealed": 1,
+  "svc.state": 4,
+  "vm.state": 5,
+  "world.act": 2,
+  "world.closed": 1,
+  "world.open": 1,
+  "world.post": 3,
+  "world.standings": 2
+}

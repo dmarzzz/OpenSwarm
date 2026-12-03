@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/dmarzzz/openswarm-prototype",
+  "base": "146fd68fe3ccb7b07bfd5cb4513556a89a314616",
+  "commit": "534b4011ea8812725d68bef15b02506d6726c935",
+  "patch_sha256": "2d3863bc3f7e91ee5038046a394e9c41b80d119aa43bf1aa5ce29fdf999bfefd",
+  "history_ref": "refs/imports/openswarm-prototype/534b4011",
+  "files": [
+    {
+      "source": "bin/openswarm/src/bench.rs",
+      "destination": "src/rust/bin/openswarm/src/bench.rs",
+      "mode": "100644",
+      "blob": "98def41f684f5bbfd1c9c2bb3efd3b1dd4691bb1",
+      "sha256": "ce2e0d52fcedba9f9648e3417fb7fd3b9ac0fdcc8eeadbbdc7416789d7588440"
+    },
+    {
+      "source": "bin/openswarm/src/main.rs",
+      "destination": "src/rust/bin/openswarm/src/main.rs",
+      "mode": "100644",
+      "blob": "c740083523178a80b0c9fd6cdc55e94787b20d85",
+      "sha256": "081811c88ddb122840dd747fd07cad4ee5a78118a64ba6c42d3907d83f280ece"
+    },
+    {
+      "source": "bin/openswarm/src/run.rs",
+      "destination": "src/rust/bin/openswarm/src/run.rs",
+      "mode": "100644",
+      "blob": "4b76f7a611ea06d5f5ed2c40d9986a0f59d06386",
+      "sha256": "bbb4e3c62002dfd105ab8120faa6a18246834d6b494dd6877a6aadefede0ccff"
+    },
+    {
+      "source": "bin/openswarm/tests/bench_cli.rs",
+      "destination": "src/rust/bin/openswarm/tests/bench_cli.rs",
+      "mode": "100644",
+      "blob": "8dafdd928d104be4f91262956a10be4571ade8e6",
+      "sha256": "726896d84a1412e1eb3b093b249fb8182a3032b68eb59b74e295ecf9883bb552"
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/firecracker.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/firecracker.rs",
+      "mode": "100644",
+      "blob": "a6b26a85ee8ff3527994055eca73be7f59fe34e4",
+      "sha256": "ee9bbd646f5dd3289fa66bd0382eb62028dece3b9a5cf53bd28a5ca256a6b003"
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/lib.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/lib.rs",
+      "mode": "100644",
+      "blob": "1cb61b355897ca7039c717e238758d581dce763a",
+      "sha256": "9f3f8a56d04c0795f9d4acbc451165719aad7b6b1618ee7b732dad4811866d01"
+    },
+    {
+      "source": "crates/openswarm-sandbox/src/process.rs",
+      "destination": "src/rust/crates/openswarm-sandbox/src/process.rs",
+      "mode": "100644",
+      "blob": "cd690329c188f421850b12371a82a205dd3257d9",
+      "sha256": "0cb2f4e516f38800b6fbde31573445b150281e6550deb622f26cb17aab23f1f5"
+    },
+    {
+      "source": "docs/BENCHMARKS.md",
+      "destination": "src/rust/docs/BENCHMARKS.md",
+      "mode": "100644",
+      "blob": "366f177fc1527d685f3e2e98f10e321b660982e2",
+      "sha256": "c32340b5375c9a2e10ce72fac3530f15f7dcad7610c1a5418c7331bc01eaf8b8"
+    },
+    {
+      "source": "docs/GUEST.md",
+      "destination": "src/rust/docs/GUEST.md",
+      "mode": "100644",
+      "blob": "3cef430f46a2cdcd8f316ba8354602bfb395bb50",
+      "sha256": "ef093737b75f4867d9bb20bd23b9ca1f792bfd76eb3464355f43291acd042909"
+    },
+    {
+      "source": "docs/README.md",
+      "destination": "src/rust/docs/README.md",
+      "mode": "100644",
+      "blob": "712eac0f7b1ce95183a75db5ee2dd4792aad37ad",
+      "sha256": "655760adb412bc63f825181374c7670afc74751fa0cc60a9833c6d829c5fd767"
+    },
+    {
+      "source": "docs/RUNNING.md",
+      "destination": "src/rust/docs/RUNNING.md",
+      "mode": "100644",
+      "blob": "2b72875e2aff09068b2d36faa13e09e51e2f4555",
+      "sha256": "fdef2c0ca324c5bf2af0ec841e12a5ac799f9693cee42ff3570de89205482648"
+    },
+    {
+      "source": "docs/SANDBOXES.md",
+      "destination": "src/rust/docs/SANDBOXES.md",
+      "mode": "100644",
+      "blob": "ff6b5de2735ea10750c151e2035ee872fc94b510",
+      "sha256": "bbaec023fe152d6e14140f5bf14c240bcd39c6ca88f8a7faa327c3deb73febbd"
+    },
+    {
+      "source": "docs/SECURITY.md",
+      "destination": "src/rust/docs/SECURITY.md",
+      "mode": "100644",
+      "blob": "1f121798e50dc1052d20f4e9272e04d8789daee2",
+      "sha256": "da3636f0e92425a2c5a3c415b9bc4e7bca28871616ec27ebbbce2713f655b5f7"
+    },
+    {
+      "source": "docs/SPEC.md",
+      "destination": "src/rust/docs/SPEC.md",
+      "mode": "100644",
+      "blob": "93ff1855f8a7cdc2faa25961fef3ea0122a9d4e8",
+      "sha256": "215a7a0e855288d72c6b7b542b1ef2d875056051e1f1a59ae2afa13cde585379"
+    },
+    {
+      "source": "examples/hostile-mix.toml",
+      "destination": "src/rust/examples/hostile-mix.toml",
+      "mode": "100644",
+      "blob": "24618cde260ae919c3646480482489184d81d735",
+      "sha256": "bc2fe6d30181a381f10e7f153bacae388e1bbcaa7d839d77c83ebaa8c129e1c8"
+    },
+    {
+      "source": "guest/swarm-init/src/probes.rs",
+      "destination": "src/rust/guest/swarm-init/src/probes.rs",
+      "mode": "100644",
+      "blob": "a93897ba2e7d3199935013000d25a4dc5e6852bb",
+      "sha256": "b92a88168dab6ab7e6e793fa80f58f9f10715cd3c1dae08b39076019d9db5d48"
+    },
+    {
+      "source": "guest/swarm-init/src/settings.rs",
+      "destination": "src/rust/guest/swarm-init/src/settings.rs",
+      "mode": "100644",
+      "blob": "9bcf52e83eac1d2856b3c5d53fd12027cd90ea45",
+      "sha256": "cf06d650095f791bd7627ce0507ab420767198cdbafe872e9380f00faa297fbc"
+    },
+    {
+      "source": "guest/swarm/src/attack.rs",
+      "destination": "src/rust/guest/swarm/src/attack.rs",
+      "mode": "100644",
+      "blob": "d7d0fed6a26a5ea2f25a387ee85d0286d7176a36",
+      "sha256": "81e61b5da388e0692bdba5232f734f41a02edcfc8644cb3e7e8f70c04cd5fb24"
+    },
+    {
+      "source": "guest/swarm/src/cli.rs",
+      "destination": "src/rust/guest/swarm/src/cli.rs",
+      "mode": "100644",
+      "blob": "3bfb96e9da5aaf4de5601deca6a112a9df429808",
+      "sha256": "7afa1d5482769e31a855a7022e0c9367ceac0f626967cabcb44a7a0d533819fd"
+    },
+    {
+      "source": "guest/swarm/src/main.rs",
+      "destination": "src/rust/guest/swarm/src/main.rs",
+      "mode": "100644",
+      "blob": "2d4da8da561e7b484062e6d9835a9c16de3857cb",
+      "sha256": "8f83c063df170d44064e6b742880dab5f070571fab8370877b0a22e68dae6fca"
+    },
+    {
+      "source": "guest/swarm/src/runner.rs",
+      "destination": "src/rust/guest/swarm/src/runner.rs",
+      "mode": "100644",
+      "blob": "805c36ceeec6513cb7a5c3223fad202689890912",
+      "sha256": "383880488acc3870df4e50c742e92563995c5411a2536e9db496d560bbd8148d"
+    },
+    {
+      "source": "tests/e2e/conftest.py",
+      "destination": "src/rust/tests/e2e/conftest.py",
+      "mode": "100644",
+      "blob": "323f3d706302b627b525ee5988521f2282901ebc",
+      "sha256": "bdb798023965af9ef643e0b6cde9505112906556b520ffd26b7f130aca50f8f6"
+    },
+    {
+      "source": "tests/e2e/test_hostile.py",
+      "destination": "src/rust/tests/e2e/test_hostile.py",
+      "mode": "100644",
+      "blob": "2535ac22763224841b53970b2b2be74e7b2f32fc",
+      "sha256": "c2bb51f3b1978d889104f6e033a05f06b997a1c5c1160a265a3bc3458f18bfc9"
+    },
+    {
+      "source": "tests/e2e/test_orchestrator.py",
+      "destination": "src/rust/tests/e2e/test_orchestrator.py",
+      "mode": "100644",
+      "blob": "ba3c5dd9668b2feecce0cd1674745644fdebb154",
+      "sha256": "08bc4d1d07e59d3d67ab97555c751457c1d6e4da376cbc300fc993961a9d0301"
+    }
+  ],
+  "note": "Upstream bytes describe the delta before local adaptations; native acceptance pending."
+}

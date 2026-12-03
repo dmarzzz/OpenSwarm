@@ -1,0 +1,36 @@
+# mapnet / v2-hubs: the lab arm "hubs" of mapnet-v2-m1.
+# Source: lab experiment mapnet-v2-m1, arm hubs, run r2; world config copied from that run's arena-config.json.
+# Lab task bundle sha256:7a8b48948c38dec5109880c8a02116474ea6ff087f1c7064da1b00fc0663800c
+# Lab commit (run provenance harnessSha): a7d30ccfbbd1a4c712910523e0c53311a6ba6b9f
+# Same game also ran in: mapnet-v2-m2 (seed map-2), mapnet-v2-m3 (seed map-3)
+# Same game also ran in: mapnet-v3-m1..m3, v3b, v3c, v3d-m1/m2, v4-m*-r* (identical game; only the money caps differ:
+# Same game also ran in:   v3c/v3d per agent 0.30 USD, run cap 15; v4 per agent 0.23, run cap 11.25)
+# Same game also ran in: mapnet-pilot-1 (earlier bundle 46b792..., not available locally; config identical to this arm)
+# Lab result: combined score 12.62, map accuracy 25.24, route accuracy 0 (verdict fail)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "mapnet-v2-hubs"
+
+[world]
+name = "../world/task.py:MapNet"
+seed = "map-1"
+duration_s = 420
+standings_every_s = 15
+teams = "5x10"
+params = {towns = 200, regions = 5, roads = 320, crossRoads = 12, packets = 50, overlap = 2, splitPct = 15, questions = 20}
+budget = {actions = 60, perSecond = 1, burst = 4}
+channels = {inbox = 150, maxChars = 400, messageBudget = 100, topology = "liaison"}
+
+[agents]
+count = 50
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

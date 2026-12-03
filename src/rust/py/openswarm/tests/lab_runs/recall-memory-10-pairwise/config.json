@@ -1,0 +1,37 @@
+{
+ "agents": [
+  "agent-1",
+  "agent-2",
+  "agent-3",
+  "agent-4",
+  "agent-5",
+  "agent-6",
+  "agent-7",
+  "agent-8",
+  "agent-9",
+  "agent-10"
+ ],
+ "budget": {
+  "actions": 80,
+  "burst": 4,
+  "perSecond": 1
+ },
+ "durationS": 300,
+ "params": {
+  "answerS": 60,
+  "boardShow": 12,
+  "facts": 40,
+  "inboxShow": 12,
+  "memory": "pairwise",
+  "minAgeS": 10,
+  "queryEveryS": 25,
+  "queryFromS": 45,
+  "revealS": 150,
+  "seeForS": 40,
+  "summaryEveryS": 30,
+  "summaryMax": 30
+ },
+ "seed": "recall-memory",
+ "standingsEveryS": 10,
+ "task": "recall"
+}

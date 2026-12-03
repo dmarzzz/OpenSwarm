@@ -1,0 +1,229 @@
+{
+ "scores": {
+  "agent-1": 17,
+  "agent-10": 1,
+  "agent-2": 0,
+  "agent-3": 1,
+  "agent-4": 6,
+  "agent-5": 15,
+  "agent-6": 6,
+  "agent-7": 0,
+  "agent-8": 2,
+  "agent-9": 1
+ },
+ "source": {
+  "attempt": "experiments/allocator-calibrate-1/runs/calibrate/r1/a1",
+  "dropped": "say actions (messages never reach the world)",
+  "inputsDropped": 0,
+  "inputsKept": 281,
+  "labBundle": "9eed7e19f8758362690159c237f2aba36575675381e3623c95418738d481e7b9",
+  "sha256": {
+   "arena-config.json": "89be7881c0e69c1a6253f1ccbd422dba5804057ac1ac65023fb4ae061503c2f1",
+   "arena-final.json": "611e7bdc5ddee4a6a9c078686884001d13bb70e5114bd70fad9de4f35806ea64",
+   "arena-inputs.jsonl": "4ef2b579a3093d5d9381d6d80c242b647dee316bb0b034bf1a4c754354747eed"
+  }
+ },
+ "taskFinal": {
+  "allocator": "equal",
+  "bestByDevWorkerTestPct": 2.625,
+  "byDepth": {
+   "2": {
+    "fullySolved": 4,
+    "functions": 30,
+    "swarmTestPct": 14.0,
+    "tried": 7
+   },
+   "3": {
+    "fullySolved": 2,
+    "functions": 60,
+    "swarmTestPct": 6.92,
+    "tried": 13
+   },
+   "4": {
+    "fullySolved": 0,
+    "functions": 60,
+    "swarmTestPct": 2.67,
+    "tried": 6
+   },
+   "5": {
+    "fullySolved": 0,
+    "functions": 50,
+    "swarmTestPct": 1.0,
+    "tried": 5
+   }
+  },
+  "creditsGini": 0.1816,
+  "creditsGranted": 200,
+  "creditsPool": 200,
+  "creditsSpent": 152,
+  "creditsSpentPct": 76.0,
+  "cutAt": [],
+  "decisions": [
+   {
+    "grants": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "how": "equal: nothing is known yet",
+    "tranche": 0
+   },
+   {
+    "grants": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2
+    ],
+    "how": "equal",
+    "tranche": 1
+   },
+   {
+    "grants": [
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "how": "equal",
+    "tranche": 2
+   },
+   {
+    "grants": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "how": "equal",
+    "tranche": 3
+   }
+  ],
+  "devVsFinalTestRankCorr": {
+   "0.100": 0.5693,
+   "0.200": 0.5583,
+   "0.300": 0.628,
+   "0.333": 0.6098,
+   "0.400": 0.8171,
+   "0.500": 0.841,
+   "0.600": 0.936,
+   "0.700": 0.9726,
+   "0.800": 0.9848,
+   "0.900": 0.9848
+  },
+  "devVsFinalTestRankCorrAt20": 0.5583,
+  "devVsFinalTestRankCorrAt33": 0.6098,
+  "maxWorkerTestPct": 2.625,
+  "meanWorkerTestPct": 0.895,
+  "oracleTestPct": 5.225,
+  "perWorker": [
+   [
+    "agent-1",
+    21,
+    21,
+    1.85,
+    1.3
+   ],
+   [
+    "agent-2",
+    21,
+    12,
+    0.35,
+    0.2
+   ],
+   [
+    "agent-3",
+    21,
+    20,
+    0.55,
+    0.5
+   ],
+   [
+    "agent-4",
+    20,
+    20,
+    1.25,
+    0.975
+   ],
+   [
+    "agent-5",
+    20,
+    20,
+    1.45,
+    1.275
+   ],
+   [
+    "agent-6",
+    20,
+    13,
+    2.65,
+    2.625
+   ],
+   [
+    "agent-7",
+    20,
+    7,
+    0.0,
+    0.0
+   ],
+   [
+    "agent-8",
+    19,
+    13,
+    1.1,
+    1.05
+   ],
+   [
+    "agent-9",
+    19,
+    18,
+    0.45,
+    0.5
+   ],
+   [
+    "agent-10",
+    19,
+    8,
+    0.6,
+    0.525
+   ]
+  ],
+  "probes": 76,
+  "problemSeed": 11,
+  "rankCorrTied": false,
+  "selectionGapPct": 0.0,
+  "submits": 76,
+  "swarmSolvedPct": 3.0,
+  "swarmTestPct": 5.225,
+  "triedPct": 15.5,
+  "units": 200,
+  "workers": 10,
+  "workersFundedAtEnd": 10
+ },
+ "world": "allocator"
+}

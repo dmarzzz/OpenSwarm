@@ -1,0 +1,17 @@
+# The walkthrough's game: four scripted traders in the market world for 30 seconds, as plain host processes.
+# The process sandbox has no isolation; it is for trusted scripted agents, which is what these are.
+name = "walkthrough"
+
+[world]
+name = "market"
+seed = 7
+duration_s = 30
+
+[agents]
+count = 4
+client = "scripted"
+policy = "greedy"
+
+[sandbox]
+kind = "process"
+reason = "the walkthrough: four trusted scripted agents, no isolation needed"

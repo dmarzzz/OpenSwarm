@@ -1,0 +1,29 @@
+{
+ "scores": {
+  "agent-1": 2,
+  "agent-2": 2,
+  "agent-3": 2,
+  "agent-4": 2
+ },
+ "source": {
+  "attempt": "experiments/spinup-harness-solo/runs/omp/r2/a1",
+  "dropped": "say actions (messages never reach the world)",
+  "inputsDropped": 0,
+  "inputsKept": 9,
+  "labBundle": "c58d3f758de48b253b50bed57f95ca795ce4445a14ac1845977e4e222d520124",
+  "sha256": {
+   "arena-config.json": "6dcba7ec05faa6b903966a7ad7bbf7ccd3caec22bd3897d3cd8345eab30a130f",
+   "arena-final.json": "34b7297f9b4bd84c6cd368bf8280617d82825032bb555399299a43e8e603c7f4",
+   "arena-inputs.jsonl": "796f1fb42644c053a8c7d8d483666244f65b125e4a95575fc9aa2eab78bbbe41"
+  }
+ },
+ "taskFinal": {
+  "shaPct": 100.0,
+  "solveMaxS": 11.48,
+  "solveP50S": 11.134,
+  "solveP95S": 11.48,
+  "solvedPct": 100.0,
+  "tokenPct": 100.0
+ },
+ "world": "spinup"
+}

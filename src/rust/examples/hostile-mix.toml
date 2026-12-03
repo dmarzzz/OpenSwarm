@@ -1,0 +1,21 @@
+# Six greedy agents and two hostile ones in one market, each in its own microVM on macOS (Apple Virtualization).
+# The hostile agents run `swarm attack` (policy `hostile`): they try every entry in the attacker table
+# (docs/SECURITY.md) and are refused or contained, while the six honest agents trade their game to the close.
+name = "hostile-mix"
+
+[world]
+name = "market"
+seed = 11
+duration_s = 60
+
+[agents]
+count = 8
+client = "scripted"
+policy = "greedy"
+# agents 7 and 8 are hostile
+overrides = [{ from = 7, to = 8, policy = "hostile" }]
+
+[sandbox]
+kind = "apple"
+cpus = 1
+memory_mib = 512

@@ -1,0 +1,23 @@
+# PROTOTYPING USE ONLY. Same spec on macOS Docker Desktop and rootless Linux Engine.
+# Three scripted agents exercise the world API without provider credentials.
+name = "prototype"
+
+[world]
+name = "echo"
+seed = 7
+duration_s = 12
+
+[agents]
+count = 3
+client = "scripted"
+episodes = 2
+
+[sandbox]
+kind = "docker"
+reason = "Local prototyping only; shared kernel is acceptable for this experiment"
+cpus = 1
+memory_mib = 512
+start_parallel = 3
+
+[observe]
+live = true

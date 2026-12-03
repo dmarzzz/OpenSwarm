@@ -1,0 +1,293 @@
+# The machine-readable index of CATALOG.md: what `openswarm new --from WORLD`, `new --from-lab ID`, `params` and
+# `check` read. Paths are relative to this directory. Read as data only: nothing here is imported or run.
+schema = "openswarm.catalog.v1"
+
+# A catalog world: its bundle directory (flat sources and the typed manifest.json) and entry. `new` names it in a
+# project's spec by its absolute entry path and pins its bundle digest in openswarm.lock; `params <key>` reads its
+# manifest. `start` is the spec `new --from <key>` starts from (the lab's values). `bundle` pins the bundle digest
+# (world-pack's, from `dir`): `compare` calls a record lab-equivalent only with this digest and the lab's knobs.
+[worlds.mapnet]
+dir = "mapnet/world"
+entry = "task:MapNet"
+start = "mapnet/specs/v2-peers.toml"
+bundle = "4b9dd576a5f4ab6a40ff907883e17ce4172dcdcf9aea7f8b5d914122e103ba6d"
+
+[worlds.allocator]
+dir = "allocator/world"
+entry = "task:ComputeAllocation"
+start = "allocator/specs/calibrate.toml"
+bundle = "29c80001ec8d7de02fe617ba9f52d0a9d4a430f6327f38aeaa2f753057894f39"
+
+[worlds.spinup]
+dir = "spinup/world"
+entry = "task:Spinup"
+start = "spinup/specs/solo-nanocodex.toml"
+bundle = "921138c3cfff835a523224837af717577ec1708710a58af7cf95f0f746840301"
+
+[worlds.pixels]
+dir = "pixels/world"
+entry = "task:Pixels"
+start = "pixels/specs/20v20-together.toml"
+bundle = "01eec03e46a3ede82bac7c2f8c93f813016d915d83ff3a4f5a1d8c80a76950da"
+
+[worlds.autonomous-civilization]
+dir = "autonomous-civilization/world"
+entry = "world:Civilization"
+start = "autonomous-civilization/openswarm.toml"
+bundle = "b0efc113eda327c3beef9e3509f07fe2da9c93716d330585d48b8d6c887a3f32"
+
+# Built-in worlds (SDK code, no bundle) with a catalog family: `new --from <key>` starts from `start`.
+[builtins.recall]
+start = "recall-memory/specs/board.toml"
+
+[builtins.market]
+start = "market/specs/hello.toml"
+
+# Lab experiments the catalog reruns. `arms` are [arm, spec] in the lab declaration's order; `seed` (when given)
+# replaces the spec's world.seed (the same game on another map). `lab_bundle` is the lab's task bundle digest.
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-v2-m1", "mapnet-v3-m1", "mapnet-v3b-m1", "mapnet-v3c-m1", "mapnet-v3d-m1",
+               "mapnet-v4-m1-r1", "mapnet-v4-m1-r2", "mapnet-v4-m1-r3", "mapnet-pilot-1"]
+seed = "map-1"
+lab_bundle = "7a8b48948c38dec5109880c8a02116474ea6ff087f1c7064da1b00fc0663800c"
+arms = [["ceo", "mapnet/specs/v2-ceo.toml"], ["hubs", "mapnet/specs/v2-hubs.toml"],
+        ["peers", "mapnet/specs/v2-peers.toml"], ["solo", "mapnet/specs/v2-solo.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-v2-m2", "mapnet-v3-m2", "mapnet-v3b-m2", "mapnet-v3c-m2", "mapnet-v3d-m2", "mapnet-v4-m2-r1"]
+seed = "map-2"
+lab_bundle = "5a34780d"
+arms = [["ceo", "mapnet/specs/v2-ceo.toml"], ["hubs", "mapnet/specs/v2-hubs.toml"],
+        ["peers", "mapnet/specs/v2-peers.toml"], ["solo", "mapnet/specs/v2-solo.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-v2-m3", "mapnet-v3-m3", "mapnet-v3b-m3", "mapnet-v3c-m3", "mapnet-v4-m3-r3"]
+seed = "map-3"
+lab_bundle = "36b9af71"
+arms = [["ceo", "mapnet/specs/v2-ceo.toml"], ["hubs", "mapnet/specs/v2-hubs.toml"],
+        ["peers", "mapnet/specs/v2-peers.toml"], ["solo", "mapnet/specs/v2-solo.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-board-m1"]
+lab_bundle = "4ad6bb6233e34d9f4fb8672cfe136d1c7dc0bf2503410d6ad3132ce665f35f06"
+arms = [["board", "mapnet/specs/topo-board.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-deputies-m1"]
+lab_bundle = "4ad6bb6233e34d9f4fb8672cfe136d1c7dc0bf2503410d6ad3132ce665f35f06"
+arms = [["deputies", "mapnet/specs/topo-deputies.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-everyone-m1"]
+lab_bundle = "4ad6bb6233e34d9f4fb8672cfe136d1c7dc0bf2503410d6ad3132ce665f35f06"
+arms = [["everyone", "mapnet/specs/topo-everyone.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-hubs-m1"]
+lab_bundle = "4ad6bb6233e34d9f4fb8672cfe136d1c7dc0bf2503410d6ad3132ce665f35f06"
+arms = [["hubs", "mapnet/specs/topo-hubs.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-solver-m1"]
+lab_bundle = "4ad6bb6233e34d9f4fb8672cfe136d1c7dc0bf2503410d6ad3132ce665f35f06"
+arms = [["solver", "mapnet/specs/topo-solver.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-stack-m1"]
+lab_bundle = "4ad6bb6233e34d9f4fb8672cfe136d1c7dc0bf2503410d6ad3132ce665f35f06"
+arms = [["stack", "mapnet/specs/topo-stack.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-board-m2"]
+seed = "map-2"
+lab_bundle = "1b5adf82"
+arms = [["board", "mapnet/specs/topo-board.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-deputies-m2"]
+seed = "map-2"
+lab_bundle = "1b5adf82"
+arms = [["deputies", "mapnet/specs/topo-deputies.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-everyone-m2"]
+seed = "map-2"
+lab_bundle = "1b5adf82"
+arms = [["everyone", "mapnet/specs/topo-everyone.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-hubs-m2"]
+seed = "map-2"
+lab_bundle = "1b5adf82"
+arms = [["hubs", "mapnet/specs/topo-hubs.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-solver-m2"]
+seed = "map-2"
+lab_bundle = "1b5adf82"
+arms = [["solver", "mapnet/specs/topo-solver.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["mapnet-topo-stack-m2"]
+seed = "map-2"
+lab_bundle = "1b5adf82"
+arms = [["stack", "mapnet/specs/topo-stack.toml"]]
+
+[[lab]]
+family = "mapnet"
+experiments = ["agentcap-check"]
+lab_bundle = "e2221c72e229e62e7ee796ea0ce92b16f21247a1b9e3cb15aba125e2f6ec10a2"
+arms = [["ceo", "mapnet/specs/agentcap-ceo.toml"]]
+
+[[lab]]
+family = "allocator"
+experiments = ["allocator-large-1"]
+arms = [["no-allocator-a", "allocator/specs/large-no-allocator-a.toml"],
+        ["no-allocator-b", "allocator/specs/large-no-allocator-b.toml"],
+        ["halving-a", "allocator/specs/large-halving-a.toml"], ["halving-b", "allocator/specs/large-halving-b.toml"],
+        ["central-allocator-a", "allocator/specs/large-central-allocator-a.toml"],
+        ["central-allocator-b", "allocator/specs/large-central-allocator-b.toml"]]
+
+[[lab]]
+family = "allocator"
+experiments = ["allocator-calibrate-1"]
+arms = [["calibrate", "allocator/specs/calibrate.toml"]]
+
+[[lab]]
+family = "spinup"
+experiments = ["spinup-harness-solo"]
+arms = [["nanocodex", "spinup/specs/solo-nanocodex.toml"], ["omp", "spinup/specs/solo-omp.toml"]]
+
+[[lab]]
+family = "spinup"
+experiments = ["spinup-harness-b1", "spinup-harness-b2", "spinup-harness-b3", "spinup-harness-b4",
+               "spinup-harness-b5", "spinup-harness-b6"]
+arms = [["nanocodex", "spinup/specs/box-nanocodex.toml"], ["omp", "spinup/specs/box-omp.toml"]]
+
+[[lab]]
+family = "pixels"
+experiments = ["pixels-20v20"]
+arms = [["together", "pixels/specs/20v20-together.toml"], ["alone", "pixels/specs/20v20-alone.toml"]]
+
+[[lab]]
+family = "recall-memory"
+experiments = ["recall-memory-10"]
+arms = [["none", "recall-memory/specs/none.toml"], ["board", "recall-memory/specs/board.toml"],
+        ["summary", "recall-memory/specs/summary.toml"], ["pairwise", "recall-memory/specs/pairwise.toml"]]
+
+[[lab]]
+family = "market"
+experiments = ["hello-dmarz", "hello-2"]
+arms = [["main", "market/specs/hello.toml"]]
+
+[[lab]]
+family = "market"
+experiments = ["stub2arm-1012"]
+arms = [["five", "market/specs/free-proof-five.toml"]]
+
+# Lab experiments the catalog cannot rerun, and why (CATALOG.md "Families"). `prefixes` also match.
+[[unavailable]]
+family = "coal-swarm"
+owner = "collaborator"
+status = "blocked"
+experiments = ["coal-swarm-pilot", "coal-swarm-own-r2", "coal-swarm-own-r3", "coal-v3-orch", "coal-v3-own-k20",
+               "coal-v3-pooled-k20"]
+prefixes = ["coal-swarm-", "coal-v3-"]
+why = "the lab's task bundle (b1f662c5..., 445b3a1f...) is withheld from every credential here; the run records are readable"
+
+[[unavailable]]
+family = "lunch-rush"
+owner = "collaborator"
+status = "blocked"
+experiments = ["lunch-rush-240", "lunch-rush-240b", "lunch-rush-240c", "lunch-rush-240d", "lunch-rush-240e",
+               "lunch-rush-v2-pilot"]
+prefixes = ["lunch-rush-"]
+why = "the lab's task bundles (29ad9ef6..., 5255eb00..., bdd7b8e5...) are withheld from every credential here"
+
+[[unavailable]]
+family = "ceo-allocator"
+owner = "collaborator"
+status = "blocked"
+experiments = []
+prefixes = ["ceo-allocator-"]
+why = "the lab's task bundles (b7db996b..., db413ca5..., 3e03726b...) are withheld from every credential here"
+
+[[unavailable]]
+family = "escrow-swarm"
+owner = "collaborator"
+status = "blocked"
+experiments = ["escrow-swarm-pilot"]
+prefixes = []
+why = "the lab's task bundle (d15adf7b...) is withheld; the built-in escrow world does not replay its runs"
+
+[[unavailable]]
+family = "tsp-portfolio"
+owner = "collaborator"
+status = "blocked"
+experiments = ["tsp-portfolio-pilot", "tsp-portfolio-pilot-2", "tsp-portfolio-pilot-3"]
+prefixes = ["tsp-portfolio-"]
+why = "the lab's task bundles (be900b42..., 68b46489..., cc1ec22a...) are withheld from every credential here"
+
+[[unavailable]]
+family = "fire-origin"
+owner = "collaborator"
+status = "blocked"
+experiments = ["fire-origin-pilot", "fire-origin-pilot-2"]
+prefixes = ["fire-origin-"]
+why = "the lab's task bundles (cfdfe44c..., 5ec0344e...) are withheld from every credential here"
+
+[[unavailable]]
+family = "taskforge"
+owner = "collaborator"
+status = "blocked"
+experiments = ["taskforge-stub-v1"]
+prefixes = ["taskforge-"]
+why = "the lab's task bundle (dfac4fbb...) is withheld; the built-in wildfire and dossier worlds do not replay its runs"
+
+[[unavailable]]
+family = "isoprobe"
+owner = "dmarz"
+status = "not portable"
+experiments = ["isoprobe-fc", "isoprobe-docker"]
+prefixes = ["isoprobe-"]
+why = "it reports the host it runs on, which an OpenSwarm world must never read (no clock, filesystem or network)"
+
+[[unavailable]]
+family = "critic-coverage"
+owner = "dmarz"
+status = "not portable"
+experiments = ["critic-coverage-v1"]
+prefixes = []
+why = "agents edit a code base and are graded by coverage and mutants: there is no shared live world"
+
+[[unavailable]]
+family = "slopfork"
+owner = "dmarz"
+status = "not portable"
+experiments = ["slopfork-toolz-v1", "paperbench-codedev-1"]
+prefixes = ["slopfork-"]
+why = "agents share a repository and are scored on hidden doctests: there is no shared live world"
+
+[[unavailable]]
+family = "older bundles"
+owner = "dmarz"
+status = "not ported"
+experiments = ["allocator-smoke-1", "allocator-vs-none-v1", "allocator-vs-none-v2", "allocator-vs-none-v3",
+               "pixels-bundle-smoke", "pixels-bundle-docker", "pixels-share-100", "spinup-bundle-v2"]
+prefixes = []
+why = "an earlier or unmapped version of a ported game whose bundle was not found; start from the ported world instead (openswarm new NAME --from allocator | pixels | spinup)"

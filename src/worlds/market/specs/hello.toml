@@ -1,0 +1,29 @@
+# market / hello: the lab arm "main" of hello-dmarz.
+# Source: lab experiment hello-dmarz, arm main, run r1; world config copied from that run's arena-config.json.
+# Lab arena task tasks/games/hello--market-1.json (built-in world)
+# Lab commit (run provenance harnessSha): unknown
+# Same game also ran in: hello-2, smoke-*, green-hello-1012*, blue-hello-1012, pi-e2e-1012, final-e2e-1012, canary-lab (lab smoke tests)
+# Lab result: final score 0 (verdict pass)
+# Mock gateway by default (no provider calls). The lab ran real models: set gateway.mode = "openai"
+# and supply the provider key at preparation to reproduce it; there are no spend caps (spend is recorded, never gated).
+name = "market-hello"
+
+[world]
+name = "market"
+seed = "hello"
+duration_s = 60
+standings_every_s = 10
+
+[agents]
+count = 1
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "mock"
+models = ["gpt-6-luna"]

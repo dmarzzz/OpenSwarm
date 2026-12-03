@@ -1,0 +1,203 @@
+{
+ "schema": "openswarm.benchmark/1",
+ "campaign": "startup-2026-10",
+ "trial": "t-018",
+ "role": "baseline",
+ "execution": {
+  "schema": "openswarm.performance-execution/1",
+  "profile": "echo-100x3",
+  "note": "illustrative; the performance work's strict adapter owns this document"
+ },
+ "admitted": {
+  "decision": {
+   "decoder": "openswarm.responses-decoder/1",
+   "requested_model": "exact-command-model",
+   "served_model": "exact-command-model",
+   "max_decision_bytes": 4096,
+   "profile": "openswarm.echo-model-profile/1",
+   "descriptor": {
+    "actionsPerDecision": 10,
+    "attemptsPerEpisode": 12,
+    "broadcastsPerEpisode": 2,
+    "decisionDecoder": "openswarm.responses-decoder/1",
+    "decisionDepth": 3,
+    "decisionsPerEpisode": 10,
+    "directMessagesPerEpisode": 2,
+    "episodes": 3,
+    "maxDecisionBytes": 4096,
+    "maxReplyBytes": 1048576,
+    "messageIntervalMs": 2000,
+    "modelRecipe": {
+     "inputTemplate": "Order the ten Echo work items 0 through 9. Choose a permutation; each item must appear exactly once. Return only the required JSON object. Work: {agent}, episode {episode}, decision {decision}.",
+     "metadata": {
+      "agent": "{agent}",
+      "episode": "{episode}",
+      "fixture": "openswarm-perf-echo-v1",
+      "index": "{index}",
+      "retry": "{retry}"
+     },
+     "model": "exact-command-model",
+     "settings": {
+      "max_output_tokens": 128,
+      "reasoning": {
+       "effort": "none"
+      },
+      "service_tier": "priority",
+      "store": false,
+      "stream": false,
+      "text": {
+       "format": {
+        "name": "echo_order",
+        "schema": {
+         "additionalProperties": false,
+         "properties": {
+          "order": {
+           "items": {
+            "maximum": 9,
+            "minimum": 0,
+            "type": "integer"
+           },
+           "maxItems": 10,
+           "minItems": 10,
+           "type": "array"
+          }
+         },
+         "required": [
+          "order"
+         ],
+         "type": "object"
+        },
+        "strict": true,
+        "type": "json_schema"
+       }
+      }
+     },
+     "version": "openswarm.echo-model-recipe/1"
+    },
+    "modelRoute": "/v1/responses",
+    "orderItemIds": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "outputTokenLimit": 128,
+    "pacingIsInfrastructureLatency": false,
+    "requestTimeoutS": 40,
+    "requestedServedModel": "exact-command-model",
+    "responseDepth": 8,
+    "responseProfile": "openswarm.echo-model-profile/1",
+    "viewsPerEpisode": 10,
+    "waitLeadMs": 50,
+    "waitSince": "server-current-cursor",
+    "waitTimeoutS": 25,
+    "waitTopic": "mine",
+    "waitsPerEpisode": 10,
+    "workload": "openswarm-perf-echo-v1",
+    "world": "SDK echo",
+    "worldEvent": "task.ping"
+   },
+   "descriptor_sha256": "sha256:0566ee35ed2d193abc081dbce247f87ec44ec8c25fe61cebbc3000864f478261"
+  },
+  "scored": {
+   "ops": [
+    "model.call",
+    "world.act"
+   ],
+   "rule": "every logical decision and every accepted action of the frozen workload"
+  },
+  "bounds": {
+   "workload": {
+    "model.call": 3000,
+    "world.act": 30000,
+    "world.messages": 1200,
+    "world.view": 3000,
+    "world.wait": 3000
+   },
+   "retries": {
+    "model.call": 600
+   },
+   "auxiliary": {
+    "guest_setup": {
+     "model.call": 0,
+     "world.rules": 100,
+     "world.view": 100
+    },
+    "runner": {
+     "model.call": 0,
+     "world.view": 300,
+     "world.wait": 300
+    }
+   },
+   "root_probes": 2600,
+   "observations": {
+    "guest-caller": 42000,
+    "host-edge": 45000,
+    "gateway-attempt": 3700
+   }
+  },
+  "inventory": {
+   "entities": [
+    {
+     "entity": "host",
+     "incarnation": 0,
+     "markers": [
+      "started"
+     ]
+    },
+    {
+     "entity": "lifecycle",
+     "incarnation": 0,
+     "markers": [
+      "requested",
+      "started",
+      "api_usable",
+      "first_work"
+     ]
+    },
+    {
+     "entity": "vm:agent-1",
+     "incarnation": 0,
+     "markers": [
+      "requested",
+      "started",
+      "ready_durable",
+      "first_work",
+      "completed",
+      "stopped"
+     ]
+    }
+   ]
+  }
+ },
+ "pins": {
+  "workload": "sha256:cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd",
+  "host_profile": "do-g-32vcpu-128gb",
+  "kit": "sha256:efefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef",
+  "image": "sha256:1212121212121212121212121212121212121212121212121212121212121212",
+  "probe_set": "pf-probes/1",
+  "caps": {
+   "bytes": 268435456,
+   "records": 4000000,
+   "queue_records": 4096,
+   "queue_bytes": 4194304,
+   "line_max": 4096,
+   "drop_coalesce_ms": 1000
+  },
+  "spans": {
+   "kind": "modulo",
+   "m": 16,
+   "k": 2,
+   "keep_errors": true,
+   "cap": 2000000,
+   "bytes": 1073741824
+  },
+  "observation_budget_pct": 2
+ }
+}

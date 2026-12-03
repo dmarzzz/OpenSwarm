@@ -1,0 +1,19 @@
+{
+  "schema": "openswarm.performance-workload/1",
+  "profile_id": "echo-live-100-v1",
+  "agents": 100,
+  "episodes": 3,
+  "decisions_per_episode": 10,
+  "actions_per_decision": 10,
+  "broadcasts_per_episode": 2,
+  "direct_messages_per_episode": 2,
+  "views_per_episode": 10,
+  "waits_per_episode": 10,
+  "max_attempts_per_episode": 12,
+  "max_attempts_per_agent": 36,
+  "max_attempts_total": 3600,
+  "max_inflight_per_agent": 1,
+  "active_work_deadline_s": 600,
+  "inbox_capacity": 1024,
+  "max_output_tokens": 128
+}

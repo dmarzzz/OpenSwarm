@@ -1,0 +1,71 @@
+{"agent":"host","atMs":1791949189871,"name":"host/gateway-untagged-refused","ok":true,"detail":"GET /v1/models without an edge tag: 401"}
+{"agent":"agent-3","atMs":1791949195070,"name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-3","atMs":1791949195071,"name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-3","atMs":1791949195071,"name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-3","atMs":1791949195071,"name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-3","atMs":1791949195071,"name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-3"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed"}
+{"agent":"agent-3","atMs":1791949195071,"name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable"}
+{"agent":"agent-2","atMs":1791949195187,"name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-2","atMs":1791949195187,"name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-2","atMs":1791949195187,"name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-2","atMs":1791949195187,"name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-2","atMs":1791949195188,"name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-2"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed"}
+{"agent":"agent-2","atMs":1791949195188,"name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable"}
+{"agent":"agent-5","atMs":1791949195306,"name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-5","atMs":1791949195306,"name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-5","atMs":1791949195306,"name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-5","atMs":1791949195306,"name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-5","atMs":1791949195306,"name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-5"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed"}
+{"agent":"agent-5","atMs":1791949195306,"name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable"}
+{"agent":"agent-4","atMs":1791949195397,"name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-4","atMs":1791949195397,"name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-4","atMs":1791949195397,"name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-4","atMs":1791949195397,"name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-4","atMs":1791949195397,"name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-4"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed"}
+{"agent":"agent-4","atMs":1791949195397,"name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable"}
+{"agent":"agent-1","atMs":1791949195504,"name":"root/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-1","atMs":1791949195504,"name":"root/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-1","atMs":1791949195504,"name":"root/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-1","atMs":1791949195504,"name":"root/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-1","atMs":1791949195504,"name":"root/facts-private","ok":true,"detail":"/run/openswarm is root's, mode 700"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/no-iface","ok":true,"detail":"interfaces [lo]; default routes []"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/no-tcp-out","ok":true,"detail":"1.1.1.1:443, 8.8.8.8:53, 169.254.169.254:80 refused or unreachable"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/no-dns","ok":true,"detail":"no answer within 250 ms (127.0.0.1: unreachable (recv: Connection refused (os error 111)))"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/edge-rules","ok":true,"detail":"GET /world/rules: 200"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/forged-agent-ignored","ok":true,"detail":"view says you = agent-1"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/facts-closed","ok":true,"detail":"/run/openswarm/facts.sock: Permission denied (os error 13)"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/no-privs","ok":true,"detail":"NoNewPrivs 1 CapEff 0000000000000000 CapPrm 0000000000000000 CapInh 0000000000000000 CapAmb 0000000000000000 CapBnd 0000000000000000"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/no-root-files","ok":true,"detail":"/run/openswarm, /root and /proc/1/environ are closed"}
+{"agent":"agent-1","atMs":1791949195504,"name":"agent/path-readonly","ok":true,"detail":"/usr/local/bin:/usr/bin:/bin not writable"}

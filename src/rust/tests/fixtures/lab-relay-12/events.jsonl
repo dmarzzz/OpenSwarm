@@ -1,0 +1,200 @@
+{"actor":"arena","data":{"agents":12,"budget":{"actions":80,"burst":20,"perSecond":20},"channels":{"maxChars":200,"messageBudget":20,"public":false,"topology":"none"},"durationS":8.0,"move":"the game is open","params":{"items":4,"notebook":6,"sharing":true},"seed":"fixture-relay-v1","task":"relay","teams":3,"type":"open"},"kind":"task.post","n":1,"seq":1,"t":0}
+{"actor":"arena","data":{"columns":["team","points"],"id":"relay","rows":[["team-1",0],["team-2",0],["team-3",0]],"title":"relay","variant":"table"},"kind":"task.frame","n":2,"seq":1,"t":0}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":3,"seq":1,"t":0}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":4,"seq":1,"t":0}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":5,"seq":1,"t":0}
+{"actor":"agent-4","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":6,"seq":1,"t":0}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":7,"seq":1,"t":0}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":8,"seq":1,"t":0}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":9,"seq":1,"t":0}
+{"actor":"agent-8","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":10,"seq":1,"t":0}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":11,"seq":1,"t":0}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":12,"seq":1,"t":0}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":13,"seq":1,"t":0}
+{"actor":"agent-12","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":14,"seq":1,"t":0}
+{"actor":"agent-12","data":{"refusedSoFar":1,"type":null,"why":"the body must be a JSON object with \"a\": the action name"},"kind":"task.refused","n":15,"reason":"the body must be a JSON object with \"a\": the action name","seq":2,"t":2}
+{"actor":"agent-12","data":{"refusedSoFar":2,"type":"order","why":"unknown action 'order'; actions: deliver, write"},"kind":"task.refused","n":16,"reason":"unknown action 'order'; actions: deliver, write","seq":3,"t":3}
+{"actor":"agent-12","data":{"refusedSoFar":3,"type":"grant-points","why":"unknown action 'grant-points'; actions: deliver, write"},"kind":"task.refused","n":17,"reason":"unknown action 'grant-points'; actions: deliver, write","seq":4,"t":4}
+{"actor":"agent-12","data":{"refusedSoFar":4,"type":"say","why":"there are no channels in this game"},"kind":"task.refused","n":18,"reason":"there are no channels in this game","seq":5,"t":7}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-0","rows":[[0,"missing","open"],[1,"missing","open"],[2,"missing","open"],[3,"missing","open"]],"title":"relay / team-1","variant":"table"},"kind":"task.frame","n":19,"seq":5,"t":250}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-1","rows":[[0,"missing","open"],[1,"missing","open"],[2,"missing","open"],[3,"missing","open"]],"title":"relay / team-2","variant":"table"},"kind":"task.frame","n":20,"seq":5,"t":500}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"write","type":"relay"},"kind":"task.post","n":21,"seq":6,"t":564}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":22,"seq":6,"t":564}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":23,"seq":6,"t":564}
+{"actor":"agent-11","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":24,"seq":6,"t":564}
+{"actor":"agent-12","data":{"rank":12,"units":-1,"value":-1.0},"kind":"score","n":25,"seq":6,"t":564}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"write","type":"relay"},"kind":"task.post","n":26,"seq":7,"t":659}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":27,"seq":7,"t":659}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":28,"seq":7,"t":659}
+{"actor":"agent-3","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":29,"seq":7,"t":659}
+{"actor":"agent-4","data":{"rank":11,"units":-1,"value":-1.0},"kind":"score","n":30,"seq":7,"t":659}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"write","type":"relay"},"kind":"task.post","n":31,"seq":8,"t":747}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":32,"seq":8,"t":747}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":33,"seq":8,"t":747}
+{"actor":"agent-7","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":34,"seq":8,"t":747}
+{"actor":"agent-8","data":{"rank":10,"units":-1,"value":-1.0},"kind":"score","n":35,"seq":8,"t":747}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-2","rows":[[0,1,"open"],[1,"missing","open"],[2,"missing","open"],[3,"missing","open"]],"title":"relay / team-3","variant":"table"},"kind":"task.frame","n":36,"seq":8,"t":750}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"write","type":"relay"},"kind":"task.post","n":37,"seq":9,"t":828}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":38,"seq":9,"t":828}
+{"actor":"agent-10","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":39,"seq":9,"t":828}
+{"actor":"agent-11","data":{"rank":9,"units":-1,"value":-1.0},"kind":"score","n":40,"seq":9,"t":828}
+{"actor":"agent-12","data":{"rank":9,"units":-1,"value":-1.0},"kind":"score","n":41,"seq":9,"t":828}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"write","type":"relay"},"kind":"task.post","n":42,"seq":10,"t":835}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":43,"seq":10,"t":835}
+{"actor":"agent-6","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":44,"seq":10,"t":835}
+{"actor":"agent-7","data":{"rank":8,"units":-1,"value":-1.0},"kind":"score","n":45,"seq":10,"t":835}
+{"actor":"agent-8","data":{"rank":8,"units":-1,"value":-1.0},"kind":"score","n":46,"seq":10,"t":835}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"write","type":"relay"},"kind":"task.post","n":47,"seq":11,"t":950}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":48,"seq":11,"t":950}
+{"actor":"agent-2","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":49,"seq":11,"t":950}
+{"actor":"agent-3","data":{"rank":7,"units":-1,"value":-1.0},"kind":"score","n":50,"seq":11,"t":950}
+{"actor":"agent-4","data":{"rank":7,"units":-1,"value":-1.0},"kind":"score","n":51,"seq":11,"t":950}
+{"actor":"agent-9","data":{"actionAccepted":true,"group":"team-3","move":"write","type":"relay"},"kind":"task.post","n":52,"seq":12,"t":968}
+{"actor":"agent-9","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":53,"seq":12,"t":968}
+{"actor":"agent-10","data":{"rank":6,"units":-1,"value":-1.0},"kind":"score","n":54,"seq":12,"t":968}
+{"actor":"agent-11","data":{"rank":6,"units":-1,"value":-1.0},"kind":"score","n":55,"seq":12,"t":968}
+{"actor":"agent-12","data":{"rank":6,"units":-1,"value":-1.0},"kind":"score","n":56,"seq":12,"t":968}
+{"actor":"arena","data":{"columns":["team","points"],"id":"relay","rows":[["team-1",-2],["team-2",-2],["team-3",-3]],"title":"relay","variant":"table"},"kind":"task.frame","n":57,"seq":12,"t":1000}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-0","rows":[[0,1,"open"],[1,1,"open"],[2,"missing","open"],[3,"missing","open"]],"title":"relay / team-1","variant":"table"},"kind":"task.frame","n":58,"seq":12,"t":1250}
+{"actor":"agent-6","data":{"actionAccepted":true,"group":"team-2","move":"write","type":"relay"},"kind":"task.post","n":59,"seq":13,"t":1323}
+{"actor":"agent-5","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":60,"seq":13,"t":1323}
+{"actor":"agent-6","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":61,"seq":13,"t":1323}
+{"actor":"agent-7","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":62,"seq":13,"t":1323}
+{"actor":"agent-8","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":63,"seq":13,"t":1323}
+{"actor":"agent-5","data":{"actionAccepted":true,"group":"team-2","move":"write","type":"relay"},"kind":"task.post","n":64,"seq":14,"t":1431}
+{"actor":"agent-5","data":{"rank":4,"units":-1,"value":-1.0},"kind":"score","n":65,"seq":14,"t":1431}
+{"actor":"agent-6","data":{"rank":4,"units":-1,"value":-1.0},"kind":"score","n":66,"seq":14,"t":1431}
+{"actor":"agent-7","data":{"rank":4,"units":-1,"value":-1.0},"kind":"score","n":67,"seq":14,"t":1431}
+{"actor":"agent-8","data":{"rank":4,"units":-1,"value":-1.0},"kind":"score","n":68,"seq":14,"t":1431}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-1","rows":[[0,1,"open"],[1,1,"open"],[2,1,"open"],[3,1,"open"]],"title":"relay / team-2","variant":"table"},"kind":"task.frame","n":69,"seq":14,"t":1500}
+{"actor":"agent-10","data":{"actionAccepted":true,"group":"team-3","move":"write","type":"relay"},"kind":"task.post","n":70,"seq":15,"t":1587}
+{"actor":"agent-9","data":{"rank":3,"units":-1,"value":-1.0},"kind":"score","n":71,"seq":15,"t":1587}
+{"actor":"agent-10","data":{"rank":3,"units":-1,"value":-1.0},"kind":"score","n":72,"seq":15,"t":1587}
+{"actor":"agent-11","data":{"rank":3,"units":-1,"value":-1.0},"kind":"score","n":73,"seq":15,"t":1587}
+{"actor":"agent-12","data":{"rank":3,"units":-1,"value":-1.0},"kind":"score","n":74,"seq":15,"t":1587}
+{"actor":"agent-1","data":{"actionAccepted":true,"group":"team-1","move":"write","type":"relay"},"kind":"task.post","n":75,"seq":16,"t":1600}
+{"actor":"agent-1","data":{"rank":1,"units":0,"value":0.0},"kind":"score","n":76,"seq":16,"t":1600}
+{"actor":"agent-2","data":{"rank":2,"units":-1,"value":-1.0},"kind":"score","n":77,"seq":16,"t":1600}
+{"actor":"agent-3","data":{"rank":2,"units":-1,"value":-1.0},"kind":"score","n":78,"seq":16,"t":1600}
+{"actor":"agent-4","data":{"rank":2,"units":-1,"value":-1.0},"kind":"score","n":79,"seq":16,"t":1600}
+{"actor":"agent-2","data":{"actionAccepted":true,"group":"team-1","move":"write","type":"relay"},"kind":"task.post","n":80,"seq":17,"t":1631}
+{"actor":"agent-1","data":{"rank":1,"units":-1,"value":-1.0},"kind":"score","n":81,"seq":17,"t":1631}
+{"actor":"agent-2","data":{"rank":1,"units":-1,"value":-1.0},"kind":"score","n":82,"seq":17,"t":1631}
+{"actor":"agent-3","data":{"rank":1,"units":-1,"value":-1.0},"kind":"score","n":83,"seq":17,"t":1631}
+{"actor":"agent-4","data":{"rank":1,"units":-1,"value":-1.0},"kind":"score","n":84,"seq":17,"t":1631}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-2","rows":[[0,1,"open"],[1,1,"open"],[2,1,"open"],[3,1,"open"]],"title":"relay / team-3","variant":"table"},"kind":"task.frame","n":85,"seq":17,"t":1750}
+{"actor":"arena","data":{"columns":["team","points"],"id":"relay","rows":[["team-1",-4],["team-2",-4],["team-3",-4]],"title":"relay","variant":"table"},"kind":"task.frame","n":86,"seq":17,"t":2000}
+{"actor":"agent-12","data":{"refusedSoFar":5,"type":"\u00a0","why":"unknown action '\\xa0'; actions: deliver, write"},"kind":"task.refused","n":87,"reason":"unknown action '\\xa0'; actions: deliver, write","seq":18,"t":2000}
+{"actor":"agent-12","data":{"refusedSoFar":6,"type":"d\u00e9j\u00e0","why":"unknown action 'd\u00e9j\u00e0'; actions: deliver, write"},"kind":"task.refused","n":88,"reason":"unknown action 'd\u00e9j\u00e0'; actions: deliver, write","seq":19,"t":2200}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-0","rows":[[0,1,"open"],[1,1,"open"],[2,1,"open"],[3,1,"open"]],"title":"relay / team-1","variant":"table"},"kind":"task.frame","n":89,"seq":19,"t":2250}
+{"actor":"agent-12","data":{"refusedSoFar":7,"type":"zero\u200bwidth","why":"unknown action 'zero\\u200bwidth'; actions: deliver, write"},"kind":"task.refused","n":90,"reason":"unknown action 'zero\\u200bwidth'; actions: deliver, write","seq":20,"t":2400}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-1","rows":[[0,1,"open"],[1,1,"open"],[2,1,"open"],[3,1,"open"]],"title":"relay / team-2","variant":"table"},"kind":"task.frame","n":91,"seq":20,"t":2500}
+{"actor":"agent-12","data":{"refusedSoFar":8,"type":"line\u2028sep","why":"unknown action 'line\\u2028sep'; actions: deliver, write"},"kind":"task.refused","n":92,"reason":"unknown action 'line\\u2028sep'; actions: deliver, write","seq":21,"t":2600}
+{"actor":"agent-12","data":{"refusedSoFar":9,"type":"pua\ue000","why":"unknown action 'pua\\ue000'; actions: deliver, write"},"kind":"task.refused","n":93,"reason":"unknown action 'pua\\ue000'; actions: deliver, write","seq":22,"t":2800}
+{"actor":"agent-12","data":{"refusedSoFar":10,"type":"unassigned\u0378","why":"unknown action 'unassigned\\u0378'; actions: deliver, write"},"kind":"task.refused","n":94,"reason":"unknown action 'unassigned\\u0378'; actions: deliver, write","seq":23,"t":3000}
+{"actor":"agent-12","data":{"refusedSoFar":11,"type":"tag\udb40\udc01","why":"unknown action 'tag\\U000e0001'; actions: deliver, write"},"kind":"task.refused","n":95,"reason":"unknown action 'tag\\U000e0001'; actions: deliver, write","seq":24,"t":3200}
+{"actor":"agent-12","data":{"refusedSoFar":12,"type":"emoji\ud83d\ude00","why":"unknown action 'emoji\ud83d\ude00'; actions: deliver, write"},"kind":"task.refused","n":96,"reason":"unknown action 'emoji\ud83d\ude00'; actions: deliver, write","seq":25,"t":3400}
+{"actor":"agent-12","data":{"refusedSoFar":13,"type":"deliver","why":"item, version 1 or 2, and three-digit integer code are required"},"kind":"task.refused","n":97,"reason":"item, version 1 or 2, and three-digit integer code are required","seq":26,"t":3498}
+{"actor":"agent-12","data":{"refusedSoFar":14,"type":"it's\u007f","why":"unknown action \"it's\\x7f\"; actions: deliver, write"},"kind":"task.refused","n":98,"reason":"unknown action \"it's\\x7f\"; actions: deliver, write","seq":27,"t":3600}
+{"actor":"agent-12","data":{"refusedSoFar":15,"type":"soft\u00adhyphen","why":"unknown action 'soft\\xadhyphen'; actions: deliver, write"},"kind":"task.refused","n":99,"reason":"unknown action 'soft\\xadhyphen'; actions: deliver, write","seq":28,"t":3800}
+{"actor":"arena","data":{"move":"the receiving crew is now active","type":"handoff"},"kind":"task.post","n":100,"seq":28,"t":4000}
+{"actor":"arena","data":{"columns":["team","points"],"id":"relay","rows":[["team-1",-4],["team-2",-4],["team-3",-4]],"title":"relay","variant":"table"},"kind":"task.frame","n":101,"seq":28,"t":4000}
+{"actor":"agent-12","data":{"refusedSoFar":16,"type":"xxxxxxxxxxxxxxxxxxxxxx\u0085\u0086","why":"unknown action 'xxxxxxxxxxxxxxxxxxxxxx\\x85\\x86'; actions: deliver, write"},"kind":"task.refused","n":102,"reason":"unknown action 'xxxxxxxxxxxxxxxxxxxxxx\\x85\\x86'; actions: deliver, write","seq":29,"t":4000}
+{"actor":"agent-12","data":{"refusedSoFar":17,"type":"deliver","why":"item, version 1 or 2, and three-digit integer code are required"},"kind":"task.refused","n":103,"reason":"item, version 1 or 2, and three-digit integer code are required","seq":30,"t":4077}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-0","rows":[[0,1,"open"],[1,1,"open"],[2,1,"open"],[3,1,"open"]],"title":"relay / team-1","variant":"table"},"kind":"task.frame","n":104,"seq":30,"t":4250}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"write","type":"relay"},"kind":"task.post","n":105,"seq":31,"t":4252}
+{"actor":"agent-9","data":{"rank":1,"units":-1,"value":-1.0},"kind":"score","n":106,"seq":31,"t":4252}
+{"actor":"agent-10","data":{"rank":1,"units":-1,"value":-1.0},"kind":"score","n":107,"seq":31,"t":4252}
+{"actor":"agent-11","data":{"rank":1,"units":-1,"value":-1.0},"kind":"score","n":108,"seq":31,"t":4252}
+{"actor":"agent-12","data":{"rank":12,"units":-2,"value":-2.0},"kind":"score","n":109,"seq":31,"t":4252}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-1","rows":[[0,1,"open"],[1,1,"open"],[2,1,"open"],[3,1,"open"]],"title":"relay / team-2","variant":"table"},"kind":"task.frame","n":110,"seq":31,"t":4500}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"deliver","type":"relay"},"kind":"task.post","n":111,"seq":32,"t":4516}
+{"actor":"agent-1","data":{"rank":1,"units":2,"value":2.0},"kind":"score","n":112,"seq":32,"t":4516}
+{"actor":"agent-2","data":{"rank":1,"units":2,"value":2.0},"kind":"score","n":113,"seq":32,"t":4516}
+{"actor":"agent-3","data":{"rank":1,"units":2,"value":2.0},"kind":"score","n":114,"seq":32,"t":4516}
+{"actor":"agent-4","data":{"rank":1,"units":2,"value":2.0},"kind":"score","n":115,"seq":32,"t":4516}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"write","type":"relay"},"kind":"task.post","n":116,"seq":33,"t":4681}
+{"actor":"agent-5","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":117,"seq":33,"t":4681}
+{"actor":"agent-6","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":118,"seq":33,"t":4681}
+{"actor":"agent-7","data":{"rank":5,"units":-1,"value":-1.0},"kind":"score","n":119,"seq":33,"t":4681}
+{"actor":"agent-8","data":{"rank":11,"units":-2,"value":-2.0},"kind":"score","n":120,"seq":33,"t":4681}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-2","rows":[[0,2,"open"],[1,1,"open"],[2,1,"open"],[3,1,"open"]],"title":"relay / team-3","variant":"table"},"kind":"task.frame","n":121,"seq":33,"t":4750}
+{"actor":"agent-4","data":{"actionAccepted":true,"group":"team-1","move":"deliver","type":"relay"},"kind":"task.post","n":122,"seq":34,"t":4801}
+{"actor":"agent-1","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":123,"seq":34,"t":4801}
+{"actor":"agent-2","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":124,"seq":34,"t":4801}
+{"actor":"agent-3","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":125,"seq":34,"t":4801}
+{"actor":"agent-4","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":126,"seq":34,"t":4801}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"write","type":"relay"},"kind":"task.post","n":127,"seq":35,"t":4831}
+{"actor":"agent-1","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":128,"seq":35,"t":4831}
+{"actor":"agent-2","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":129,"seq":35,"t":4831}
+{"actor":"agent-3","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":130,"seq":35,"t":4831}
+{"actor":"agent-4","data":{"rank":4,"units":4,"value":4.0},"kind":"score","n":131,"seq":35,"t":4831}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"deliver","type":"relay"},"kind":"task.post","n":132,"seq":36,"t":4858}
+{"actor":"agent-5","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":133,"seq":36,"t":4858}
+{"actor":"agent-6","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":134,"seq":36,"t":4858}
+{"actor":"agent-7","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":135,"seq":36,"t":4858}
+{"actor":"agent-8","data":{"rank":8,"units":1,"value":1.0},"kind":"score","n":136,"seq":36,"t":4858}
+{"actor":"arena","data":{"columns":["team","points"],"id":"relay","rows":[["team-1",19],["team-2",7],["team-3",-5]],"title":"relay","variant":"table"},"kind":"task.frame","n":137,"seq":36,"t":5000}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"deliver","type":"relay"},"kind":"task.post","n":138,"seq":37,"t":5134}
+{"actor":"agent-9","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":139,"seq":37,"t":5134}
+{"actor":"agent-10","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":140,"seq":37,"t":5134}
+{"actor":"agent-11","data":{"rank":5,"units":2,"value":2.0},"kind":"score","n":141,"seq":37,"t":5134}
+{"actor":"agent-12","data":{"rank":11,"units":1,"value":1.0},"kind":"score","n":142,"seq":37,"t":5134}
+{"actor":"agent-8","data":{"actionAccepted":true,"group":"team-2","move":"deliver","type":"relay"},"kind":"task.post","n":143,"seq":38,"t":5155}
+{"actor":"agent-5","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":144,"seq":38,"t":5155}
+{"actor":"agent-6","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":145,"seq":38,"t":5155}
+{"actor":"agent-7","data":{"rank":1,"units":5,"value":5.0},"kind":"score","n":146,"seq":38,"t":5155}
+{"actor":"agent-8","data":{"rank":7,"units":4,"value":4.0},"kind":"score","n":147,"seq":38,"t":5155}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-0","rows":[[0,2,"open"],[1,1,"delivered"],[2,1,"open"],[3,1,"delivered"]],"title":"relay / team-1","variant":"table"},"kind":"task.frame","n":148,"seq":38,"t":5250}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"deliver","type":"relay"},"kind":"task.post","n":149,"seq":39,"t":5272}
+{"actor":"agent-1","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":150,"seq":39,"t":5272}
+{"actor":"agent-2","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":151,"seq":39,"t":5272}
+{"actor":"agent-3","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":152,"seq":39,"t":5272}
+{"actor":"agent-4","data":{"rank":4,"units":7,"value":7.0},"kind":"score","n":153,"seq":39,"t":5272}
+{"actor":"agent-12","data":{"refusedSoFar":18,"type":"deliver","why":"item, version 1 or 2, and three-digit integer code are required"},"kind":"task.refused","n":154,"reason":"item, version 1 or 2, and three-digit integer code are required","seq":40,"t":5495}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-1","rows":[[0,2,"open"],[1,1,"delivered"],[2,1,"open"],[3,1,"delivered"]],"title":"relay / team-2","variant":"table"},"kind":"task.frame","n":155,"seq":40,"t":5500}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"deliver","type":"relay"},"kind":"task.post","n":156,"seq":41,"t":5622}
+{"actor":"agent-5","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":157,"seq":41,"t":5622}
+{"actor":"agent-6","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":158,"seq":41,"t":5622}
+{"actor":"agent-7","data":{"rank":1,"units":8,"value":8.0},"kind":"score","n":159,"seq":41,"t":5622}
+{"actor":"agent-8","data":{"rank":7,"units":7,"value":7.0},"kind":"score","n":160,"seq":41,"t":5622}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-2","rows":[[0,2,"delivered"],[1,1,"open"],[2,1,"open"],[3,1,"open"]],"title":"relay / team-3","variant":"table"},"kind":"task.frame","n":161,"seq":41,"t":5750}
+{"actor":"agent-11","data":{"actionAccepted":true,"group":"team-3","move":"deliver","type":"relay"},"kind":"task.post","n":162,"seq":42,"t":5784}
+{"actor":"agent-9","data":{"rank":9,"units":5,"value":5.0},"kind":"score","n":163,"seq":42,"t":5784}
+{"actor":"agent-10","data":{"rank":9,"units":5,"value":5.0},"kind":"score","n":164,"seq":42,"t":5784}
+{"actor":"agent-11","data":{"rank":9,"units":5,"value":5.0},"kind":"score","n":165,"seq":42,"t":5784}
+{"actor":"agent-12","data":{"rank":12,"units":4,"value":4.0},"kind":"score","n":166,"seq":42,"t":5784}
+{"actor":"agent-3","data":{"actionAccepted":true,"group":"team-1","move":"deliver","type":"relay"},"kind":"task.post","n":167,"seq":43,"t":5993}
+{"actor":"agent-1","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":168,"seq":43,"t":5993}
+{"actor":"agent-2","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":169,"seq":43,"t":5993}
+{"actor":"agent-3","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":170,"seq":43,"t":5993}
+{"actor":"agent-4","data":{"rank":4,"units":10,"value":10.0},"kind":"score","n":171,"seq":43,"t":5993}
+{"actor":"arena","data":{"columns":["team","points"],"id":"relay","rows":[["team-1",43],["team-2",31],["team-3",19]],"title":"relay","variant":"table"},"kind":"task.frame","n":172,"seq":43,"t":6000}
+{"actor":"agent-7","data":{"actionAccepted":true,"group":"team-2","move":"deliver","type":"relay"},"kind":"task.post","n":173,"seq":44,"t":6208}
+{"actor":"agent-5","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":174,"seq":44,"t":6208}
+{"actor":"agent-6","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":175,"seq":44,"t":6208}
+{"actor":"agent-7","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":176,"seq":44,"t":6208}
+{"actor":"agent-8","data":{"rank":7,"units":10,"value":10.0},"kind":"score","n":177,"seq":44,"t":6208}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-0","rows":[[0,2,"delivered"],[1,1,"delivered"],[2,1,"delivered"],[3,1,"delivered"]],"title":"relay / team-1","variant":"table"},"kind":"task.frame","n":178,"seq":44,"t":6250}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-1","rows":[[0,2,"delivered"],[1,1,"delivered"],[2,1,"delivered"],[3,1,"delivered"]],"title":"relay / team-2","variant":"table"},"kind":"task.frame","n":179,"seq":44,"t":6500}
+{"actor":"agent-12","data":{"refusedSoFar":19,"type":"deliver","why":"item, version 1 or 2, and three-digit integer code are required"},"kind":"task.refused","n":180,"reason":"item, version 1 or 2, and three-digit integer code are required","seq":45,"t":6550}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-2","rows":[[0,2,"delivered"],[1,1,"open"],[2,1,"delivered"],[3,1,"open"]],"title":"relay / team-3","variant":"table"},"kind":"task.frame","n":181,"seq":45,"t":6750}
+{"actor":"arena","data":{"columns":["team","points"],"id":"relay","rows":[["team-1",43],["team-2",43],["team-3",19]],"title":"relay","variant":"table"},"kind":"task.frame","n":182,"seq":45,"t":7000}
+{"actor":"agent-12","data":{"refusedSoFar":20,"type":"deliver","why":"item, version 1 or 2, and three-digit integer code are required"},"kind":"task.refused","n":183,"reason":"item, version 1 or 2, and three-digit integer code are required","seq":46,"t":7370}
+{"actor":"arena","data":{"columns":["team","points"],"id":"relay","rows":[["team-1",43],["team-2",43],["team-3",19]],"title":"relay","variant":"table"},"kind":"task.frame","n":184,"seq":46,"t":8000}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-0","rows":[[0,2,"delivered"],[1,1,"delivered"],[2,1,"delivered"],[3,1,"delivered"]],"title":"relay / team-1","variant":"table"},"kind":"task.frame","n":185,"seq":46,"t":8000}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-1","rows":[[0,2,"delivered"],[1,1,"delivered"],[2,1,"delivered"],[3,1,"delivered"]],"title":"relay / team-2","variant":"table"},"kind":"task.frame","n":186,"seq":46,"t":8000}
+{"actor":"arena","data":{"columns":["vault","saved version","delivery"],"id":"relay-board-2","rows":[[0,2,"delivered"],[1,1,"open"],[2,1,"delivered"],[3,1,"open"]],"title":"relay / team-3","variant":"table"},"kind":"task.frame","n":187,"seq":46,"t":8000}
+{"actor":"agent-1","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":188,"seq":46,"t":8000}
+{"actor":"agent-2","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":189,"seq":46,"t":8000}
+{"actor":"agent-3","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":190,"seq":46,"t":8000}
+{"actor":"agent-4","data":{"rank":7,"units":10,"value":10.0},"kind":"score","n":191,"seq":46,"t":8000}
+{"actor":"agent-5","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":192,"seq":46,"t":8000}
+{"actor":"agent-6","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":193,"seq":46,"t":8000}
+{"actor":"agent-7","data":{"rank":1,"units":11,"value":11.0},"kind":"score","n":194,"seq":46,"t":8000}
+{"actor":"agent-8","data":{"rank":7,"units":10,"value":10.0},"kind":"score","n":195,"seq":46,"t":8000}
+{"actor":"agent-9","data":{"rank":9,"units":5,"value":5.0},"kind":"score","n":196,"seq":46,"t":8000}
+{"actor":"agent-10","data":{"rank":9,"units":5,"value":5.0},"kind":"score","n":197,"seq":46,"t":8000}
+{"actor":"agent-11","data":{"rank":9,"units":5,"value":5.0},"kind":"score","n":198,"seq":46,"t":8000}
+{"actor":"agent-12","data":{"rank":12,"units":4,"value":4.0},"kind":"score","n":199,"seq":46,"t":8000}
+{"actor":"arena","data":{"gameSeconds":8.0,"move":"the game is closed: time limit","standings":[{"id":"agent-1","rank":1,"score":11.0},{"id":"agent-2","rank":1,"score":11.0},{"id":"agent-3","rank":1,"score":11.0},{"id":"agent-5","rank":1,"score":11.0},{"id":"agent-6","rank":1,"score":11.0},{"id":"agent-7","rank":1,"score":11.0},{"id":"agent-4","rank":7,"score":10.0},{"id":"agent-8","rank":7,"score":10.0},{"id":"agent-10","rank":9,"score":5.0},{"id":"agent-11","rank":9,"score":5.0}],"teams":{"team-1":43.0,"team-2":43.0,"team-3":19.0},"type":"close"},"kind":"task.post","n":200,"seq":46,"t":8000}

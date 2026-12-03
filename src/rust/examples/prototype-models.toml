@@ -1,0 +1,33 @@
+# PROTOTYPING USE ONLY. Exercises model records and the full data API with a mock model.
+# No provider credentials or paid model calls. The pinned shell launch makes one HTTP
+# request and one world action per episode; this is an acceptance fixture, not an AI client.
+name = "prototype-models"
+
+[world]
+name = "echo"
+seed = 7
+duration_s = 12
+
+[agents]
+count = 3
+client = "command"
+command_row = "sh"
+model = "mock"
+episodes = 2
+episode_timeout_s = 10
+command = ["/usr/bin/dash", "-c", '''/bin/bash -c 'body="{\"model\":\"mock\",\"messages\":[{\"role\":\"user\",\"content\":\"prototype\"}],\"max_tokens\":16}"; exec 3<>/dev/tcp/127.0.0.1/4000; printf "POST /v1/chat/completions HTTP/1.1\r\nHost: localhost\r\nContent-Type: application/json\r\nContent-Length: %s\r\nConnection: close\r\n\r\n%s" "${#body}" "$body" >&3; cat <&3'; swarm act '{"a":"ping","x":1}' ''']
+
+[sandbox]
+kind = "docker"
+reason = "Local prototyping and mock data API acceptance only"
+cpus = 1
+memory_mib = 512
+start_parallel = 3
+
+[gateway]
+mode = "mock"
+record_bodies = true
+rpm = 60
+
+[observe]
+live = true

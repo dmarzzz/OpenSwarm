@@ -1,0 +1,10 @@
+# Formatting only. rust-toolchain.toml remains the production compiler authority.
+[toolchain]
+channel = "nightly-2026-04-16"
+profile = "minimal"
+components = ["rustfmt"]
+
+[verification]
+rustc_commit = "e8e4541ff19649d95afab52fdde2c2eaa6829965"
+rustfmt_version = "rustfmt 1.9.0-nightly (e8e4541ff1 2026-04-15)"
+verified_host = "aarch64-apple-darwin"

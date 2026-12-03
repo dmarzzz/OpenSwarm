@@ -1,0 +1,326 @@
+{
+ "programbench_commit": "895f65916bc5ba34a915d36da321fde0301125ad",
+ "tests_dataset": "programbench/ProgramBench-Tests",
+ "tests_revision": "5954a1957b5e0d770ec2c5523506abd212806315",
+ "image_tag": "task_cleanroom_v6",
+ "tasks": {
+  "pb-ag": {
+   "instance": "ggreer__the_silver_searcher.a61f178",
+   "repository": "ggreer/the_silver_searcher",
+   "language": "c",
+   "difficulty": "medium",
+   "image": "docker.io/programbench/ggreer_1776_the_silver_searcher.a61f178@sha256:35777f5ea32321537f3b73bb4f906f6919a028aa4c07745b45112b6fbf2a124e",
+   "branches": {
+    "780e714c0c7c": {
+     "sha256": "54bb28c67e519d3ec994e89748ce9de610a4e3130751ae6e4c05df5f51497e3e",
+     "bytes": 234203
+    },
+    "2a1245c74057": {
+     "sha256": "6bc855d2e5a9c0fdc5ac5b39756f89c60fc6983175bc8e1a3c6c7ac0a3113ac8",
+     "bytes": 230424
+    },
+    "7c5468344bba": {
+     "sha256": "f3856522854c56222490d29e0184af0113b3bbf7608b90d27a5670a136eb608e",
+     "bytes": 418081
+    },
+    "8f9257974618": {
+     "sha256": "a9a2ed917bbdbfc352ad99d96b6c9cd5a02e3e0a859eadaf9230fa985f183597",
+     "bytes": 167303
+    },
+    "2a1c5736e7ab": {
+     "sha256": "5f3106b10d7dc850c4e9eed23360a4033f076ad02c8c2c74a022ab5d3a77cbc5",
+     "bytes": 168278
+    },
+    "fc206146b777": {
+     "sha256": "e5758839bab6119df2ccb8a42aa8e000303135f7885d34be8e4540a10117e475",
+     "bytes": 168821
+    },
+    "214095156861": {
+     "sha256": "45e920b27e7ac77bb59573dcb1ada7448a09c27c7b0bd196ce22cf328525c0cb",
+     "bytes": 168659
+    },
+    "4e99641c7069": {
+     "sha256": "9bea8156a17428efef421df59a589c38930ef243c641dc3db3c2b7b454919dd1",
+     "bytes": 171285
+    },
+    "b18a9a40cdd5": {
+     "sha256": "ba963d39ea639643faa82425c1039d7831318915d7439eead954d0bc4cdcb002",
+     "bytes": 178035
+    },
+    "855b5b2ad753": {
+     "sha256": "ffe6ec6bc8d2279dc589072c4eda3331310bc4696e302a7f662bff84876185e8",
+     "bytes": 170617
+    },
+    "1802d8be2734": {
+     "sha256": "c03c20159a0016aa9947607ce55a4286b34bbec01407833f0f2ebac29e1bccc2",
+     "bytes": 174786
+    },
+    "360371edb47b": {
+     "sha256": "ed2aa89e3a1cf9e468f7eac4344f70b9896b2bfe616cb3e76c672d15b81bd654",
+     "bytes": 256102
+    }
+   },
+   "tests": 1192,
+   "ignored_tests": 188,
+   "scored_tests": 1004,
+   "executable_sha256": "07ae1b9a4e4943556996b3917b0bba5a43dedea19c738c274d9beb58cb4ed561",
+   "executable_bytes": 285560,
+   "eval_clean_hashes": [
+    "07ae1b9a4e4943556996b3917b0bba5a43dedea19c738c274d9beb58cb4ed561"
+   ]
+  },
+  "pb-xq": {
+   "instance": "sibprogrammer__xq.b89f681",
+   "repository": "sibprogrammer/xq",
+   "language": "go",
+   "difficulty": "medium",
+   "image": "docker.io/programbench/sibprogrammer_1776_xq.b89f681@sha256:35d9563aadc8d9e6807a13b250914353d5e2b5f70b6199038a059c5cf73bd3b4",
+   "branches": {
+    "4bb8d103b799": {
+     "sha256": "ac233f36510eb283522ef251792164bd3c397e451a34a8d8a5eceeccbbf56208",
+     "bytes": 169440
+    },
+    "cd8785aceaba": {
+     "sha256": "b8b9705c77d16d30b68259909d3bd9c9c54d549f340a8936b25b33f3f0429e3b",
+     "bytes": 169688
+    },
+    "0ce13a636ff1": {
+     "sha256": "804d767256fb1f7df0bc2d9d0d5aa7f6e55c5ea10eb1b08016bda4a6451918a0",
+     "bytes": 5092489
+    },
+    "baeab8c64968": {
+     "sha256": "5b56e5765ab1677174f58d3fce3a5b5ef8cddc0b1818220d51a8e65ac077d48b",
+     "bytes": 159354
+    },
+    "a7c62acbe447": {
+     "sha256": "3b275e4c6ae8c05bb902f2a5faf83aa594c73ea5fed74efd8cc76033b47ddc14",
+     "bytes": 160401
+    },
+    "2b8d19117358": {
+     "sha256": "96e8fb9ea7f9c8c3c96675f5bfbb694db5d73475d73e1ea99e38586a698faefe",
+     "bytes": 161914
+    },
+    "c8dc6c69c595": {
+     "sha256": "1f3abc0aa94815a2dbf0be65a016141503a4c13a6a83f3e7b48d5d52d7e1d196",
+     "bytes": 167066
+    },
+    "d546dd70688a": {
+     "sha256": "9b401af9f56bdf18cd664a5ed0bcb6830c7e877f9d9d52280292cf709ede476e",
+     "bytes": 169164
+    },
+    "571c56925a3a": {
+     "sha256": "28139727fa6465b8d5744159986eaf5b0d12fb5c13ac0dab69e762fd1c226a5e",
+     "bytes": 162275
+    },
+    "2f7cb781f32e": {
+     "sha256": "c1d6d2bfb5342c5e9b383c536ed6f8fd6d72689ac9ef587b23b1d7fd57e8a0d4",
+     "bytes": 160191
+    },
+    "007a233a3328": {
+     "sha256": "d76411a62b6efa26c0f2d803098f1d89478ee2222ab9f820de6f7e4a58c06305",
+     "bytes": 165417
+    }
+   },
+   "tests": 879,
+   "ignored_tests": 87,
+   "scored_tests": 792,
+   "executable_sha256": "96e99a7429ef9b2d41112880aeedded6bb708c9606e8f7bc6b7321e1cb7b2d0f",
+   "executable_bytes": 6115620,
+   "eval_clean_hashes": [
+    "232f15fa8b6fc4594b301e3fc14ab3e78065bf23aa7b0785cbd44a306051b950"
+   ]
+  },
+  "pb-tparse": {
+   "instance": "mfridman__tparse.2416b4b",
+   "repository": "mfridman/tparse",
+   "language": "go",
+   "difficulty": "medium",
+   "image": "docker.io/programbench/mfridman_1776_tparse.2416b4b@sha256:b485a85d8c7acb2fd19737e53303a95528d21f88c99df65b23413efd2ddc692f",
+   "branches": {
+    "3487890d9158": {
+     "sha256": "4111732f1a7296ff0ded44702050ad5fbe803cde9a05ecbcd2f9e000c93eb0ff",
+     "bytes": 240631
+    },
+    "f2d92adaccd5": {
+     "sha256": "f90360a929b70865cca5174ef96633024f805aff254c3bf903ee8e1e2340cabd",
+     "bytes": 240435
+    },
+    "b112ab0c5f2b": {
+     "sha256": "e915552bb70b2e46594b665080c602081183a25a18425f61bd8d2c946859977a",
+     "bytes": 3061212
+    },
+    "3a4310d7442e": {
+     "sha256": "89f49c56968def3a7c23a1557aeba21dc3a2bd2e93597fb77034c3bcd60d6a92",
+     "bytes": 243123
+    },
+    "ada7b98489d3": {
+     "sha256": "c392f05834cf9f239d4206e008eb9b1c9901c82d6d9300b9ed7d47476f0e5d47",
+     "bytes": 232492
+    },
+    "a1bf006807df": {
+     "sha256": "d0007de24aa82215cfe910632bcf31052e6f817c7af74baa45f2c96906449170",
+     "bytes": 232650
+    },
+    "44654f978932": {
+     "sha256": "08147369d22485e35f33cf25a5568209651c8994fd6b6782ffafc75cb186e8c5",
+     "bytes": 232984
+    },
+    "deed8607e050": {
+     "sha256": "1031cc7a2754321d1cc82fcb06c0e2a71bc25388811349e12097ecc12f3a67eb",
+     "bytes": 239779
+    },
+    "cddd1439473b": {
+     "sha256": "526933b674eeee2f55ba4e3015918bcaf5805b79d31288f0b60180efe431c4d1",
+     "bytes": 235309
+    },
+    "3d5b05faf9e6": {
+     "sha256": "8f465c5c0745aea88ef2c2c78e5071f9519f74d68a6868b3ee4b8d73908fc70b",
+     "bytes": 244243
+    }
+   },
+   "tests": 556,
+   "ignored_tests": 131,
+   "scored_tests": 425,
+   "executable_sha256": "b004b91847e3828b37678d78a89346f648459f72128225b61feda2b517611bfd",
+   "executable_bytes": 4831224,
+   "eval_clean_hashes": [
+    "45d4c1e593b02ebef000be4d4918c32dc5f20b6b2b69f5c7f13ba7d222d1a24a"
+   ]
+  },
+  "pb-direnv": {
+   "instance": "direnv__direnv.02040c7",
+   "repository": "direnv/direnv",
+   "language": "go",
+   "difficulty": "medium",
+   "image": "docker.io/programbench/direnv_1776_direnv.02040c7@sha256:4d09c2e134f891a12f43de5f6be0246c9b3ea0516da303b7825584e37246dd48",
+   "branches": {
+    "6af5af3937e4": {
+     "sha256": "0a1893f881eb57ac841104db5afc4b91c4eef9a2fc67558f1ba20322a9890975",
+     "bytes": 118082
+    },
+    "642420bd4df9": {
+     "sha256": "31f4c6a9de2706b4fa31125f3de1773664557c6fc0ac1eebcafcc8c2cc654ce6",
+     "bytes": 6151862
+    },
+    "660164a15a44": {
+     "sha256": "d4597d4507d2abfcf208953fefcc9cba418efde0179423e24323ff757a665e6d",
+     "bytes": 109906
+    },
+    "8a3a462ef617": {
+     "sha256": "ae287ea4c6cc89d7283fe0ba33602748a9931e8c296a74ca8efaf14bf9879d6a",
+     "bytes": 110165
+    },
+    "06702977bf06": {
+     "sha256": "8468e06aad6c268ae4726dfc10498b929776690c1e886de71f992e253510a301",
+     "bytes": 112651
+    },
+    "591597c191de": {
+     "sha256": "cafbb137308273494972780d6f41c3e6514ffce6ada605066a7439aaf194a30d",
+     "bytes": 114852
+    },
+    "edffe8618591": {
+     "sha256": "a4eb272f86a3e04f9c5bc58016c994ee21dbe61e70524507f66eaa612250d4b7",
+     "bytes": 110044
+    },
+    "6fddbf3ce693": {
+     "sha256": "628081f95b9be9aa247ba89bd2b3e8535a30b03d3ae1e689ad3448ff93c9426f",
+     "bytes": 110182
+    },
+    "581e95e0e35a": {
+     "sha256": "f698ba91aca4bea41e2afa341b30adcc6babbe50c480b2eb05e4f0814071394d",
+     "bytes": 110073
+    },
+    "6dc5eb5d8d9e": {
+     "sha256": "830f06b44f7997768ab21ce04f7a5620a97501fd6c79a4432b34c53680ad4efa",
+     "bytes": 111191
+    },
+    "7555036308a6": {
+     "sha256": "49dee447130ab137709c87d1b0746e1191a2a84b286f61104e0449cd1a299383",
+     "bytes": 108780
+    }
+   },
+   "tests": 986,
+   "ignored_tests": 137,
+   "scored_tests": 849,
+   "executable_sha256": "34fc62412de4f054c2c566923e751bc03a9675c2fe19937327176a9da79b2a27",
+   "executable_bytes": 6987776,
+   "eval_clean_hashes": [
+    "192c8bccc1fb988a4bec94e336ff54a1057e8afe74ce78db31fb1b380c16d88d"
+   ]
+  },
+  "pb-html2md": {
+   "instance": "johanneskaufmann__html-to-markdown.3006818",
+   "repository": "JohannesKaufmann/html-to-markdown",
+   "language": "go",
+   "difficulty": "medium",
+   "image": "docker.io/programbench/johanneskaufmann_1776_html-to-markdown.3006818@sha256:fa81f3b9b5cda3b72f48b174211d70b0453f9342a214098628eacf761db6faf0",
+   "branches": {
+    "9e91d4ba23b1": {
+     "sha256": "5b987aa2396ef98714097f2fa74e6a859d5c35dfc2dd27d228943577889e71c2",
+     "bytes": 974474
+    },
+    "7e38a5c4c8b2": {
+     "sha256": "fde94cb3c7cbf894550fef5b7c5e45a2e844fe6e1654acd9f7af31544ea11114",
+     "bytes": 975391
+    },
+    "0d82cc7b3089": {
+     "sha256": "6e55c18d9ea618fdb5b6c0c63ef739a07c8490d85ada890d3e557b2714b7ad61",
+     "bytes": 1272828
+    },
+    "dcb39b350797": {
+     "sha256": "e3c3f34acf31e5c0dfe44debc21b3d6937c6266969cb9373cb80d3b5e626b1d1",
+     "bytes": 959939
+    },
+    "3ba2eba9299f": {
+     "sha256": "100d85a2fed26d5211d139420b84c17e33bf78e20863971dfc7a653cdc2d277b",
+     "bytes": 1164482
+    },
+    "16cc4aec109e": {
+     "sha256": "d9cc7aefaadf035bcdc2ad9b3543ca952d982f65084dadccaa8993576948c455",
+     "bytes": 964467
+    },
+    "7db22598f3f9": {
+     "sha256": "ec40353aab7ae431cc447202b6cbe088e84afab5634eb465b8644d3ea1d1107b",
+     "bytes": 966084
+    },
+    "ca19e5f78c56": {
+     "sha256": "51a2ff2bccbe12305c5a461b9c1ceb437217655c281548aaf0a66eb180a06ad6",
+     "bytes": 965227
+    },
+    "ab8ac5490068": {
+     "sha256": "558f06bbfa156adfda4bf4d4ab4f9dd21358a7eb06018de19a49ad434dd274f3",
+     "bytes": 966885
+    },
+    "894395edf357": {
+     "sha256": "542fe557169cccc38222fbb25ae67968e1390816e7098a11f3068fb83ac94df9",
+     "bytes": 973432
+    },
+    "0c21df0dda18": {
+     "sha256": "0732f5644a28a317115a2422122a62ea75546c77ccc7bae0e378c2d5e5adc308",
+     "bytes": 966746
+    },
+    "65b3ba9bf0fd": {
+     "sha256": "9032c71382b761b1abcb0c0d4bb4cf7b781964b4d6ea5532fe22b3865722f91c",
+     "bytes": 966964
+    }
+   },
+   "tests": 974,
+   "ignored_tests": 89,
+   "scored_tests": 885,
+   "executable_sha256": "e85ce8a96bf3286e47d1a5a00b4c64e60e3f47f4c514d56af44037240661679d",
+   "executable_bytes": 6129760,
+   "eval_clean_hashes": [
+    "2255b718c18c5e12f490a6bb66eb920122a3988f60cbd657b0468792cdf427ae"
+   ]
+  }
+ },
+ "licence": {
+  "code": "MIT (facebookresearch/ProgramBench LICENSE, Copyright (c) Meta Platforms, Inc. and affiliates)",
+  "tests": "MIT (dataset card of programbench/ProgramBench-Tests)",
+  "baseline_prompt": "MIT (SWE-agent/mini-swe-agent)"
+ },
+ "retry_plugin": {
+  "pytest_timeout": "2.4.0",
+  "pytest_rerunfailures": "16.4"
+ }
+}

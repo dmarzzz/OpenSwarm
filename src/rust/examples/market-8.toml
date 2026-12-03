@@ -1,0 +1,17 @@
+# Eight scripted agents in the market world, each in its own microVM on macOS (Apple Virtualization).
+name = "market-8"
+
+[world]
+name = "market"
+seed = 7
+duration_s = 120
+
+[agents]
+count = 8
+client = "scripted"
+policy = "greedy"
+
+[sandbox]
+kind = "apple"
+cpus = 1
+memory_mib = 512

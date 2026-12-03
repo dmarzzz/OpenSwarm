@@ -1,0 +1,19 @@
+{
+  "name": "commons",
+  "target": "commons",
+  "via": "dev",
+  "argv": [
+    "/home/operator/.local/bin/uv",
+    "run",
+    "--frozen",
+    "--quiet",
+    "--project",
+    "/home/operator/OpenSwarm-claude/py/openswarm",
+    "python",
+    "-m",
+    "openswarm.host",
+    "commons"
+  ],
+  "source_sha256": "sha256:a1f90951efe5dfb039642bf5641ced3fc3e5a6bdc23bd3732e690b291bbe0d28",
+  "source_files": 10
+}

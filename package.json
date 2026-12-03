@@ -1,0 +1,26 @@
+{
+  "name": "openswarm-development",
+  "version": "0.1.0-dev.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Pinned Smithers build tooling for OpenSwarm; not a runtime dependency.",
+  "engines": {
+    "node": ">=26.4.0"
+  },
+  "scripts": {
+    "check:plan": "node node_modules/@smthrs/build-cli/src/main.js ci //:evidence --plan --jobs 1 --filter-output roots,edges,warnings",
+    "check:plan:all": "node node_modules/@smthrs/build-cli/src/main.js ci //... --plan --jobs 1 --filter-output roots,edges,warnings",
+    "check": "node node_modules/@smthrs/build-cli/src/main.js ci //:evidence --no-cache --jobs 1",
+    "check:cached": "node node_modules/@smthrs/build-cli/src/main.js ci //:evidence --jobs 1",
+    "check:final": "node node_modules/@smthrs/build-cli/src/main.js ci //:sdk-parity-reference //:rust-pinned-client --no-cache --jobs 1",
+    "check:graph": "node node_modules/@smthrs/build-cli/src/main.js graph //..."
+  },
+  "devDependencies": {
+    "@smthrs/build-cli": "1.0.0-rc.4",
+    "@smthrs/targets": "1.0.0-rc.4",
+    "effect": "4.0.0-rc.115",
+    "node": "26.4.0",
+    "pnpm": "11.25.0"
+  }
+}

@@ -1,0 +1,29 @@
+# road-trust: lab experiment mapnet-topo-stack-m1, arm stack (mapnet family; catalog spec mapnet/specs/topo-stack.toml).
+# World, knobs, agents and model as the lab declared them. Edit this file (openswarm params lists
+# every knob); openswarm.lock is the tool's.
+name = "road-trust"
+
+[world]
+name = "world/task.py:MapNet"
+seed = "map-1"
+duration_s = 420
+standings_every_s = 15
+teams = "5x10"
+params = {towns = 200, regions = 5, roads = 320, crossRoads = 12, packets = 50, overlap = 2, splitPct = 15, questions = 20, answerer = "agent-2", showMap = true, submitters = "leaders", inventedPenalty = 4}
+budget = {actions = 60, perSecond = 1, burst = 4}
+channels = {maxChars = 400, messageBudget = 100, topology = "liaison"}
+
+[agents]
+count = 50
+client = "nanocodex"
+model = "gpt-6-luna"
+
+[sandbox]
+kind = "firecracker"
+start_parallel = 8  # cold starts at once (the kit helper allows 8)
+cpus = 1
+memory_mib = 1024
+
+[gateway]
+mode = "openai"  # the lab's model, real calls; "mock" plays without a provider
+models = ["gpt-6-luna"]

@@ -1,0 +1,58 @@
+# openswarm-@@RUN@@-@@SERVICE@@.service: rendered by `openswarm native register` from
+# src/native/units/service.service.in. Fixed ExecStart from an installed absolute binary and a
+# fixed subcommand; every configuration path comes from the root registry. No shell, no PATH.
+# The service binds its own Unix sockets (no socket activation; see RUST_NATIVE_CONTROLLER.md).
+[Unit]
+Description=OpenSwarm @@SERVICE@@ for run @@RUN@@
+After=network-online.target @@AFTER@@
+Requires=@@REQUIRES@@
+PartOf=openswarm-@@RUN@@.target
+
+[Service]
+Type=@@TYPE@@
+User=@@USER@@
+Group=@@GROUP@@
+Slice=openswarm-@@RUN@@-@@SERVICE@@.slice
+ExecStart=@@EXEC@@
+SupplementaryGroups=@@SUPPLEMENTARY_GROUPS@@
+UMask=@@UMASK@@
+LimitNOFILE=@@NOFILE@@
+Restart=no
+KillMode=control-group
+TimeoutStopSec=@@STOP_TIMEOUT@@
+
+# hardening: no privilege gain, read-only system, private /tmp and devices, no new namespaces,
+# no cloud credentials or operator keys in the environment
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=@@PRIVATE_DEVICES@@
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=@@PROTECT_CGROUPS@@
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=@@PROTECT_PROC@@
+ProcSubset=@@PROC_SUBSET@@
+RestrictNamespaces=@@RESTRICT_NAMESPACES@@
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+@@SYSCALL_FILTER@@
+CapabilityBoundingSet=@@CAPS@@
+AmbientCapabilities=@@AMBIENT_CAPS@@
+RestrictAddressFamilies=@@ADDRESS_FAMILIES@@
+IPAddressDeny=@@IP_DENY@@
+@@IP_ALLOW@@
+ReadWritePaths=@@READWRITE@@
+ReadOnlyPaths=@@READONLY@@
+InaccessiblePaths=@@INACCESSIBLE@@
+Environment=RUST_LOG=info
+UnsetEnvironment=HOME PATH SSH_AUTH_SOCK AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY
+
+[Install]
+WantedBy=openswarm-@@RUN@@.target

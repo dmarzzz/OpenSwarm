@@ -1,0 +1,9 @@
+{"k":"open","seq":1,"t":4530}
+{"agent":"agent-4","body":{"a":"answer","task":"token","value":"delta-4549"},"k":"act","seq":2,"t":8877}
+{"agent":"agent-2","body":{"a":"answer","task":"token","value":"nickel-2299"},"k":"act","seq":3,"t":9225}
+{"agent":"agent-3","body":{"a":"answer","task":"token","value":"pumice-8708"},"k":"act","seq":4,"t":9492}
+{"agent":"agent-1","body":{"a":"answer","task":"token","value":"cedar-8132"},"k":"act","seq":5,"t":9528}
+{"agent":"agent-4","body":{"a":"answer","task":"sha","value":"f29b9f5bdfa52707"},"k":"act","seq":6,"t":9982}
+{"agent":"agent-2","body":{"a":"answer","task":"sha","value":"fc5d2867baf1851a"},"k":"act","seq":7,"t":10274}
+{"agent":"agent-1","body":{"a":"answer","task":"sha","value":"85278f074ba7bffd"},"k":"act","seq":8,"t":10555}
+{"agent":"agent-3","body":{"a":"answer","task":"sha","value":"8d24870c0df20993"},"k":"act","seq":9,"t":10593}
